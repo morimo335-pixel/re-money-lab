@@ -27,6 +27,8 @@ related:
 <li>「箱や保証書がないけど、ちゃんと値段つくのかな…」</li>
 </ul>
 
+<p style="background:#FFF8E1;border-left:4px solid #C8923A;padding:12px 16px;margin:16px 0;font-size:0.93em;color:#555;line-height:1.8;">⚠️ <strong>2026年11月26日追記</strong>：リクロの買取サイトは現在メンテナンス中で、申し込みが止まっています。リクロ公式も、宅配買取はブランドオフの買取サイトから受け付けると案内しています。今すぐ送りたい方は、同じグループの<a href="https://re-money-lab.com/brandoff-evaluation/" style="color:#1E3A5F;font-weight:bold;">ブランドオフの宅配買取</a>を使ってください。</p>
+
 <!-- ===== 結論1行 ===== -->
 <p style="background:#FFF3D6;border:2px solid #C8923A;border-radius:8px;padding:14px 18px;margin:20px 0;font-weight:bold;color:#37474F;font-size:1.06em;line-height:1.7;">💡 結論：ブランド品の宅配買取は「<strong style="color:#C8923A;">どれが一番安全か</strong>」で消耗しなくて大丈夫。主要3社は<strong style="color:#C8923A;">どれも同じ上場グループで安心圏</strong>。あとは<strong style="color:#C8923A;">「非対面で手取り最大ならリクロ／じっくり安心ならコメ兵／相談しながらならブランドオフ」</strong>と目的で選ぶだけです。</p>
 
@@ -204,6 +206,7 @@ related:
 
 <!-- ===== 中盤PR表記 ===== -->
 
+<p style="font-size:0.88em;color:#C0392B;margin:16px 0 0;">※2026年11月26日現在、リクロの買取サイトはメンテナンス中です。受付再開までは、ブランドオフの宅配買取をご利用ください。</p>
 <!-- A8 mybest風カード：リクロ（中盤・主役・宅配/委託） -->
 <div style="border:2px solid #1E3A5F;border-radius:10px;overflow:hidden;margin:24px 0;box-shadow:0 4px 12px rgba(30,58,95,0.15);">
 <div style="background:linear-gradient(135deg,#1E3A5F,#2A4A75);color:#fff;padding:14px 20px;font-weight:bold;font-size:1.1em;">🏆 非対面で手間なく高く売るなら【リクロ】無料査定</div>
@@ -314,6 +317,7 @@ related:
 
 <!-- ===== 末尾PR表記 ===== -->
 
+<p style="font-size:0.88em;color:#C0392B;margin:16px 0 0;">※2026年11月26日現在、リクロの買取サイトはメンテナンス中です。受付再開までは、ブランドオフの宅配買取をご利用ください。</p>
 <!-- A8 mybest風カード：リクロ（末尾・最終CTA） -->
 <div style="border:2px solid #1E3A5F;border-radius:10px;overflow:hidden;margin:24px 0;box-shadow:0 4px 12px rgba(30,58,95,0.15);">
 <div style="background:linear-gradient(135deg,#1E3A5F,#2A4A75);color:#fff;padding:14px 20px;font-weight:bold;font-size:1.1em;">🏆 まずは価値を確かめたい方へ：【リクロ】無料査定</div>

@@ -400,11 +400,11 @@ related:
 
 <p>人と会わずに比べたい方は、<strong>宅配買取</strong>で金額を聞けます。</p>
 
-<p>リクロは、ブランド品・宝石・金を宅配で買い取るサービスです。</p>
+<p>ブランドオフは、ブランド品を宅配でも買い取っているお店です。</p>
 
 <p>査定料・送料・キャンセル料は無料です。</p>
 
-<p>なお、リクロはコメ兵と同じグループの会社が運営しています。</p>
+<p>なお、ブランドオフはコメ兵と同じグループの会社が運営しています。</p>
 
 <p>宅配専門の別のサービスなので、<strong>コメ兵の店頭と宅配のどちらが合うか</strong>を比べる使い方もできます。</p>
 
@@ -422,9 +422,9 @@ related:
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1VU2+8C40Q+5O4W+2BDBU9" rel="sponsored nofollow" target="_blank" class="green-cta-shine" style="display:block;background:linear-gradient(135deg,#1B6B50,#2E9E77);color:#fff;text-align:center;padding:16px;border-radius:8px;font-weight:bold;text-decoration:none;font-size:1.05em;">ウリエルの無料出張査定を申し込む</a>
 <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B1VU2+8C40Q+5O4W+2BDBU9" alt="">
 <p style="margin:18px 0 8px;font-size:0.9em;color:#555;text-align:center;">ブランドバッグ・財布を、人に会わずに比べたい方は宅配で。</p>
-<p style="margin:0 0 8px;font-size:0.86em;color:#555;text-align:center;">リクロは査定料・送料・キャンセル料が無料です。</p>
-<a href="https://px.a8.net/svt/ejp?a8mat=4B3MEW+3ORPGA+55FU+5YZ77" rel="sponsored nofollow" target="_blank" style="display:block;background:#fff;border:2px solid #1B6B50;color:#1B6B50;text-align:center;padding:13px;border-radius:8px;font-weight:bold;text-decoration:none;font-size:0.98em;">リクロの無料宅配査定を申し込む</a>
-<img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B3MEW+3ORPGA+55FU+5YZ77" alt="">
+<p style="margin:0 0 8px;font-size:0.86em;color:#555;text-align:center;">ブランドオフの宅配は、宅配キット・送料・キャンセル料が無料です。</p>
+<a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9VFTP6+56WW+5YJRM" rel="sponsored nofollow" target="_blank" style="display:block;background:#fff;border:2px solid #1B6B50;color:#1B6B50;text-align:center;padding:13px;border-radius:8px;font-weight:bold;text-decoration:none;font-size:0.98em;">ブランドオフの無料宅配査定を申し込む</a>
+<img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B1SPX+9VFTP6+56WW+5YJRM" alt="">
 </div>
 </div>
 
@@ -519,11 +519,11 @@ related:
 <p style="text-align:center;font-size:0.86em;color:#888;margin:16px 0 10px;">ブランド品を宅配で比べるなら／コメ兵で先に金額を聞くなら</p>
 
 <div style="display:flex;gap:10px;flex-wrap:wrap;margin:0 0 30px;">
-  <a href="https://px.a8.net/svt/ejp?a8mat=4B3MEW+3ORPGA+55FU+5YZ77" rel="sponsored nofollow" target="_blank" style="flex:1;min-width:150px;display:block;background:#fff;border:2px solid #1B6B50;color:#1B6B50;text-align:center;padding:13px;border-radius:8px;font-weight:bold;text-decoration:none;font-size:0.98em;">リクロで宅配査定する</a>
+  <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9VFTP6+56WW+5YJRM" rel="sponsored nofollow" target="_blank" style="flex:1;min-width:150px;display:block;background:#fff;border:2px solid #1B6B50;color:#1B6B50;text-align:center;padding:13px;border-radius:8px;font-weight:bold;text-decoration:none;font-size:0.98em;">ブランドオフで宅配査定する</a>
   <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9H5F6I+3VEM+686ZM" rel="sponsored nofollow" target="_blank" style="flex:1;min-width:150px;display:block;background:#fff;border:2px solid #8E2B4A;color:#8E2B4A;text-align:center;padding:13px;border-radius:8px;font-weight:bold;text-decoration:none;font-size:0.98em;">コメ兵で宅配査定する</a>
 </div>
 <img class="a8-pixel" border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B1VU2+8C40Q+5O4W+2BDBU9" alt="">
-<img class="a8-pixel" border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B3MEW+3ORPGA+55FU+5YZ77" alt="">
+<img class="a8-pixel" border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B1SPX+9VFTP6+56WW+5YJRM" alt="">
 <img class="a8-pixel" border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4B1SPX+9H5F6I+3VEM+686ZM" alt="">
 
 <!-- ===== 今日からやること ===== -->

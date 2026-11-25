@@ -462,10 +462,10 @@ related:
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1VU2+8C40Q+5O4W+2BDBU9" rel="sponsored nofollow" target="_blank" class="green-cta-shine" style="display:block;background:linear-gradient(135deg,#1B6B50,#2E9E77);color:#fff;text-align:center;padding:16px;border-radius:8px;font-weight:bold;text-decoration:none;font-size:1.05em;">ウリエルの無料出張査定を申し込む</a>
 <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B1VU2+8C40Q+5O4W+2BDBU9" alt="">
 <p style="margin:18px 0 8px;font-size:0.9em;color:#555;text-align:center;">家にも人を入れたくない方は、宅配で金額だけ聞く方法もあります。</p>
-<p style="margin:0 0 4px;font-size:0.86em;color:#555;text-align:center;">リクロは査定料・送料・キャンセル料が無料です。</p>
-<p style="margin:0 0 8px;font-size:0.86em;color:#555;text-align:center;">金・宝石・ブランド品が対象です。</p>
-<a href="https://px.a8.net/svt/ejp?a8mat=4B3MEW+3ORPGA+55FU+5YZ77" rel="sponsored nofollow" target="_blank" style="display:block;background:#fff;border:2px solid #1B6B50;color:#1B6B50;text-align:center;padding:13px;border-radius:8px;font-weight:bold;text-decoration:none;font-size:0.98em;">宅配で査定だけ｜リクロの無料集荷を申し込む</a>
-<img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B3MEW+3ORPGA+55FU+5YZ77" alt="">
+<p style="margin:0 0 4px;font-size:0.86em;color:#555;text-align:center;">ブランドオフの宅配は、宅配キット・送料・キャンセル料が無料です。</p>
+<p style="margin:0 0 8px;font-size:0.86em;color:#555;text-align:center;">ブランドバッグ・時計などのブランド品が対象です。</p>
+<a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9VFTP6+56WW+5YJRM" rel="sponsored nofollow" target="_blank" style="display:block;background:#fff;border:2px solid #1B6B50;color:#1B6B50;text-align:center;padding:13px;border-radius:8px;font-weight:bold;text-decoration:none;font-size:0.98em;">宅配で査定だけ｜ブランドオフの無料査定を申し込む</a>
+<img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B1SPX+9VFTP6+56WW+5YJRM" alt="">
 </div>
 </div>
 
