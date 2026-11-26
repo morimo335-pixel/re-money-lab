@@ -1,6 +1,6 @@
 ---
-title: '毛皮のコートは時代遅れ？着ないまま置くのが一番損な理由'
-description: '毛皮のコートは時代遅れなのか。着るかどうかは好みで決めて構いませんが、着ないまま置いた毛皮は硬くなり黄ばみ、値段がつかなくなります。ミンク・セーブルの買取相場と高く売るコツを買取8年が解説します。'
+title: '毛皮・ミンクのコートは時代遅れ？着ないまま置くのが一番損な理由'
+description: '毛皮・ミンクのコートは時代遅れなのか。着るかどうかは好みで決めて構いませんが、着ないまま置いた毛皮は硬くなり黄ばみ、値段がつかなくなります。ミンク・セーブルの買取相場と高く売るコツを買取8年が解説します。'
 pubDate: '2026-05-04'
 heroImage: '../../assets/blog/kegawa-coat-jidai-okure.jpg'
 related:
@@ -53,13 +53,13 @@ related:
 
 <!-- ===== リード内ミニCTA（2026-07-27 Clarity実測スクロール28.6%に基づき前方へ設置） ===== -->
 <div style="background:#F8F4E6;border:1px solid #D4A574;border-radius:8px;padding:16px 18px;margin:28px 0;">
-  <p style="margin:0 0 12px;font-size:0.95em;">相場の一覧を見る前に、手元の1着が今いくらなのかだけ知りたい方へ。査定だけの利用もできます。</p>
-  <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+B1461M+35HU+1HL85U" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#D4A574,#C8923A);color:#fff;text-align:center;padding:15px 20px;border-radius:8px;text-decoration:none;font-weight:bold;box-shadow:0 4px 14px rgba(200,146,58,0.42);">▶ ミンク・フォックスの買取価格を無料で調べる</a>
+  <p style="margin:0 0 12px;font-size:0.95em;">もう着ないと決めている方へ。売るかどうかは、金額を見てから決めて大丈夫です。査定だけの利用もできます。</p>
+  <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+B1461M+35HU+1HL85U" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#D4A574,#C8923A);color:#fff;text-align:center;padding:15px 20px;border-radius:8px;text-decoration:none;font-weight:bold;box-shadow:0 4px 14px rgba(200,146,58,0.42);">▶ 着ないと決めた1着の値段を、無料で聞いてみる</a>
   <img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4B1SPX+B1461M+35HU+1HL85U" alt="">
 </div>
 
 <!-- ===== H2-1：狙いKW「毛皮 コート 時代遅れ」のどんずばの答え（2026-07-29 添削：8番目から最上段へ移動） ===== -->
-<h2>毛皮のコートは時代遅れ？着るかどうかより大事なこと</h2>
+<h2>毛皮・ミンクのコートは時代遅れ？着るかどうかより大事なこと</h2>
 
 <img src="/blog-images/kegawa/k1-h2.webp" alt="毛皮のコートは時代遅れ？「売れない」は誤解です" width="1200" height="1661" loading="lazy" decoding="async" style="width:100%;height:auto;display:block;margin:26px auto;border-radius:10px;" />
 
@@ -140,6 +140,19 @@ related:
 <p>素材とタグと状態しだいで、まとまった金額になります。</p>
 
 <p>まずは素材別の買取相場から見ていきます。</p>
+
+<!-- ===== 分かれ道BOX（2026-11-26：読者の多くは「着ていいか」で来る→着る人／着ない人で道を分ける） ===== -->
+<div style="border:2px solid #C8923A;border-radius:10px;overflow:hidden;margin:32px 0;">
+<div style="background:#FFF3D6;padding:12px 18px;font-weight:bold;color:#37474F;font-size:1.05em;">🧭 その1着、あなたはどっち？</div>
+<div style="padding:18px 20px;background:#fff;">
+<p style="margin:0 0 6px;font-weight:bold;color:#1E3A5F;">👗 まだ着たい・手元に残したい</p>
+<p style="margin:0 0 18px;font-size:0.95em;line-height:1.8;">それで大丈夫です。湿気の少ない場所に吊るし、ときどき風を通すだけでも傷みはゆっくりになります。作り替える・譲る方法は、このあとの「親の毛皮どうする？5つの選択肢」で紹介しています。</p>
+<p style="margin:0 0 6px;font-weight:bold;color:#C0392B;">🧥 もう着ないと決めている</p>
+<p style="margin:0 0 12px;font-size:0.95em;line-height:1.8;">傷む前に、値段だけ聞いておくのがいちばん損をしません。売るかどうかは、金額を見てから決めて構いません。</p>
+<a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+B1461M+35HU+1HL85U" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#D4A574,#C8923A);color:#fff;text-align:center;padding:15px 20px;border-radius:8px;text-decoration:none;font-weight:bold;box-shadow:0 4px 14px rgba(200,146,58,0.42);">▶ 着ないと決めた1着の値段を、無料で聞いてみる</a>
+<p style="margin:8px 0 0;font-size:0.82em;color:#888;text-align:center;">PR｜福ちゃん 毛皮買取（査定料・キャンセル料0円）</p>
+</div>
+</div>
 
 <!-- ===== H2-2（2026-07-29 Phase4：旧H2-2「素材別相場」＋旧H2-3「ミンク相場」を統合。H2を9本→7本へ）===== -->
 <h2>毛皮の買取相場｜素材別とミンクの本音価格</h2>
@@ -342,7 +355,7 @@ related:
 <div style="padding:24px 24px 12px 24px;">
 <div style="margin:0 0 14px 0;font-size:1.4em;font-weight:bold;color:#1E3A5F;">福ちゃん 毛皮買取</div>
 <p style="margin:0 0 16px 0;color:#666;font-size:0.95em;line-height:1.7;">テレビCMでもおなじみ。ミンク・セーブル・チンチラなど高級毛皮の正確な査定が強み。女性査定士の指名も可能で安心。</p>
-<p style="margin:0 0 10px 0;font-weight:bold;color:#C8923A;font-size:0.95em;">▼ 母の毛皮が今いくらか、まず知りたい方はこちら</p>
+<p style="margin:0 0 10px 0;font-weight:bold;color:#C8923A;font-size:0.95em;">▼ もう着ない1着が今いくらか、先に知りたい方はこちら</p>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+B1461M+35HU+1HL85U" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#D4A574,#B8884D);color:#fff;text-align:center;padding:16px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.05em;margin-top:8px;box-shadow:0 4px 12px rgba(212,165,116,0.35);">▶ 福ちゃんで無料査定してみる</a></div>
 </div>
 
