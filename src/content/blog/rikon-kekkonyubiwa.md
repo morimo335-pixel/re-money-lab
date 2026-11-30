@@ -159,67 +159,29 @@ related:
 <div>刻印・傷・変形・石の取れ — どれも素材価値はゼロにならない。「もう価値ない」と思って捨てるのが一番損。</div>
 </div>
 
-<h2>婚約指輪は離婚で売る？返す？元業界人の結論</h2>
+<h2>離婚後の婚約指輪は返す？売る？</h2>
 
-<img src="/blog-images/rikon/r2-h2.webp" alt="婚約指輪は離婚で売る？返す？元業界人の結論" width="1200" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:10px;margin:22px 0;">
+<img src="/blog-images/rikon/r2-h2.webp" alt="離婚後の婚約指輪は返す？売る？" width="1200" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:10px;margin:22px 0;">
 
-<p>結婚指輪の話をしてきましたが、<strong>婚約指輪はどうすればいいの？</strong>と迷われる方がとても多いポイントです。「婚約指輪 売る 離婚」というキーワードは検索でもよく見られる頻出問題。結論からお伝えします。</p>
+<p>結婚指輪と一緒に、<strong>婚約指輪はどうすればいいの？</strong>と迷われる方もとても多いです。</p>
 
 <div style="background:#FFF8E1;border-left:5px solid #C8923A;border-radius:6px;padding:18px 22px;margin:28px 0;">
-<div style="font-size:13px;color:#C8923A;font-weight:bold;margin-bottom:6px;">💡 結論</div>
-<div>婚約指輪は法的には<strong>「妻への贈与」扱いが原則</strong>で、婚姻が成立した後の離婚なら<strong>返還義務はなし・売却OK</strong>。現場感覚では離婚時の婚約指輪の<strong>9割以上が売却</strong>を選択。ただし、揉めそうな場合は弁護士に相談するのが安全。</div>
+<div style="font-size:13px;color:#C8923A;font-weight:bold;margin-bottom:6px;">💡 解決策（結論）</div>
+<div>✅ 一度でも入籍したあとの離婚なら、婚約指輪は原則返さなくていい<br>✅ 売るなら、結婚指輪と同じ流れで鑑定書・保証書をそろえて2〜3社に出す<br>✅ 相手と揉めそうなときは、売る前に弁護士へ相談する</div>
 </div>
 
-<h3>法律上：婚約指輪は「贈与」扱いが原則</h3>
+<p>婚約指輪は、民法上「<strong>結婚することを条件にした贈り物</strong>」と考えられてきました。入籍した時点でその条件は満たされているので、あとで離婚しても<strong>返す義務は原則ありません</strong>。現場でも、元の配偶者に返したというケースはほとんど見たことがありません。</p>
 
-<img src="/blog-images/rikon/r2-h3a.webp" alt="法律上：婚約指輪は「贈与」扱いが原則" width="1200" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:10px;margin:22px 0;">
+<p>※一般的な考え方です。具体的に揉めそうな場合は弁護士に相談してください。</p>
 
-<p>民法上、婚約指輪は「<strong>将来の婚姻成立を条件とした贈与</strong>」とされてきました。婚姻が成立した（一度でも入籍した）後の離婚なら、<strong>返還義務は原則ありません</strong>。例外として、結婚式前の婚約破棄（婚姻不成立）の場合のみ返還義務が生じます。</p>
-
-<p>※民法解釈は一般的な見解です。具体的なケースで揉めそうな場合は弁護士に相談してください。</p>
+<p>入籍する前に別れた（婚約破棄）場合は、考え方がまったく違います。こちらは別の記事で詳しくまとめました。</p>
 
 <div style="background:#E3F2FD;border-left:5px solid #1E3A5F;border-radius:6px;padding:18px 22px;margin:20px 0;box-shadow:0 2px 4px rgba(0,0,0,0.05);">
 <div style="font-size:12px;color:#1E3A5F;font-weight:bold;letter-spacing:0.05em;margin-bottom:8px;">▶ あわせて読みたい</div>
-<p style="margin:0;"><a href="https://re-money-lab.com/konyaku-yubiwa-uru/" style="color:#1E3A5F;text-decoration:none;font-weight:bold;font-size:17px;line-height:1.5;display:block;">📖 婚約指輪を売るならどこ？買取8年が相場と判断基準5選解説（形見・婚約破棄も対応） →</a></p>
+<p style="margin:0;"><a href="https://re-money-lab.com/konyaku-yubiwa-uru/" style="color:#1E3A5F;text-decoration:none;font-weight:bold;font-size:17px;line-height:1.5;display:block;">📖 婚約破棄の指輪、返す義務は？売っていい条件と相場 →</a></p>
 </div>
 
-<h3>業界人の現場感覚：離婚時の婚約指輪は9割以上が売却</h3>
-
-<p>離婚に伴う指輪売却を実際に担当した感覚で言うと、「婚約指輪を元配偶者に返した」というケースはほぼゼロです。理由はシンプルで、<strong>高価な物（30〜100万円が多い）を返すより、自分の再出発資金に充てたい心理が圧倒的</strong>だからです。</p>
-
-<img src="/blog-images/rikon/r-9wari.webp" alt="離婚時の婚約指輪は9割以上が売却" width="1200" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:10px;margin:22px 0;">
-
-<p>元配偶者側も「返してほしい」と言うケースは稀。こだわって揉めるより穏便に手放す方が多い、というのが正直なところです。</p>
-
-<h3>「売る」「返す」「保管」「譲る」4つの選択肢</h3>
-
-<table style="width:100%;border-collapse:collapse;margin:18px 0;font-size:0.95em;">
-<thead>
-<tr style="background:#1E3A5F;color:#fff;">
-<th style="padding:10px;border:1px solid #ddd;text-align:left;">選択肢</th>
-<th style="padding:10px;border:1px solid #ddd;text-align:left;">推奨度</th>
-<th style="padding:10px;border:1px solid #ddd;text-align:left;">向いている人</th>
-</tr>
-</thead>
-<tbody>
-<tr><td style="padding:10px;border:1px solid #ddd;"><strong>売る</strong></td><td style="padding:10px;border:1px solid #ddd;">⭐⭐⭐⭐⭐</td><td style="padding:10px;border:1px solid #ddd;">再出発資金を作りたい・物理的に手放したい</td></tr>
-<tr style="background:#F5F5F5;"><td style="padding:10px;border:1px solid #ddd;">返す</td><td style="padding:10px;border:1px solid #ddd;">⭐</td><td style="padding:10px;border:1px solid #ddd;">元配偶者と良好な関係・気持ちの整理を優先</td></tr>
-<tr><td style="padding:10px;border:1px solid #ddd;">保管</td><td style="padding:10px;border:1px solid #ddd;">⭐⭐</td><td style="padding:10px;border:1px solid #ddd;">娘に将来譲る予定がある</td></tr>
-<tr style="background:#F5F5F5;"><td style="padding:10px;border:1px solid #ddd;">寄付・譲渡</td><td style="padding:10px;border:1px solid #ddd;">⭐⭐⭐</td><td style="padding:10px;border:1px solid #ddd;">お金より気持ちの清算を優先</td></tr>
-</tbody>
-</table>
-
-<h3>売る場合に押さえておきたい3つのポイント</h3>
-
-<ul>
-<li>婚約指輪は<strong>購入時の保証書・鑑定書</strong>があると査定額が1.5倍に</li>
-<li>ダイヤモンドの<strong>カラット数・グレード・カット情報</strong>をスマホで撮影</li>
-<li>査定額に不満なら無理に売らずキャンセル可能（<strong>複数業者で相見積もり</strong>が鉄則）</li>
-</ul>
-
-<div style="background:#E0F2F1;border-left:4px solid #00695C;color:#004D40;padding:16px 22px;margin:22px 0;border-radius:4px;">
-<strong>💡 業界人ワンポイント：</strong>婚約指輪の返還義務について揉めそうな場合は、弁護士に相談するのが安全です。ただ、私の現場感覚では「返してほしい」と元配偶者から言われるケースは1割未満。ほとんどは穏便に売却で清算されています。
-</div>
+<p>売ると決めた方は、ダイヤの<strong>カラット数・グレードが書かれた鑑定書</strong>を先に探しておくと、査定がぐっと進めやすくなります。</p>
 
 <div style="background:#F8F4E6;border:1px solid #D4A574;border-radius:8px;padding:16px 18px;margin:28px 0;">
   <p style="margin:0 0 12px;font-size:0.95em;">返さずに売ると決めた方は、先に今の価値を知っておくと迷いがなくなります。</p>
@@ -411,7 +373,7 @@ related:
 
 <h3>Q2. 婚約指輪は離婚時に返さないといけない？</h3>
 
-<p>民法上、<strong>婚姻が成立した後の離婚なら原則返還義務はありません</strong>。結婚式前の婚約破棄（婚姻不成立）の場合のみ返還義務が生じます。詳しくは本記事の「婚約指輪は離婚で売る？返す？元業界人の結論」セクションを参照してください。</p>
+<p>民法上、<strong>婚姻が成立した後の離婚なら原則返還義務はありません</strong>。結婚式前の婚約破棄（婚姻不成立）の場合のみ返還義務が生じます。詳しくは本記事の「離婚後の婚約指輪は返す？売る？」の章をご覧ください。</p>
 
 <p>※民法解釈は一般的な見解です。揉めそうな場合は弁護士に相談を推奨します。</p>
 
