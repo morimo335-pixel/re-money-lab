@@ -220,7 +220,7 @@ H2-3：古いお酒を高く売る7つのコツ
 <p>近所のリサイクルショップに持ち込んで「ウイスキー一本¥500」と提示された…という嘆きはよくあります。ラベルの微妙な違い（旧ボトル形状・特級表示・容量違い）を見極められない店だと、本来¥90,000の山崎18年を<strong>1/180の値段</strong>で買い叩かれます。お酒専門査定士が在籍する業者一択です。</p>
 
 <h3>コツ⑦ キャンペーンを戦略的に使う</h3>
-<p>多くの買取業者が期間限定の上乗せキャンペーンを実施しています。<strong>福ちゃんは2026年5月、抽選で最大¥100,000上乗せ</strong>のキャンペーンを実施中。こうしたタイミングを逃さず使うと、市場相場以上のリターンが狙えます。</p>
+<p>多くの買取業者が期間限定の上乗せキャンペーンを実施しています。福ちゃんも時期によって上乗せキャンペーンを行うことがあるので、<strong>申し込む前に公式サイトで今のキャンペーンを確認</strong>しておくと損がありません。</p>
 
 <!-- 業界人BOX③ -->
 <div style="background:#E0F2F1;border-left:4px solid #00695C;color:#004D40;padding:16px 22px;margin:22px 0;border-radius:4px;">
@@ -314,7 +314,7 @@ H2-5：お酒のおすすめ買取業者【福ちゃん】
 </div>
 <div style="padding:24px;">
 <p style="font-size:1.15em;font-weight:bold;color:#1E3A5F;margin:0 0 12px 0;">買取の福ちゃん（お酒買取）</p>
-<p style="margin:0 0 16px 0;line-height:1.8;color:#333;">2026年5月限定キャンペーン実施中。<strong>抽選で最大¥100,000上乗せ</strong>の特典付き。山崎・響・マッカラン・十四代まで全銘柄対応。査定料・出張料・キャンセル料すべて無料。</p>
+<p style="margin:0 0 16px 0;line-height:1.8;color:#333;">山崎・響・マッカラン・十四代まで全銘柄対応。査定料・出張料・キャンセル料すべて無料。</p>
 <table style="width:100%;border-collapse:collapse;margin:0 0 18px 0;font-size:0.92em;">
 <tr><td style="padding:8px 12px;background:#F8F4E6;border:1px solid #E8D9B5;font-weight:bold;width:35%;">対応エリア</td><td style="padding:8px 12px;border:1px solid #E8D9B5;">全国（北海道〜沖縄）</td></tr>
 <tr><td style="padding:8px 12px;background:#F8F4E6;border:1px solid #E8D9B5;font-weight:bold;">買取方法</td><td style="padding:8px 12px;border:1px solid #E8D9B5;">出張・宅配・店頭の3パターン</td></tr>
@@ -324,7 +324,7 @@ H2-5：お酒のおすすめ買取業者【福ちゃん】
 </table>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+AV5TZU+35HU+1NJK7M" rel="sponsored nofollow" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#E8B658,#C8923A);color:#fff;text-align:center;padding:18px;border-radius:10px;text-decoration:none;font-weight:bold;font-size:1.15em;box-shadow:0 6px 14px rgba(200,146,58,0.4);">▶ 公式サイトで無料査定を申し込む</a>
 <img class="a8-pixel" border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4B1SPX+AV5TZU+35HU+1NJK7M" alt="">
-<p style="font-size:0.85em;color:#666;margin:12px 0 0 0;text-align:center;">※未成年（19歳以下）・1世帯2回以上の申込はキャンペーン対象外。LP掲載の酒商品が成果対象です。</p>
+<p style="font-size:0.85em;color:#666;margin:12px 0 0 0;text-align:center;">※未成年（19歳以下）・1世帯2回以上の申込はキャンペーン対象外。キャンペーンの対象条件は公式サイトでご確認ください。</p>
 </div>
 </div>
 
@@ -447,7 +447,7 @@ H2-9：業界人コラム：2026年酒税法改正と古酒市場の未来
 <span style="background:transparent;color:rgba(255,255,255,0.7);border:1px solid rgba(255,255,255,0.4);padding:3px 10px;border-radius:12px;font-size:0.8em;">PR</span>
 </div>
 <div style="padding:18px 22px;">
-<p style="margin:0 0 14px 0;line-height:1.7;color:#333;"><strong>福ちゃん</strong>のお酒買取は1点から無料・出張料無料・キャンセル料無料。2026年5月限定の<strong>最大¥100,000上乗せキャンペーン</strong>実施中です。</p>
+<p style="margin:0 0 14px 0;line-height:1.7;color:#333;"><strong>福ちゃん</strong>のお酒買取は1点から無料・出張料無料・キャンセル料無料。開催中のキャンペーンは公式サイトで確認できます。</p>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+AV5TZU+35HU+1NJK7M" rel="sponsored nofollow" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#E8B658,#C8923A);color:#fff;text-align:center;padding:14px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.05em;box-shadow:0 4px 10px rgba(200,146,58,0.35);">▶ 福ちゃんでお酒の無料査定を申し込む</a>
 <img class="a8-pixel" border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4B1SPX+AV5TZU+35HU+1NJK7M" alt="">
 </div>

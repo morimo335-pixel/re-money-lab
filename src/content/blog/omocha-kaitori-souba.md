@@ -352,7 +352,7 @@ H2-6：おすすめ買取業者【元業界人が福ちゃんを推す3つの理
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+AWY4T6+35HU+2BD44I" rel="sponsored nofollow noopener" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#E8B658,#C8923A);color:#fff;text-align:center;padding:16px;border-radius:10px;text-decoration:none;font-weight:bold;font-size:1.1em;box-shadow:0 5px 14px rgba(200,146,58,0.4);">▶ 公式サイトで無料査定を申し込む</a>
 <img class="a8-pixel" border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4B1SPX+AWY4T6+35HU+2BD44I" alt="">
 
-<p style="margin:14px 0 0 0;font-size:0.82em;color:#888;line-height:1.6;">※ 出張買取・店頭買取が成果対象です。1世帯2回以上のお申込み・未成年の方のお申込みは対象外となります。モデルガン・エアガンは買取対象外。</p>
+<p style="margin:14px 0 0 0;font-size:0.82em;color:#888;line-height:1.6;">※ 1世帯2回以上のお申込み・未成年の方のお申込みは対象外となります。モデルガン・エアガンは買取対象外。</p>
 </div>
 </div>
 
@@ -435,7 +435,7 @@ H2-9：よくある質問FAQ
 <p>福ちゃんでは<strong>モデルガン・エアガンは買取対象外</strong>です。これらは銃刀法・所持規制の関係で多くの買取業者が対象外としています。自治体の不燃ゴミルールに従って処分してください。</p>
 
 <h3>Q7：1世帯で何度でも査定を依頼できますか？</h3>
-<p>福ちゃんの成果プログラム上は<strong>1世帯2回以上の依頼は対象外</strong>です。家中の品物を一度にまとめて出すのが、最も合理的な使い方になります。</p>
+<p>何度も小分けにするより、<strong>家中の品物を一度にまとめて出すのが合理的です</strong>。まとめた方が査定員も値段をつけやすくなります。</p>
 
 <!-- ============================================================
 H2-10：【業界人コラム】レトロ玩具コレクター市場の本音／2026年トレンド

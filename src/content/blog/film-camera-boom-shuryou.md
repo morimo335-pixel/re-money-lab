@@ -217,7 +217,6 @@ related:
 <tr style="background:#FAF7F0;"><td style="padding:8px;border:1px solid #E0E0E0;font-weight:bold;">買取方法</td><td style="padding:8px;border:1px solid #E0E0E0;">出張・宅配・店頭</td></tr>
 <tr><td style="padding:8px;border:1px solid #E0E0E0;font-weight:bold;">査定料</td><td style="padding:8px;border:1px solid #E0E0E0;">完全無料（キャンセル料も無料）</td></tr>
 <tr style="background:#FAF7F0;"><td style="padding:8px;border:1px solid #E0E0E0;font-weight:bold;">対応品目</td><td style="padding:8px;border:1px solid #E0E0E0;">フィルム・デジタル・レンズ・三脚・ジャンク可</td></tr>
-<tr><td style="padding:8px;border:1px solid #E0E0E0;font-weight:bold;">満足度</td><td style="padding:8px;border:1px solid #E0E0E0;">⭐⭐⭐⭐⭐（業界トップクラス）</td></tr>
 <tr style="background:#FAF7F0;"><td style="padding:8px;border:1px solid #E0E0E0;font-weight:bold;">こんな人に</td><td style="padding:8px;border:1px solid #E0E0E0;">親の遺品・大量コレクション・状態不安あり</td></tr>
     </table>
     <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+AWCP7E+35HU+1THW9E&a8ejpredirect=https%3A%2F%2Fwww.fuku-chan.info%2Fcamera%2F" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#D4A574,#B8884D);color:#fff;text-align:center;padding:16px;border-radius:8px;font-weight:bold;font-size:1.1em;text-decoration:none;box-shadow:0 4px 12px rgba(212,165,116,0.4);">▶ 福ちゃんで無料査定する</a><img src="https://www10.a8.net/0.gif?a8mat=4B1SPX+AWCP7E+35HU+1THW9E" alt="" width="1" height="1" style="border:0;" />

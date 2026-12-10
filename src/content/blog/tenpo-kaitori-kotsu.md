@@ -142,7 +142,7 @@ H2-3：信頼できる買取店の見分け方5項目
 <h2>信頼できる買取店の見分け方5項目｜元業界人の本音</h2>
 
 <div style="background:#FFF8E1;border-left:4px solid #C8923A;padding:15px 20px;margin:20px 0;border-radius:4px;">
-  <p style="margin:0;"><strong style="color:#C8923A;">💡 結論：</strong>信頼できる店の見分け方は<strong>①古物商許可番号の表示 ②査定根拠を口頭で説明 ③即金or振込を選べる ④AI査定または資格保有者在籍 ⑤確定率・口コミ公開</strong>の5項目。大手チェーンならほぼ全項目クリアしますが、個人店は見極めが必要です。</p>
+  <p style="margin:0;"><strong style="color:#C8923A;">💡 結論：</strong>信頼できる店の見分け方は<strong>①古物商許可番号の表示 ②査定根拠を口頭で説明 ③即金or振込を選べる ④AI査定または資格保有者在籍 ⑤口コミ・取引実績の公開</strong>の5項目。大手チェーンならほぼ全項目クリアしますが、個人店は見極めが必要です。</p>
 </div>
 
 <h3>① 古物商許可番号が店頭・サイトに明示されている</h3>
@@ -157,8 +157,8 @@ H2-3：信頼できる買取店の見分け方5項目
 <h3>④ AI査定または有資格者（GIA・宝石鑑定士など）が在籍</h3>
 <p>2026年の大手チェーンでは、コメ兵がAI画像査定を導入し<strong>過去数百万件の取引データから瞬時に標準価格を算出</strong>する体制を整えています。宝飾品なら<strong>GIA（米国宝石学会）G.G.資格</strong>保有者が在籍する店が安心。査定員の個人的な好み・気分で価格が左右される店は避けましょう。</p>
 
-<h3>⑤ 確定率・口コミ・成約データが公開されている</h3>
-<p>例えばコメ兵店頭買取は<strong>確定率96.96%</strong>（100人中97人が提示価格に納得して売却完了）と公開しています。このような透明性のあるデータを出している店は、価格設定に自信がある証拠です。</p>
+<h3>⑤ 口コミ・取引実績が公開されている</h3>
+<p>大手チェーンの多くは、査定の仕組みや取引実績を公式サイトで公開しています。こうした情報を自分から出している店は、価格設定に自信がある証拠です。</p>
 
 <div style="background:#E0F2F1;border-left:4px solid #00695C;border-radius:6px;padding:18px;margin:20px 0;">
   <p style="margin:0 0 8px 0;font-weight:bold;color:#004D40;">💡 業界人ワンポイント</p>
@@ -316,12 +316,12 @@ H2-7：おすすめの店舗買取はどこ？コメ兵店頭の本音レビュ�
 <h2>おすすめの店舗買取はどこ？コメ兵店頭の本音レビュー</h2>
 
 <div style="background:#FFF8E1;border-left:4px solid #C8923A;padding:15px 20px;margin:20px 0;border-radius:4px;">
-  <p style="margin:0;"><strong style="color:#C8923A;">💡 結論：</strong>ブランド品・宝飾品・時計を売るなら、現時点で最もおすすめの店舗買取は<strong>コメ兵店頭買取</strong>です。理由は<strong>東証上場・年間140万件の成約データ・AI画像査定5分・確定率96.96%</strong>の4点。論理的な査定説明があるため、買い叩かれ不安が一番少ない大手です。</p>
+  <p style="margin:0;"><strong style="color:#C8923A;">💡 結論：</strong>ブランド品・宝飾品・時計を売るなら、現時点で最もおすすめの店舗買取は<strong>コメ兵店頭買取</strong>です。理由は<strong>東証上場・年間140万件の成約データ・AI画像査定5分</strong>の3点。論理的な査定説明があるため、買い叩かれ不安が一番少ない大手です。</p>
 </div>
 
 <h3>コメ兵 店頭買取｜2026年最もおすすめできる理由</h3>
 
-<p>コメ兵は東証上場の老舗リユース企業で、2026年現在<strong>360名以上の専門バイヤー</strong>が在籍。査定プロセスにAI画像査定を導入し、過去数百万件の取引データから5分で標準価格を算出する体制を整えています。これにより査定員の主観を排除し、<strong>「なぜこの価格なのか」を論理的に説明できる</strong>のが最大の強み。確定率96.96%という数値は、ほぼすべての来店者が提示価格に納得して売却完了している証拠です。</p>
+<p>コメ兵は東証上場の老舗リユース企業で、2026年現在<strong>360名以上の専門バイヤー</strong>が在籍。査定プロセスにAI画像査定を導入し、過去数百万件の取引データから5分で標準価格を算出する体制を整えています。これにより査定員の主観を排除し、<strong>「なぜこの価格なのか」を論理的に説明できる</strong>のが最大の強み。</p>
 
 <p>大阪では、ミナミ（難波）の旗艦店に加えて、2025年6月に心斎橋にも新店舗「KOMEHYO OSAKA SHINSAIBASHI」がオープンしており、関西在住の方には特にアクセスしやすい体制が整っています。コメ兵梅田の店舗詳細レビューは下記の関連記事を参照してください。</p>
 
@@ -337,7 +337,7 @@ H2-7：おすすめの店舗買取はどこ？コメ兵店頭の本音レビュ�
 <ul style="margin:0 0 18px 0;padding-left:1.3em;line-height:1.9;">
 <li>東証上場・年間140万件の成約データで論理的査定</li>
 <li>AI画像査定で5分回答・店頭で即日現金化</li>
-<li>確定率96.96%・360名以上の専門バイヤーが在籍</li>
+<li>360名以上の専門バイヤーが在籍</li>
 </ul>
 <div style="text-align:center;margin:18px 0 0 0;">
 <span style="display:inline-block;background:#FFEB3B;color:#E74C3C;font-weight:bold;font-size:0.95em;padding:5px 22px;border-radius:3px;letter-spacing:0.03em;box-shadow:0 2px 4px rgba(0,0,0,0.08);">＼ 来店予約 1分で完了 ／</span>
@@ -432,7 +432,7 @@ H2-9：まとめ
 
 <!-- ===== shineバナー2社横並び ===== -->
 <div style="display:flex;gap:12px;flex-wrap:wrap;margin:30px 0;">
-  <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9GJZKQ+3VEM+BX3J6" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="flex:1;min-width:200px;display:block;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;text-align:center;padding:18px 12px;border-radius:10px;text-decoration:none;font-weight:bold;font-size:1.0em;box-shadow:0 4px 14px rgba(26,188,156,0.42);">💎 コメ兵 店頭買取<br><span style="font-size:0.82em;font-weight:normal;">上場・AI査定5分・確定率96.96%</span></a>
+  <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9GJZKQ+3VEM+BX3J6" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="flex:1;min-width:200px;display:block;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;text-align:center;padding:18px 12px;border-radius:10px;text-decoration:none;font-weight:bold;font-size:1.0em;box-shadow:0 4px 14px rgba(26,188,156,0.42);">💎 コメ兵 店頭買取<br><span style="font-size:0.82em;font-weight:normal;">上場・AI査定5分</span></a>
   <a href="https://af.moshimo.com/af/c/click?a_id=5533260&p_id=5634&pc_id=15507&pl_id=72760" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="flex:1;min-width:200px;display:block;background:linear-gradient(135deg,#D4A574,#C8923A);color:#fff;text-align:center;padding:18px 12px;border-radius:10px;text-decoration:none;font-weight:bold;font-size:1.0em;box-shadow:0 4px 12px rgba(200,146,58,0.35);">🔍 PREMIER VALUE<br><span style="font-size:0.82em;font-weight:normal;">最大80社一括査定・最高値即発見</span></a>
 </div>
 

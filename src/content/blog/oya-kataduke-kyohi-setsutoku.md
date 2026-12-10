@@ -247,27 +247,27 @@ related:
 </div>
 
 <!-- ===== H2-6 ===== -->
-<h2>親が動いた3つの成功事例｜公開情報・統計から構成した典型例</h2>
+<h2>親が動きやすい3つのきっかけ｜よくある典型パターン</h2>
 
 <!-- 💡 解決策（結論） -->
 <div style="background:#FFF8E1;border-left:4px solid #C8923A;padding:18px 22px;margin:24px 0;border-radius:4px;">
 <p style="margin:0 0 8px 0;"><strong style="color:#C8923A;">💡 解決策（結論）</strong></p>
 <ul style="margin:0;padding-left:1.4em;line-height:1.85;">
-<li><span style="color:#27AE60;">✅</span> <strong>共通点：3事例とも「親を変えようとしていない」</strong></li>
+<li><span style="color:#27AE60;">✅</span> <strong>共通点：3つとも「親を変えようとしていない」</strong></li>
 <li><span style="color:#27AE60;">✅</span> <strong>共通点：「親が自分で決めた」と感じられる入口を作っている</strong></li>
 <li><span style="color:#27AE60;">✅</span> <strong>外部のきっかけ1つで、半年膠着が1週間で動き出すこともある</strong></li>
 </ul>
 </div>
 
 <ul>
-<li><strong>事例①｜40代主婦・小林さん</strong>：「捨てて！」で喧嘩を繰り返す→整理収納アドバイザー2級取得→「親が主役・子はアシスタント」のコーチング姿勢で週1回・半年間で<strong>実家の物品3分の2を円満に削減</strong>。</li>
-<li><strong>事例②｜50代会社員・天野さん</strong>：何年も平行線→親が愛読する新聞の「空き家リスク」特集を見て態度急変→自ら整理を開始。<strong>客観的な第三者（メディア）の権威</strong>は子の正論より説得力大。</li>
-<li><strong>事例③｜40代主婦・田中さん</strong>：実母が罪悪感で動けない→<strong>買取査定士を実家に呼ぶ</strong>→「これは需要があり次の世代に喜ばれます」の説明で実母が<strong>「物を無駄にする罪人」から「価値を還元する主体」へ心理転換</strong>、生前整理が一気に前進。</li>
+<li><strong>パターン①｜子が「アシスタント役」に回る</strong>：「捨てて！」で喧嘩を繰り返すより、整理収納の考え方を学んで「親が主役・子はアシスタント」の姿勢に切り替える。週1回など少しずつ進めると、親も自分のペースで物を減らしやすくなります。</li>
+<li><strong>パターン②｜第三者の情報がきっかけになる</strong>：子の正論には反発しても、親が普段読んでいる新聞やテレビの「空き家のリスク」のような話には耳を傾けることがあります。<strong>客観的な第三者の情報</strong>は、子の説得より響きやすいのです。</li>
+<li><strong>パターン③｜買取査定士に価値を説明してもらう</strong>：罪悪感で手放せない親には、<strong>買取査定士を実家に呼ぶ</strong>のが効きます。「これは需要があり、次の人に喜ばれます」と説明されると、「物を無駄にする」気持ちが「価値を次に渡す」気持ちに変わり、整理が前に進みやすくなります。</li>
 </ul>
 
 <div style="background:#E0F2F1;border:4px solid #00695C;border-radius:8px;padding:18px 22px;margin:28px 0;">
 <p style="margin:0 0 10px 0;"><strong style="color:#004D40;">💡 業界人ワンポイント</strong></p>
-<p style="margin:0;line-height:1.85;">3つの事例の共通点は<strong>「親を変えようとしていない」</strong>こと。資格取得・新聞記事・査定士、すべて<strong>「親が自分で決めた」と感じられる入口</strong>を用意しているのが本質。生前整理サービス市場は<strong>2026年度280億円規模（前年比+9%）</strong>と急成長中で、相談先の選択肢は大きく広がっています。</p>
+<p style="margin:0;line-height:1.85;">3つのパターンの共通点は<strong>「親を変えようとしていない」</strong>こと。子の姿勢・新聞記事・査定士、すべて<strong>「親が自分で決めた」と感じられる入口</strong>を用意しているのが本質です。生前整理を手伝うサービスも増えているので、家族だけで抱え込まず相談先を使ってください。</p>
 </div>
 
 <!-- ===== H2-7 まとめ ===== -->

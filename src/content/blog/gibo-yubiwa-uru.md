@@ -527,7 +527,6 @@ related:
 <span style="display:inline-block;background:#FFEB3B;color:#E74C3C;font-weight:bold;font-size:0.95em;padding:5px 22px;border-radius:3px;letter-spacing:0.03em;box-shadow:0 2px 4px rgba(0,0,0,0.08);">＼ 無料査定・出張費0円 ／</span>
 </div>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1VU2+8C40Q+5O4W+2BDBU9" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;text-align:center;padding:16px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.05em;margin-top:10px;box-shadow:0 4px 14px rgba(26,188,156,0.42);">▶ ウリエルの無料査定を申し込む</a>
-<p style="text-align:center;font-size:0.82em;color:#888;margin:8px 0 0 0;">公式サイト：<a href="https://px.a8.net/svt/ejp?a8mat=4B1VU2+8C40Q+5O4W+2BDBU9" rel="sponsored nofollow" target="_blank" style="color:#1565C0;text-decoration:underline;">https://px.a8.net/svt/ejp?a8mat=4B1VU2+8C40Q+5O4W+2BDBU9</a></p>
 <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B1VU2+8C40Q+5O4W+2BDBU9" alt="">
 </div>
 </div>
@@ -553,7 +552,6 @@ related:
 <span style="display:inline-block;background:#FFEB3B;color:#E74C3C;font-weight:bold;font-size:0.95em;padding:5px 22px;border-radius:3px;letter-spacing:0.03em;box-shadow:0 2px 4px rgba(0,0,0,0.08);">＼ 無料査定・キャンセル無料 ／</span>
 </div>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+AYQFMI+35HU+HV7V6" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;text-align:center;padding:16px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.05em;margin-top:10px;box-shadow:0 4px 14px rgba(26,188,156,0.42);">▶ 福ちゃんの無料査定を申し込む</a>
-<p style="text-align:center;font-size:0.82em;color:#888;margin:8px 0 0 0;">公式サイト：<a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+AYQFMI+35HU+HV7V6" rel="sponsored nofollow" target="_blank" style="color:#1565C0;text-decoration:underline;">https://px.a8.net/svt/ejp?a8mat=4B1SPX+AYQFMI+35HU+HV7V6</a></p>
 <img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4B1SPX+AYQFMI+35HU+HV7V6" alt="">
 </div>
 </div>

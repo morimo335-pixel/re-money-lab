@@ -217,7 +217,7 @@ related:
 <p style="margin:0 0 12px 0;font-weight:bold;color:#5D4037;font-size:1.05em;">🎯 あなたはどのタイプ？</p>
 <ul style="margin:0;padding-left:1.4em;line-height:2;">
 <li><strong>「とにかく失敗したくない。大手に安心して任せたい」</strong>→ <strong>コメ兵</strong>。創業70年超・<strong>300人以上の鑑定士</strong>が真贋やパーツを正確に評価し、減額理由まで丁寧に説明。時計の知識がなくても騙される心配がありません（<a href="/komehyo-evaluation/" style="color:#5D4037;font-weight:600;">コメ兵の評判</a>）</li>
-<li><strong>「外に持ち歩きたくない・今日中に現金が欲しい」</strong>→ <strong>ウリエル</strong>。自宅に査定士が来てその場で現金化。もとは遺品整理がルーツで、<strong>時計以外に実家整理で出た着物・カメラ・食器もまとめて出張で片付けたい人に最適</strong>。<strong>※対応は関東・中部・関西ほかエリア限定（要確認）</strong></li>
+<li><strong>「外に持ち歩きたくない・今日中に現金が欲しい」</strong>→ <strong>ウリエル</strong>。自宅に査定士が来てその場で現金化。もとは遺品整理がルーツで、<strong>時計以外に実家整理で出た着物・カメラ・食器もまとめて出張で片付けたい人に最適</strong>。<strong>※対応は関東・中部・関西ほかエリア限定（お住まいの地域が対象かは公式サイトで確認してください）</strong></li>
 <li><strong>「数日待ってもいいから、1円でも高く」</strong>→ <strong>ラクーダ</strong>。1回送れば、裏で最大10社の専門店や海外バイヤーが金額を競う。<strong>IWCは店ごとに得意・不得意が分かれる</strong>ので、競わせると買い叩きを防げます。営業電話の嵐もなし</li>
 </ul>
 </div>

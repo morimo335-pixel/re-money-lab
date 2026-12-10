@@ -206,7 +206,7 @@ related:
 <p style="margin:0 0 12px 0;font-weight:bold;color:#7B1E3A;font-size:1.05em;">🎯 あなたはどのタイプ？</p>
 <ul style="margin:0;padding-left:1.4em;line-height:2;">
 <li><strong>「とにかく失敗したくない。大手に安心して任せたい」</strong>→ <strong>コメ兵</strong>。創業70年超の上場企業で、偽物チェックも査定根拠の説明も徹底。<strong>状態の良い美品なら自社販売力で他店を圧倒する高値</strong>に（<a href="/komehyo-evaluation/" style="color:#7B1E3A;font-weight:600;">コメ兵の評判</a>）</li>
-<li><strong>「外に持ち歩きたくない・実家ごと片付けたい」</strong>→ <strong>ウリエル</strong>。自宅に査定士が来てその場で現金化。<strong>時計以外に実家整理で出た着物・骨董・貴金属もまとめて出張で片付けたい人に最適</strong>。<strong>※対応は関東・中部・関西ほかエリア限定（要確認）</strong></li>
+<li><strong>「外に持ち歩きたくない・実家ごと片付けたい」</strong>→ <strong>ウリエル</strong>。自宅に査定士が来てその場で現金化。<strong>時計以外に実家整理で出た着物・骨董・貴金属もまとめて出張で片付けたい人に最適</strong>。<strong>※対応は関東・中部・関西ほかエリア限定（お住まいの地域が対象かは公式サイトで確認してください）</strong></li>
 <li><strong>「数日待ってもいいから、1円でも高く」</strong>→ <strong>ラクーダ</strong>。1回送れば、裏で最大10社が金額を競う。<strong>ブライトリングは店ごとに評価が割れる</strong>ので、競わせると買い叩きを防げます。営業電話の嵐もなし</li>
 </ul>
 </div>
@@ -217,7 +217,6 @@ related:
 <ul style="margin:0;padding-left:1.3em;line-height:1.9;">
 <li><strong>ラクーダ（40代女性）</strong>：「最初に見てもらった店より3万円以上高くて、そのままお願いしました。写真送るだけだったので楽でしたね」（出典：みん評の口コミ）</li>
 <li><strong>コメ兵（40代男性）</strong>：「父の時計で価値がわからず不安でしたが、傷の見方とか1個ずつ教えてくれたので、安心して任せられました」（出典：口コミサイト・Yahoo!知恵袋）</li>
-<li><strong>ウリエル（40代女性）</strong>：「母の着物と古い時計をまとめて家に来て見てもらいました。重い物を運ばずに済んで、その場で現金にしてもらえて助かった」（出典：利用者アンケート）</li>
 </ul>
 <p style="margin:10px 0 0 0;font-size:0.82em;color:#888;">※各社の公開口コミ・利用者の声を要約。感じ方には個人差があります。</p>
 </div>
