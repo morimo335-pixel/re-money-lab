@@ -74,7 +74,7 @@ related:
 <div style="border:3px solid #C8923A;border-radius:0 10px 10px 10px;padding:22px 28px;background:#fff;">
 <ul style="margin:0;padding-left:1.5em;line-height:2;">
 <li>親の老人ホーム入所が決まった時、40-50代の方が抱える5つの罪悪感と、それが正当な感情である理由</li>
-<li>実家から高額査定が出やすい5品目の2026年実買取相場の一例（龍文堂・ガレ・シャネル等の鑑定実例）</li>
+<li>実家から高額査定が出やすい5品目の買取額の目安（龍文堂・ガレ・シャネル等）</li>
 <li>老人ホーム入所費＋実家整理＋解体費の3グレード総額目安（特養〜介護付き有料）</li>
 <li>業界人が勧める「査定をクッションに動かす3つの考え方」とよくあるケース3つ</li>
 <li>2023年12月施行の改正空き家対策特別措置法と「3年12月31日」売却特例のデッドライン</li>
@@ -133,13 +133,13 @@ related:
 <ul style="margin:0;padding-left:1.4em;line-height:1.85;">
 <li><span style="color:#27AE60;">✅</span> <strong>押し入れ・床の間・桐箪笥・サイドボード・物置の5箇所をスマホで撮影</strong>（査定依頼前の現状記録）</li>
 <li><span style="color:#27AE60;">✅</span> <strong>「捨てる箱」と「査定箱」に必ず2分けする</strong>（処分業者に渡す前に1度だけプロに見せる）</li>
-<li><span style="color:#27AE60;">✅</span> <strong>状態が悪く見える品ほど査定に出す</strong>（蓋裏無銘の鉄瓶や経年劣化バッグに数十万円の値がつく実例多数）</li>
+<li><span style="color:#27AE60;">✅</span> <strong>状態が悪く見える品ほど査定に出す</strong>（蓋裏無銘の鉄瓶や経年劣化バッグに数十万円の値がつくこともあります）</li>
 </ul>
 </div>
 
-<p>実家の家具・古道具を「ただの古い不用品」と捉えると気が重くなりますが、視点を変えると「親が数十年かけて積み上げた潜在資産の倉庫」でもあります。2026年現在の二次流通市場で実際に高値で取引されている5品目を、買取専門店「福ちゃん」の実鑑定結果ベースで紹介します。</p>
+<p>実家の家具・古道具を「ただの古い不用品」と捉えると気が重くなりますが、視点を変えると「親が数十年かけて積み上げた潜在資産の倉庫」でもあります。2026年現在の二次流通市場で実際に高値で取引されている5品目の買取額の目安を紹介します。状態・付属品・時期で大きく変わるため、あくまで目安として見てください。</p>
 
-<h3>実家整理で実際に高額買取された5品目（2026年実例の一部）</h3>
+<h3>実家整理で高額になりやすい5品目（買取額の目安）</h3>
 
 <div style="overflow-x:auto;margin:24px 0;">
 <table style="border-collapse:collapse;width:100%;font-size:0.93em;">
@@ -147,40 +147,40 @@ related:
 <tr style="background:#1A237E;color:#fff;">
 <th style="padding:10px 12px;border:1px solid #ccc;text-align:left;">品目・銘柄</th>
 <th style="padding:10px 12px;border:1px solid #ccc;text-align:left;">代表的な状態</th>
-<th style="padding:10px 12px;border:1px solid #ccc;text-align:right;">買取金額</th>
+<th style="padding:10px 12px;border:1px solid #ccc;text-align:right;">買取額の目安</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td style="padding:10px 12px;border:1px solid #ccc;"><strong>① 龍文堂 鉄瓶</strong></td>
 <td style="padding:10px 12px;border:1px solid #ccc;">蓋裏銘なし・経年錆・使用感あり</td>
-<td style="padding:10px 12px;border:1px solid #ccc;text-align:right;color:#1A237E;font-weight:bold;">¥300,000</td>
+<td style="padding:10px 12px;border:1px solid #ccc;text-align:right;color:#1A237E;font-weight:bold;">30万円前後</td>
 </tr>
 <tr style="background:#E8EAF6;">
 <td style="padding:10px 12px;border:1px solid #ccc;"><strong>② 亀文堂 鉄瓶</strong></td>
 <td style="padding:10px 12px;border:1px solid #ccc;">幽山楼峰図・銀象嵌</td>
-<td style="padding:10px 12px;border:1px solid #ccc;text-align:right;color:#1A237E;font-weight:bold;">¥250,000</td>
+<td style="padding:10px 12px;border:1px solid #ccc;text-align:right;color:#1A237E;font-weight:bold;">25万円前後</td>
 </tr>
 <tr>
 <td style="padding:10px 12px;border:1px solid #ccc;"><strong>③ エミール・ガレ ランプ</strong></td>
 <td style="padding:10px 12px;border:1px solid #ccc;">アール・ヌーヴォー期被せガラス</td>
-<td style="padding:10px 12px;border:1px solid #ccc;text-align:right;color:#1A237E;font-weight:bold;">¥350,000</td>
+<td style="padding:10px 12px;border:1px solid #ccc;text-align:right;color:#1A237E;font-weight:bold;">35万円前後</td>
 </tr>
 <tr style="background:#E8EAF6;">
 <td style="padding:10px 12px;border:1px solid #ccc;"><strong>④ シャネル マトラッセ</strong></td>
 <td style="padding:10px 12px;border:1px solid #ccc;">Wフラップ・経年擦れ・型崩れあり</td>
-<td style="padding:10px 12px;border:1px solid #ccc;text-align:right;color:#1A237E;font-weight:bold;">¥230,000</td>
+<td style="padding:10px 12px;border:1px solid #ccc;text-align:right;color:#1A237E;font-weight:bold;">20万円台</td>
 </tr>
 <tr>
 <td style="padding:10px 12px;border:1px solid #ccc;"><strong>⑤ アビランド 磁器セット</strong></td>
 <td style="padding:10px 12px;border:1px solid #ccc;">アンペラトリスユジェニー 31点</td>
-<td style="padding:10px 12px;border:1px solid #ccc;text-align:right;color:#1A237E;font-weight:bold;">¥171,000</td>
+<td style="padding:10px 12px;border:1px solid #ccc;text-align:right;color:#1A237E;font-weight:bold;">17万円前後</td>
 </tr>
 </tbody>
 </table>
 </div>
 
-<p>家族から見たら「物置に死蔵していた古い品」ですが、市場ではこれだけの価値で動いています。実家のあの部屋の風景が、少し変わって見えませんか。</p>
+<p>家族から見たら「物置に死蔵していた古い品」ですが、市場ではこのくらいの値がつくこともあります。実家のあの部屋の風景が、少し変わって見えませんか。</p>
 
 <h3>カテゴリ別 3グレード相場早見表</h3>
 

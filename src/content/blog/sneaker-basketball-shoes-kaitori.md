@@ -379,7 +379,7 @@ related:
 
 <h3>買取王国とは｜全国対応の総合リユース企業</h3>
 
-<p>買取王国は、<strong>東海地方を本拠地に全国展開する総合リユース企業</strong>です。スニーカー・バッシュ・スポーツ用品・古着・ホビーなど幅広いジャンルを扱っており、<strong>店頭・出張・宅配の3方式</strong>に対応。特に「<strong>スニーカー・スポーツ用品の取扱量が業界トップクラス</strong>」で、ジョーダン・YEEZY・バッシュなどの専門査定員が在籍しています。</p>
+<p>買取王国は、<strong>東海地方を本拠地に全国展開する総合リユース企業</strong>です。スニーカー・バッシュ・スポーツ用品・古着・ホビーなど幅広いジャンルを扱っており、<strong>店頭・出張・宅配の3方式</strong>に対応。<strong>スニーカー・スポーツ用品も取扱品目に入っていて</strong>、ジョーダン・YEEZY・バッシュなどの専門査定員が在籍しています。</p>
 
 <h3>買取王国の強み（5つ）</h3>
 
@@ -431,7 +431,7 @@ related:
 </div>
 <div style="padding:28px 24px;">
 <h3 style="margin:0 0 14px 0;font-size:1.4em;color:#1E3A5F;border:none;padding:0;">買取王国</h3>
-<p style="margin:0 0 16px 0;color:#666;font-size:0.95em;line-height:1.7;">全国対応の総合リユース企業。スニーカー・バッシュ・スポーツ用品の取扱量が業界トップクラス。出張・宅配・店頭の3方式から選べて、宅配キット・査定料・キャンセル料すべて無料。</p>
+<p style="margin:0 0 16px 0;color:#666;font-size:0.95em;line-height:1.7;">全国対応の総合リユース企業。スニーカー・バッシュ・スポーツ用品も取り扱い品目が幅広い。出張・宅配・店頭の3方式から選べて、宅配キット・査定料・キャンセル料すべて無料。</p>
 <table style="width:100%;border-collapse:collapse;margin:16px 0;font-size:0.92em;">
 <tr><td style="padding:8px 0;border-bottom:1px solid #EEE;width:35%;color:#888;background:#fff;">買取方法</td><td style="padding:8px 0;border-bottom:1px solid #EEE;background:#fff;">出張・宅配・店頭</td></tr>
 <tr><td style="padding:8px 0;border-bottom:1px solid #EEE;color:#888;background:#fff;">査定料</td><td style="padding:8px 0;border-bottom:1px solid #EEE;background:#fff;"><strong>無料</strong>（送料・キャンセル料も無料）</td></tr>

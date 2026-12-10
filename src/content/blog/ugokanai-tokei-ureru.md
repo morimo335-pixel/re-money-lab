@@ -240,7 +240,7 @@ related:
 </tr>
 </thead>
 <tbody>
-<tr><td style="padding:8px;border:1px solid #ccc;"><strong>不動品への強み</strong></td><td style="padding:8px;border:1px solid #ccc;">部品需要を知る最大10社が入札</td><td style="padding:8px;border:1px solid #ccc;">自社修理工房で安く直せる</td><td style="padding:8px;border:1px solid #ccc;">遺品整理のプロが1点ずつ査定</td></tr>
+<tr><td style="padding:8px;border:1px solid #ccc;"><strong>不動品への強み</strong></td><td style="padding:8px;border:1px solid #ccc;">最大88社が金額を競う</td><td style="padding:8px;border:1px solid #ccc;">自社修理工房で安く直せる</td><td style="padding:8px;border:1px solid #ccc;">遺品整理のプロが1点ずつ査定</td></tr>
 <tr style="background:#F8ECE6;"><td style="padding:8px;border:1px solid #ccc;"><strong>方法</strong></td><td style="padding:8px;border:1px solid #ccc;">宅配（1回送るだけ）</td><td style="padding:8px;border:1px solid #ccc;">宅配 or 店頭</td><td style="padding:8px;border:1px solid #ccc;">出張（自宅訪問）</td></tr>
 <tr><td style="padding:8px;border:1px solid #ccc;"><strong>対応</strong></td><td style="padding:8px;border:1px solid #ccc;">全国／主要36ブランドのみ</td><td style="padding:8px;border:1px solid #ccc;">全国</td><td style="padding:8px;border:1px solid #ccc;">関東・中部・関西ほか限定</td></tr>
 <tr style="background:#F8ECE6;"><td style="padding:8px;border:1px solid #ccc;"><strong>費用</strong></td><td style="padding:8px;border:1px solid #ccc;">査定/送料/返送 無料</td><td style="padding:8px;border:1px solid #ccc;">査定/送料 無料・高額運送保険つき</td><td style="padding:8px;border:1px solid #ccc;">出張/査定/キャンセル 無料</td></tr>

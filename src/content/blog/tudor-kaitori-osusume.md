@@ -193,7 +193,7 @@ related:
 </tr>
 </thead>
 <tbody>
-<tr><td style="padding:8px;border:1px solid #ccc;"><strong>強み</strong></td><td style="padding:8px;border:1px solid #ccc;">最大10社を競わせて最高値</td><td style="padding:8px;border:1px solid #ccc;">創業70年超・上場の安心</td><td style="padding:8px;border:1px solid #ccc;">自宅で即現金化</td></tr>
+<tr><td style="padding:8px;border:1px solid #ccc;"><strong>強み</strong></td><td style="padding:8px;border:1px solid #ccc;">最大88社を競わせて最高値</td><td style="padding:8px;border:1px solid #ccc;">創業70年超・上場の安心</td><td style="padding:8px;border:1px solid #ccc;">自宅で即現金化</td></tr>
 <tr style="background:#E5EEF3;"><td style="padding:8px;border:1px solid #ccc;"><strong>方法</strong></td><td style="padding:8px;border:1px solid #ccc;">宅配（1回送るだけ）</td><td style="padding:8px;border:1px solid #ccc;">宅配 or 店頭</td><td style="padding:8px;border:1px solid #ccc;">出張（自宅訪問）</td></tr>
 <tr><td style="padding:8px;border:1px solid #ccc;"><strong>対応</strong></td><td style="padding:8px;border:1px solid #ccc;">全国</td><td style="padding:8px;border:1px solid #ccc;">全国</td><td style="padding:8px;border:1px solid #ccc;">関東・中部・関西ほか限定</td></tr>
 <tr style="background:#E5EEF3;"><td style="padding:8px;border:1px solid #ccc;"><strong>費用</strong></td><td style="padding:8px;border:1px solid #ccc;">査定/送料/返送 無料</td><td style="padding:8px;border:1px solid #ccc;">査定/送料/返送 無料</td><td style="padding:8px;border:1px solid #ccc;">出張/査定/キャンセル 無料</td></tr>
@@ -209,7 +209,7 @@ related:
 <ul style="margin:0;padding-left:1.4em;line-height:2;">
 <li><strong>「形見の時計だから、素性の知れない店に渡すのは不安」</strong>→ <strong>コメ兵</strong>。創業70年超の上場企業で、査定根拠を1点ずつ説明してくれます。<strong>社内に時計の修理部門があるので、動かない・傷ありの個体でも修理コストを安く見積もれて高値が出やすい</strong>のが隠れた強み（<a href="/komehyo-evaluation/" style="color:#1F5673;font-weight:600;">コメ兵の評判</a>）</li>
 <li><strong>「時計だけじゃなく、実家の着物や骨董もまとめて片付けたい」</strong>→ <strong>ウリエル</strong>。自宅に査定士が来てその場で現金化。<strong>売却に同意した後でも8日間は無条件で取り消せる（クーリングオフ）ので、形見をあわてて手放す後悔を防げます</strong>。<strong>※対応できない市町村があり、沖縄県は出張の対象外（お住まいの地域は公式サイトで確認してください）</strong></li>
-<li><strong>「数日待ってもいいから、1円でも高く」</strong>→ <strong>ラクーダ</strong>。1回送れば、裏で最大10社が金額を競います。<strong>チューダーは店ごとの評価差が大きいブランドなので、競わせる効果がとくに出やすい</strong>。営業電話の嵐もなし</li>
+<li><strong>「数日待ってもいいから、1円でも高く」</strong>→ <strong>ラクーダ</strong>。1回送れば、裏で最大88社が金額を競います。<strong>チューダーは店ごとの評価差が大きいブランドなので、競わせる効果がとくに出やすい</strong>。営業電話の嵐もなし</li>
 </ul>
 </div>
 

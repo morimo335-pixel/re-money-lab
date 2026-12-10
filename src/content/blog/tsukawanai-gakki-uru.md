@@ -171,7 +171,7 @@ H2-2：2026年最新 楽器の本音買取相場
 </div>
 <div style="padding:24px 28px 0 28px;text-align:center;">
 <h3 style="font-size:1.7em;margin:0;color:#1E3A5F;border:none;padding:0;">楽器買取の福ちゃん</h3>
-<p style="margin:8px 0 0 0;color:#666;font-size:0.95em;">バイセルグループの大手・累計1,800万点超の査定実績</p>
+<p style="margin:8px 0 0 0;color:#666;font-size:0.95em;">査定料・出張費・キャンセル料すべて無料</p>
 </div>
 <div style="padding:20px 28px;">
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+AVR9LM+35HU+1ZG8B6" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#D4A574,#C8923A);color:#fff;text-align:center;padding:18px 24px;border-radius:10px;text-decoration:none;font-weight:bold;font-size:1.15em;box-shadow:0 4px 12px rgba(200,146,58,0.35);">無料査定を申し込む　▶</a>
@@ -188,7 +188,6 @@ H2-2：2026年最新 楽器の本音買取相場
 <ul>
 <li>査定料・出張費・キャンセル料すべて無料</li>
 <li>女性査定員指名OK（レディースプラン）</li>
-<li>累計1,800万点超の査定実績で安心感</li>
 </ul>
 <p><strong>⚠️ デメリット</strong></p>
 <ul>

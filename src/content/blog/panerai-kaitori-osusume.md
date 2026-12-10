@@ -197,7 +197,7 @@ related:
 </tr>
 </thead>
 <tbody>
-<tr><td style="padding:8px;border:1px solid #ccc;"><strong>強み</strong></td><td style="padding:8px;border:1px solid #ccc;">最大10社を競わせて最高値</td><td style="padding:8px;border:1px solid #ccc;">自社修理工房で状態難に強気</td><td style="padding:8px;border:1px solid #ccc;">自宅で即現金化・遺品ごと</td></tr>
+<tr><td style="padding:8px;border:1px solid #ccc;"><strong>強み</strong></td><td style="padding:8px;border:1px solid #ccc;">最大88社を競わせて最高値</td><td style="padding:8px;border:1px solid #ccc;">自社修理工房で状態難に強気</td><td style="padding:8px;border:1px solid #ccc;">自宅で即現金化・遺品ごと</td></tr>
 <tr style="background:#F1EBE2;"><td style="padding:8px;border:1px solid #ccc;"><strong>方法</strong></td><td style="padding:8px;border:1px solid #ccc;">宅配（1回送るだけ）</td><td style="padding:8px;border:1px solid #ccc;">宅配 or 店頭</td><td style="padding:8px;border:1px solid #ccc;">出張（自宅訪問）</td></tr>
 <tr><td style="padding:8px;border:1px solid #ccc;"><strong>対応</strong></td><td style="padding:8px;border:1px solid #ccc;">全国</td><td style="padding:8px;border:1px solid #ccc;">全国</td><td style="padding:8px;border:1px solid #ccc;">関東・東海・関西ほか（対象地域は公式サイトで確認）</td></tr>
 <tr style="background:#F1EBE2;"><td style="padding:8px;border:1px solid #ccc;"><strong>費用</strong></td><td style="padding:8px;border:1px solid #ccc;">査定/送料/返送 無料</td><td style="padding:8px;border:1px solid #ccc;">査定/送料/返送 無料</td><td style="padding:8px;border:1px solid #ccc;">出張/査定/キャンセル 無料</td></tr>
@@ -211,7 +211,7 @@ related:
 <div style="background:#fff;border:3px solid #6B4A2E;border-radius:10px;padding:20px 24px;margin:28px 0;">
 <p style="margin:0 0 12px 0;font-weight:bold;color:#6B4A2E;font-size:1.05em;">🎯 あなたはどのタイプ？</p>
 <ul style="margin:0;padding-left:1.4em;line-height:2;">
-<li><strong>「数日待ってもいいから、1円でも高く」</strong>→ <strong>ラクーダ</strong>。1回送れば、裏で最大10社が金額を競います。<strong>パネライは店ごとの評価差が一番大きいブランド</strong>なので、競わせる効果がとくに出やすい。営業電話の嵐もなし</li>
+<li><strong>「数日待ってもいいから、1円でも高く」</strong>→ <strong>ラクーダ</strong>。1回送れば、裏で最大88社が金額を競います。<strong>パネライは店ごとの評価差が一番大きいブランド</strong>なので、競わせる効果がとくに出やすい。営業電話の嵐もなし</li>
 <li><strong>「動かない・傷だらけだから不安。大手に安心して任せたい」</strong>→ <strong>コメ兵</strong>。創業70年超の上場企業で、<strong>自社に時計修理工房を持っているので、不動品や傷ありでも修理コストを安く見積もれて高値が出やすい</strong>のが隠れた強み</li>
 <li><strong>「時計だけじゃなく、実家の遺品もまとめて片付けたい」</strong>→ <strong>ウリエル</strong>。自宅に査定士が来て、パネライも他のブランド品も一度に査定。<strong>重い物を運ばず、遺品整理ごと進められます</strong>。<strong>※対応は関東・東海・関西など一部エリア限定（対象地域は公式サイトでご確認を）</strong></li>
 </ul>

@@ -177,7 +177,7 @@ related:
 </div>
 <div style="padding:24px 28px 0 28px;text-align:center;">
 <h3 style="font-size:1.4em;margin:0;color:#1E3A5F;border:none;padding:0;">買取福ちゃん（食器）</h3>
-<p style="margin:8px 0 0 0;color:#666;font-size:0.95em;">800万点超の買取実績・全国対応・査定料&出張料すべて無料</p>
+<p style="margin:8px 0 0 0;color:#666;font-size:0.95em;">全国対応・査定料&出張料すべて無料</p>
 </div>
 <div style="padding:18px 28px 24px 28px;">
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+AXJKEY+35HU+NTJWY" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#D4A574,#C8923A);color:#fff;text-align:center;padding:16px 24px;border-radius:10px;text-decoration:none;font-weight:bold;font-size:1.05em;box-shadow:0 4px 12px rgba(200,146,58,0.35);">無料査定を申し込む　▶</a>
@@ -216,14 +216,14 @@ related:
 <h2>食器買取なら「福ちゃん」が選ばれる5つの理由</h2>
 
 <div style="background:#FFF8E1;border-left:4px solid #C8923A;padding:15px 20px;margin:20px 0;border-radius:4px;">
-<p style="margin:0;"><strong style="color:#C8923A;">💡 結論：</strong>福ちゃんは800万点超の買取実績・全国対応・出張買取無料・女性査定士指名制度（レディースプラン）を持つ大手。食器処分で迷ったらまず福ちゃんで損はしません。</p>
+<p style="margin:0;"><strong style="color:#C8923A;">💡 結論：</strong>福ちゃんは全国対応・出張買取無料・女性査定士指名制度（レディースプラン）を持つ大手。食器処分で迷ったらまず福ちゃんで損はしません。</p>
 </div>
 
 <p>食器を扱う買取業者は数多くありますが、業界8年の現場感覚で<strong>食器処分なら福ちゃんを基準にしておくのが最も無難</strong>です。理由を5つ挙げます。</p>
 
-<h3>① 800万点超の買取実績による査定の正確さ</h3>
+<h3>① 食器の買取実績を公式サイトで公開している</h3>
 
-<p>査定額は「過去の買取データ」で決まります。データ量が多いほど、ノンブランド食器でも隠れた価値を発見しやすい。福ちゃんはこの蓄積で他社を抜きます。</p>
+<p>福ちゃんの公式サイトでは、ロイヤルコペンハーゲンの記念セットなど、食器の買取実績を参考価格つきで載せています。どんな食器にいくらついたかを先に見られるので、手元の品と比べる目安になります。</p>
 
 <h3>② 全国対応の出張買取</h3>
 
@@ -249,7 +249,7 @@ related:
 </div>
 <div style="padding:28px 24px;">
 <h3 style="margin:0 0 14px 0;font-size:1.4em;color:#1E3A5F;">買取福ちゃん（食器）</h3>
-<p style="margin:0 0 16px 0;color:#666;font-size:0.95em;line-height:1.7;">800万点超の買取実績・女性査定士指名OK・全国出張無料。ブランド食器から作家物の和食器、引き出物のノンブランド食器までまるごと査定。</p>
+<p style="margin:0 0 16px 0;color:#666;font-size:0.95em;line-height:1.7;">女性査定士指名OK・全国出張無料。ブランド食器から作家物の和食器、引き出物のノンブランド食器までまるごと査定。</p>
 <table style="width:100%;border-collapse:collapse;margin:16px 0;font-size:0.92em;">
 <tr><td style="padding:8px 0;border-bottom:1px solid #EEE;width:35%;color:#888;">買取方法</td><td style="padding:8px 0;border-bottom:1px solid #EEE;">出張・店頭・宅配（全国対応）</td></tr>
 <tr><td style="padding:8px 0;border-bottom:1px solid #EEE;color:#888;">査定料</td><td style="padding:8px 0;border-bottom:1px solid #EEE;"><strong>無料</strong>（出張料・キャンセル料も無料）</td></tr>

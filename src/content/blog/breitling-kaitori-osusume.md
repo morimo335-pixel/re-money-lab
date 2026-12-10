@@ -191,7 +191,7 @@ related:
 </tr>
 </thead>
 <tbody>
-<tr><td style="padding:8px;border:1px solid #ccc;"><strong>強み</strong></td><td style="padding:8px;border:1px solid #ccc;">最大10社を競わせて最高値</td><td style="padding:8px;border:1px solid #ccc;">創業70年超・上場の安心</td><td style="padding:8px;border:1px solid #ccc;">自宅で即現金化</td></tr>
+<tr><td style="padding:8px;border:1px solid #ccc;"><strong>強み</strong></td><td style="padding:8px;border:1px solid #ccc;">最大88社を競わせて最高値</td><td style="padding:8px;border:1px solid #ccc;">創業70年超・上場の安心</td><td style="padding:8px;border:1px solid #ccc;">自宅で即現金化</td></tr>
 <tr style="background:#F3E7EA;"><td style="padding:8px;border:1px solid #ccc;"><strong>方法</strong></td><td style="padding:8px;border:1px solid #ccc;">宅配（1回送るだけ）</td><td style="padding:8px;border:1px solid #ccc;">宅配 or 店頭</td><td style="padding:8px;border:1px solid #ccc;">出張（自宅訪問）</td></tr>
 <tr><td style="padding:8px;border:1px solid #ccc;"><strong>対応</strong></td><td style="padding:8px;border:1px solid #ccc;">全国</td><td style="padding:8px;border:1px solid #ccc;">全国</td><td style="padding:8px;border:1px solid #ccc;">関東・中部・関西ほか限定</td></tr>
 <tr style="background:#F3E7EA;"><td style="padding:8px;border:1px solid #ccc;"><strong>費用</strong></td><td style="padding:8px;border:1px solid #ccc;">査定/送料/返送 無料</td><td style="padding:8px;border:1px solid #ccc;">査定/送料/返送 無料</td><td style="padding:8px;border:1px solid #ccc;">出張/査定/キャンセル 無料</td></tr>
@@ -207,7 +207,7 @@ related:
 <ul style="margin:0;padding-left:1.4em;line-height:2;">
 <li><strong>「とにかく失敗したくない。大手に安心して任せたい」</strong>→ <strong>コメ兵</strong>。創業70年超の上場企業で、偽物チェックも査定根拠の説明も徹底。<strong>状態の良い美品なら自社販売力で他店を圧倒する高値</strong>に（<a href="/komehyo-evaluation/" style="color:#7B1E3A;font-weight:600;">コメ兵の評判</a>）</li>
 <li><strong>「外に持ち歩きたくない・実家ごと片付けたい」</strong>→ <strong>ウリエル</strong>。自宅に査定士が来てその場で現金化。<strong>時計以外に実家整理で出た着物・骨董・貴金属もまとめて出張で片付けたい人に最適</strong>。<strong>※対応は関東・中部・関西ほかエリア限定（お住まいの地域が対象かは公式サイトで確認してください）</strong></li>
-<li><strong>「数日待ってもいいから、1円でも高く」</strong>→ <strong>ラクーダ</strong>。1回送れば、裏で最大10社が金額を競う。<strong>ブライトリングは店ごとに評価が割れる</strong>ので、競わせると買い叩きを防げます。営業電話の嵐もなし</li>
+<li><strong>「数日待ってもいいから、1円でも高く」</strong>→ <strong>ラクーダ</strong>。1回送れば、裏で最大88社が金額を競う。<strong>ブライトリングは店ごとに評価が割れる</strong>ので、競わせると買い叩きを防げます。営業電話の嵐もなし</li>
 </ul>
 </div>
 
