@@ -28,7 +28,7 @@ related:
 
 <p>私は買取業界の営業を8年やってきました。離婚を機に指輪を持ち込まれる女性のお客様も、現役時代に何度も担当しました。だからこそ、業界の内側から見た「高く売るコツ」と「業者選びの落とし穴」を、本音でお伝えできます。</p>
 
-<p>この記事では、<strong>離婚後の結婚指輪・婚約指輪の売却相場、刻印あっても売れる理由、査定額を最大化する7コツ、おすすめ業者3社の比較</strong>まで、業界人の視点で完全解説します。</p>
+<p>この記事では、<strong>離婚後の結婚指輪・婚約指輪の売却相場、刻印あっても売れる理由、査定額を最大化する7コツ、おすすめ業者2社の比較</strong>まで、業界人の視点で完全解説します。</p>
 
 <div style="margin:36px 0 28px 0;filter:drop-shadow(0 4px 12px rgba(200,146,58,0.18));">
 <div style="background:linear-gradient(135deg,#E8B658 0%,#C8923A 50%,#A77620 100%);color:#fff;display:inline-block;padding:11px 24px;border-radius:8px 8px 0 0;font-weight:bold;font-size:1.08em;letter-spacing:0.04em;text-shadow:0 1px 2px rgba(0,0,0,0.15);box-shadow:inset 0 1px 0 rgba(255,255,255,0.35);">📖 この記事で分かる事</div>
@@ -38,7 +38,7 @@ related:
 <li>2026年の結婚指輪・婚約指輪の最新買取相場（K18・Pt950・ダイヤ）</li>
 <li>刻印・傷があっても売れる本当の理由（業界の真実）</li>
 <li>査定額を最大化する7つのコツ（元業界人の裏ワザ）</li>
-<li>買取おすすめ3社の使い分け（ブランドオフ・リクロ・福ちゃん）</li>
+<li>買取おすすめ2社の使い分け（ブランドオフ・福ちゃん）</li>
 
 </ul>
 </div>
@@ -243,11 +243,11 @@ related:
   <img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4B1SPX+9VFTP6+56WW+5YRHE" alt="">
 </div>
 
-<h2>結婚指輪の買取おすすめ3社｜タイプ別の使い分け</h2>
+<h2>結婚指輪の買取おすすめ2社｜タイプ別の使い分け</h2>
 
-<img src="/blog-images/rikon/r5-h2.webp" alt="結婚指輪の買取おすすめ3社｜タイプ別の使い分け" width="1200" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:10px;margin:22px 0;">
+<img src="/blog-images/rikon/r5-h2-2sha.webp" alt="結婚指輪の買取おすすめ2社｜タイプ別の使い分け" width="1200" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:10px;margin:22px 0;">
 
-<p>業者は数多くありますが、離婚後の指輪売却で実績のある3社にしぼって比較します。持っている指輪のタイプで選び分けてください。</p>
+<p>業者は数多くありますが、離婚後の指輪売却で実績のある2社にしぼって比較します。持っている指輪のタイプで選び分けてください。</p>
 
 <h3>ブランドオフ｜ハイブランド指輪に強い</h3>
 
@@ -258,9 +258,9 @@ related:
 </div>
 <div style="padding:24px 28px 0 28px;text-align:center;">
 <h3 style="font-size:1.7em;margin:0;color:#1E3A5F;border:none;padding:0;">ブランドオフ宅配買取</h3>
-<p style="margin:8px 0 0 0;color:#666;font-size:0.95em;">世界65店舗のグローバル販路で高価買取／報酬¥10,000</p>
+<p style="margin:8px 0 0 0;color:#666;font-size:0.95em;">世界65店舗のグローバル販路で高価買取</p>
 
-<img src="/blog-images/rikon/r-3type.webp" alt="結婚指輪の売り先は3タイプで選ぶ" width="1200" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:10px;margin:22px 0;">
+<img src="/blog-images/rikon/r-2type.webp" alt="結婚指輪の売り先は2タイプで選ぶ" width="1200" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:10px;margin:22px 0;">
 </div>
 <div style="padding:20px 28px;">
 <a class="gold-cta-shine" href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9VFTP6+56WW+5YRHE" rel="sponsored nofollow" target="_blank" style="display:block;background:linear-gradient(135deg,#D4A574,#C8923A);color:#fff;text-align:center;padding:18px 24px;border-radius:10px;text-decoration:none;font-weight:bold;font-size:1.15em;box-shadow:0 4px 12px rgba(200,146,58,0.35);">無料査定はこちら　▶</a>
@@ -277,6 +277,7 @@ related:
 <li>世界65店舗のグローバル販路でブランド品を高額査定</li>
 <li>買い替えで買取額最大10%UP</li>
 <li>宅配の送料・査定料・キャンセル料・返送料すべて無料</li>
+<li>宅配買取なら申込から入金まで人と会わずに済ませられる</li>
 <li>最大30万円の運送保険付き</li>
 </ul>
 <p><strong>⚠️ デメリット・注意点</strong></p>
@@ -286,40 +287,6 @@ related:
 </div>
 </div>
 
-<h3>リクロ｜宅配で完結させたい人に</h3>
-
-<div style="border:1px solid #E0E0E0;border-radius:12px;margin:40px 0;box-shadow:0 4px 16px rgba(0,0,0,0.08);overflow:hidden;background:#fff;">
-<div style="background:linear-gradient(135deg,#1E3A5F,#2A4A75);color:#fff;padding:14px 24px;display:flex;justify-content:space-between;align-items:center;">
-<span style="font-weight:bold;font-size:0.95em;">📦 人と会わずに、送るだけで完結</span>
-<span style="font-size:0.75em;background:rgba(255,255,255,0.2);padding:3px 10px;border-radius:12px;">PR</span>
-</div>
-<div style="padding:24px 28px 0 28px;text-align:center;">
-<h3 style="font-size:1.7em;margin:0;color:#1E3A5F;border:none;padding:0;">リクロ 宅配買取</h3>
-<p style="margin:8px 0 0 0;color:#666;font-size:0.95em;">ブランド品の宅配買取専門／申込から入金までオンラインで完結</p>
-</div>
-<div style="padding:20px 28px;">
-<a class="gold-cta-shine" href="https://px.a8.net/svt/ejp?a8mat=4B3MEW+3ORPGA+55FU+5YJRM" rel="sponsored nofollow" target="_blank" style="display:block;background:linear-gradient(135deg,#D4A574,#C8923A);color:#fff;text-align:center;padding:18px 24px;border-radius:10px;text-decoration:none;font-weight:bold;font-size:1.15em;box-shadow:0 4px 12px rgba(200,146,58,0.35);">リクロで無料査定を申し込む　▶</a>
-<img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4B3MEW+3ORPGA+55FU+5YJRM" alt="">
-</div>
-<div style="padding:0 28px 24px 28px;">
-<p style="margin-top:0;"><strong>こんな人におすすめ</strong></p>
-<ul>
-<li>査定員と顔を合わせたくない・家に来てほしくない方</li>
-<li>離婚のことを対面で説明したくない方</li>
-<li>仕事などで日中に時間が取りづらい方</li>
-</ul>
-<p><strong>✅ メリット</strong></p>
-<ul>
-<li>申込から入金まで人と会わずに完結する</li>
-<li>ブランド品の宅配買取に特化している</li>
-<li>梱包キットが用意されているので箱を探す手間がない</li>
-</ul>
-<p><strong>⚠️ デメリット・注意点</strong></p>
-<ul>
-<li>宅配のぶん、査定額が出るまでに数日かかる</li>
-</ul>
-</div>
-</div>
 
 <h3>福ちゃん｜女性査定士に対応してほしい人に</h3>
 
@@ -330,7 +297,7 @@ related:
 </div>
 <div style="padding:24px 28px 0 28px;text-align:center;">
 <h3 style="font-size:1.7em;margin:0;color:#1E3A5F;border:none;padding:0;">福ちゃん 金・貴金属買取</h3>
-<p style="margin:8px 0 0 0;color:#666;font-size:0.95em;">買取実績600万点超／全国対応／報酬¥4,000</p>
+<p style="margin:8px 0 0 0;color:#666;font-size:0.95em;">買取実績600万点超／全国対応</p>
 </div>
 <div style="padding:20px 28px;">
 <a class="gold-cta-shine" href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+AYQFMI+35HU+HV7V6" rel="sponsored nofollow" target="_blank" style="display:block;background:linear-gradient(135deg,#D4A574,#C8923A);color:#fff;text-align:center;padding:18px 24px;border-radius:10px;text-decoration:none;font-weight:bold;font-size:1.15em;box-shadow:0 4px 12px rgba(200,146,58,0.35);">無料査定はこちら　▶</a>
@@ -447,10 +414,9 @@ related:
 
 <div style="background:#F8F4E6;border:1px solid #D4A574;border-radius:10px;padding:22px 22px 10px;margin:32px 0;">
 <p style="margin:0 0 16px;font-weight:bold;font-size:1.05em;color:#1E3A5F;">💍 タイプ別・もう一度おさらい</p>
-<div style="border:1px solid #E0E0E0;border-radius:10px;padding:16px 18px;margin:0 0 14px;background:#fff;"><p style="margin:0 0 4px;font-weight:bold;color:#1E3A5F;">ブランドオフ</p><p style="margin:0 0 12px;font-size:0.92em;color:#666;">ティファニー・カルティエなどブランド指輪をお持ちの方</p><a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9VFTP6+56WW+5YRHE" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#D4A574,#C8923A);color:#fff;text-align:center;padding:14px 18px;border-radius:8px;text-decoration:none;font-weight:bold;box-shadow:0 4px 14px rgba(200,146,58,0.42);">ブランドオフで無料査定を申し込む　▶</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4B1SPX+9VFTP6+56WW+5YRHE" alt=""></div>
-<div style="border:1px solid #E0E0E0;border-radius:10px;padding:16px 18px;margin:0 0 14px;background:#fff;"><p style="margin:0 0 4px;font-weight:bold;color:#1E3A5F;">リクロ</p><p style="margin:0 0 12px;font-size:0.92em;color:#666;">人と会わずに宅配だけで済ませたい方</p><a href="https://px.a8.net/svt/ejp?a8mat=4B3MEW+3ORPGA+55FU+5YJRM" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#D4A574,#C8923A);color:#fff;text-align:center;padding:14px 18px;border-radius:8px;text-decoration:none;font-weight:bold;box-shadow:0 4px 14px rgba(200,146,58,0.42);">リクロで無料査定を申し込む　▶</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4B3MEW+3ORPGA+55FU+5YJRM" alt=""></div>
+<div style="border:1px solid #E0E0E0;border-radius:10px;padding:16px 18px;margin:0 0 14px;background:#fff;"><p style="margin:0 0 4px;font-weight:bold;color:#1E3A5F;">ブランドオフ</p><p style="margin:0 0 12px;font-size:0.92em;color:#666;">ティファニー・カルティエなどブランド指輪をお持ちの方・人と会わずに宅配で済ませたい方</p><a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9VFTP6+56WW+5YRHE" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#D4A574,#C8923A);color:#fff;text-align:center;padding:14px 18px;border-radius:8px;text-decoration:none;font-weight:bold;box-shadow:0 4px 14px rgba(200,146,58,0.42);">ブランドオフで無料査定を申し込む　▶</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4B1SPX+9VFTP6+56WW+5YRHE" alt=""></div>
 <div style="border:1px solid #E0E0E0;border-radius:10px;padding:16px 18px;margin:0 0 14px;background:#fff;"><p style="margin:0 0 4px;font-weight:bold;color:#1E3A5F;">福ちゃん</p><p style="margin:0 0 12px;font-size:0.92em;color:#666;">女性査定士に対応してほしい方・他にも処分したい物がある方</p><a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+AYQFMI+35HU+HV7V6" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#D4A574,#C8923A);color:#fff;text-align:center;padding:14px 18px;border-radius:8px;text-decoration:none;font-weight:bold;box-shadow:0 4px 14px rgba(200,146,58,0.42);">福ちゃんで無料査定を申し込む　▶</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4B1SPX+AYQFMI+35HU+HV7V6" alt=""></div>
-<p style="margin:14px 0 12px;font-size:0.9em;color:#666;">どれも査定は無料です。金額を聞いてから、売るかどうか決められます。</p>
+<p style="margin:14px 0 12px;font-size:0.9em;color:#666;">どちらも査定は無料です。金額を聞いてから、売るかどうか決められます。</p>
 </div>
 
 <div style="background:#F8F4E6;border-radius:8px;padding:20px;margin:36px 0;display:flex;align-items:center;gap:20px;">
