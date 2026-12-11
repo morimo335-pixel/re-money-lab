@@ -481,16 +481,16 @@ related:
 
 <p>準備編・実務編に絞った内容を、これで一通り押さえました。本記事は「順番のチェックリスト」が役割なので、関連トピックの深掘りはリンクした各記事に進んでください。</p>
 
-<p>なお<strong>「福ちゃんで売れる物は全部現金化したけれど、まだ家具や布団がたくさん残っている」</strong>という場合は、処分専門の<strong>遺品整理110番</strong>に丸ごと見積もりを依頼するのが、トータルコストを一番安く抑える正解ルートです。<strong>2社の使い分け順（先に福ちゃん→必要なら110番）</strong>を意識すると、家計負担も心理負担も最小化できます。</p>
+<p>なお<strong>「福ちゃんで売れる物は全部現金化したけれど、まだ家具や布団がたくさん残っている」</strong>という場合は、処分専門の<strong>遺品整理110番</strong>に丸ごと見積もりを依頼するのが、有力な選択肢です。<strong>2社の使い分け順（先に福ちゃん→必要なら110番）</strong>を意識すると、家計負担も心理負担も最小化できます。</p>
 
 <!-- ===== まとめ末尾A8カード：遺品整理110番 ===== -->
 <div style="border:2px solid #1E3A5F;border-radius:10px;overflow:hidden;margin:24px 0;box-shadow:0 4px 12px rgba(30,58,95,0.15);">
 <div style="background:linear-gradient(135deg,#1E3A5F,#2A4A75);color:#fff;padding:14px 20px;font-weight:bold;font-size:1.1em;">🏆 自力で限界を感じた時：遺品整理110番</div>
 <div style="padding:20px;">
-<p style="margin:0 0 12px 0;">家全体が物で溢れている実家を丸ごと処分する場合に対応。全国対応の複数業者から<strong>一括見積り</strong>でき、買取と処分を同時依頼可能。許可証保有業者だけが登録されているので<strong>選定の手間が省けます</strong>。</p>
+<p style="margin:0 0 12px 0;">家全体が物で溢れている実家を丸ごと処分する場合に対応。全国対応の複数業者から<strong>一括見積り</strong>でき、買取と処分を同時依頼可能。公式サイトでは、許可を持つ業者を登録していると説明されています。</p>
 <ul style="margin:0 0 16px 0;padding-left:1.5em;">
 <li>無料見積り・全国24時間対応</li>
-<li>一般廃棄物許可・古物商許可保有業者のみ登録</li>
+<li>公式サイトでは、一般廃棄物許可・古物商許可を持つ業者を登録していると説明</li>
 <li>買取と処分をまとめて依頼OK</li>
 </ul>
 <div style="text-align:center;margin:18px 0 0 0;">

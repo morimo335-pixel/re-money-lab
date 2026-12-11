@@ -204,6 +204,8 @@ related:
 
 <p>福ちゃんは海外コレクターへの販売チャネルを持つため、国内では値がつかない古いアンティークカメラやジャンク品でも価値を見出すケースが多数。「他で断られたカメラに値段がついた」という口コミも業界では珍しくありません。</p>
 
+<p><strong>向いていないケース：</strong>ライカや中判カメラなど、1台で高額が見込める名機を1台だけ売るなら、カメラ専門店の査定も受けて比べたほうが納得しやすいです。また、知らない人を家に上げたくない人は、出張ではなく宅配買取を選んでください。</p>
+
 <!-- ===== A8カード（mybest風）===== -->
 <div style="border: 1px solid #E0E0E0; border-radius: 12px; overflow: hidden; margin: 30px 0; box-shadow: 0 4px 12px rgba(0,0,0,0.08);">
   <div style="background: linear-gradient(135deg,#1E3A5F,#2A4A75); color: #fff; padding: 18px 20px; display: flex; justify-content: space-between; align-items: center;">

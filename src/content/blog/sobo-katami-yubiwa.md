@@ -373,9 +373,7 @@ related:
 
 <p>でも<span style="background:linear-gradient(transparent 58%,#FCE9A8 58%);"><strong>地金に重さがあれば、そこには必ず値段がつきます。</strong></span></p>
 
-<p>実際、祖母世代によくある太い螺旋状の指輪で、<span style="background:linear-gradient(transparent 58%,#FCE9A8 58%);"><strong>13万円ほどになった例があります。</strong></span></p>
-
-<p>K18で8〜9グラムほどの重さでした。</p>
+<p>たとえば祖母世代によくある太い螺旋状の指輪で、K18・8〜9グラムほどあれば、<span style="background:linear-gradient(transparent 58%,#FCE9A8 58%);"><strong>その日の金相場×重さで十万円を超えることもあります。</strong></span></p>
 
 <p>デザインには1円もついていません。</p>
 

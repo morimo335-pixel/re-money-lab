@@ -240,7 +240,7 @@ H2-4：売り先4パターン徹底比較
 </table>
 
 <div style="background:#FFEBEE;border-left:5px solid #C0392B;padding:16px 20px;margin:25px 0;border-radius:4px;">
-<p style="margin:0;"><strong style="color:#C0392B;">⚠️ 避けたい売り先：</strong>近所のリサイクルショップに持ち込むと、人形の専門知識がないため一律「数千円」査定になりがちです。藤村光環の80万円相当の市松人形が3,000円で売却された実例も業界ではよくある話です。</p>
+<p style="margin:0;"><strong style="color:#C0392B;">⚠️ 避けたい売り先：</strong>近所のリサイクルショップに持ち込むと、人形の専門知識がないため一律「数千円」査定になりがちです。有名作家の人形でも、価値に気づかれないまま安く手放されてしまうことがあります。</p>
 </div>
 
 <!-- 関連カード3個目（不用品売却ハブ・H2-4末尾） -->

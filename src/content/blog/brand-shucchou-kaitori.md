@@ -67,7 +67,7 @@ related:
 <!-- ===== 早期送客（テキスト案内・リンク埋め込みなし） ===== -->
 <div style="background:linear-gradient(135deg,#EAF0F6,#FBF3DD);border:3px solid #1E3A5F;border-radius:8px;padding:18px 22px;margin:24px 0;">
 <p style="margin:0 0 10px 0;font-weight:bold;color:#1E3A5F;font-size:1em;">📌 まず結論だけ知りたい方へ</p>
-<p style="margin:0;line-height:1.85;">実家から出るブランド品は、<strong>1点だけなら宅配、点数が多い・重い・運べないなら出張買取</strong>が向いています。2026年はかつてない円安とインバウンドで、中古のブランド品と衣料を合わせたリユースファッション市場は史上初の1兆円を超えました（出典：リサイクル通信）。金相場も1g2万円台前半と、10年前の約5倍にあたる歴史的な高値圏が続いています。<strong>相場が高い時期のうちに、一度価値を確かめておく</strong>のがおすすめです。出張買取なら自宅に査定士が来て、バッグも貴金属も着物も一度にまとめて査定・現金化でき、<strong>出張料も査定料もキャンセル料も無料</strong>。重い物を運ばず、遺品整理ごと前に進められます。<strong>関東・東海・関西の一部にお住まいなら、出張買取の「ウリエル」</strong>が候補です（対応エリアは公式でご確認を）。</p>
+<p style="margin:0;line-height:1.85;">実家から出るブランド品は、<strong>1点だけなら宅配、点数が多い・重い・運べないなら出張買取</strong>が向いています。2026年はかつてない円安とインバウンドで、中古のブランド品と衣料を合わせたリユースファッション市場は史上初の1兆円を超えました（出典：リサイクル通信）。金相場も1g2万円台前半と、10年前の約5倍にあたる歴史的な高値圏が続いています。<strong>相場が高い時期のうちに、一度価値を確かめておく</strong>のがおすすめです。出張買取なら自宅に査定士が来て、バッグも貴金属も着物も一度にまとめて査定・現金化でき、<strong>出張料も査定料もキャンセル料も無料</strong>。重い物を運ばず、遺品整理ごと前に進められます。<strong>関東・東海・近畿・中国・四国・九州の一部にお住まいなら、出張買取の「ウリエル」</strong>が候補です（対応エリアは公式でご確認を）。</p>
 </div>
 
 <!-- ===== ▶ あわせて読みたい（早期送客BOX・内部リンク・A8とは離す） ===== -->
@@ -195,10 +195,10 @@ related:
 <div style="text-align:center;margin:0 0 12px 0;">
 <span style="display:inline-block;background:#FBF3DD;color:#C8923A;font-weight:bold;font-size:0.92em;padding:5px 18px;border-radius:3px;border:1px solid #E0C98A;">＼ 出張料・査定料・キャンセル料ぜんぶ無料 ／</span>
 </div>
-<p style="margin:0 0 14px 0;">バッグも財布も時計も貴金属も、自宅に置いたまま一度に査定。重い物を運ばず、断っても費用は一切かかりません。<strong>関東・東海・関西の一部にお住まいなら、独立系の出張買取「ウリエル」</strong>が候補です。</p>
+<p style="margin:0 0 14px 0;">バッグも財布も時計も貴金属も、自宅に置いたまま一度に査定。重い物を運ばず、断っても費用は一切かかりません。<strong>関東・東海・近畿・中国・四国・九州の一部にお住まいなら、独立系の出張買取「ウリエル」</strong>が候補です。</p>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B3HQH+402XY2+5O4W+1THW9E" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:15px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.04em;box-shadow:0 4px 14px rgba(26,188,156,0.42);">🏠 自宅で完結｜ウリエルの無料出張査定を申し込む　▶</a>
 <p style="text-align:center;font-size:0.82em;color:#888;margin:10px 0 0 0;">公式サイト：<a href="https://px.a8.net/svt/ejp?a8mat=4B3HQH+402XY2+5O4W+1THW9E" rel="sponsored nofollow" target="_blank" style="color:#1565C0;text-decoration:underline;">出張買取 ウリエル</a></p>
-<p style="margin:10px 0 0 0;font-size:0.82em;color:#777;">※対応エリアは関東・東海・関西の一部です（対象地域は公式サイトでご確認を）。エリア外の方や1〜2点だけの方は、<a href="/brand-takuhai-kaitori/" style="color:#1565C0;">全国対応の宅配買取</a>が便利です。</p>
+<p style="margin:10px 0 0 0;font-size:0.82em;color:#777;">※対応エリアは関東・東海・近畿・中国・四国・九州の一部です（東北・北海道・沖縄県などは対象外）。お住まいの地域は公式サイトでご確認を。エリア外の方や1〜2点だけの方は、<a href="/brand-takuhai-kaitori/" style="color:#1565C0;">全国対応の宅配買取</a>が便利です。</p>
 <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B3HQH+402XY2+5O4W+1THW9E" alt="">
 </div>
 </div>
@@ -265,7 +265,7 @@ related:
 </ul>
 </div>
 
-<p>実家整理で出張買取を選ぶなら、<strong>関東・東海・関西の一部に対応する独立系の「ウリエル」</strong>が候補のひとつです。バッグや時計だけでなく、着物・骨董・貴金属・切手まで<strong>「実家から出るバラバラの品を一度にまとめて」査定できる</strong>のが、実家整理との相性のよさ。ここでは、いい評判だけでなく<strong>厳しい声も含めて</strong>、実際の利用者の声を紹介します。</p>
+<p>実家整理で出張買取を選ぶなら、<strong>関東・東海・近畿・中国・四国・九州の一部に対応する独立系の「ウリエル」</strong>が候補のひとつです。バッグや時計だけでなく、着物・骨董・貴金属・切手まで<strong>「実家から出るバラバラの品を一度にまとめて」査定できる</strong>のが、実家整理との相性のよさ。ここでは、いい評判だけでなく<strong>厳しい声も含めて</strong>、実際の利用者の声を紹介します。</p>
 
 <!-- 💬 ウリエルの口コミ（実在・両論・出典付き） -->
 <div style="background:#EAF0F6;border-left:5px solid #1E3A5F;border-radius:0 8px 8px 0;padding:18px 22px;margin:28px 0;">
@@ -319,7 +319,7 @@ related:
 <p style="margin:0 0 14px 0;"><strong>「重くて運べない」「宅配は不安」</strong>で止まっていた実家のブランド品。査定士が自宅に来て、バッグも時計も貴金属も一度に査定・現金化できます。<strong>断っても費用は一切かからない</strong>ので、まずは価値を確かめるところから。</p>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B3HQH+402XY2+5O4W+1THW9E" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:15px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.04em;box-shadow:0 4px 14px rgba(26,188,156,0.42);">🏠 自宅で完結｜ウリエルの無料出張査定を申し込む　▶</a>
 <p style="text-align:center;font-size:0.82em;color:#888;margin:10px 0 0 0;">公式サイト：<a href="https://px.a8.net/svt/ejp?a8mat=4B3HQH+402XY2+5O4W+1THW9E" rel="sponsored nofollow" target="_blank" style="color:#1565C0;text-decoration:underline;">出張買取 ウリエル</a></p>
-<p style="margin:10px 0 0 0;font-size:0.82em;color:#777;">※対応エリアは関東・東海・関西の一部です（対象地域は公式サイトでご確認を）。エリア外の方や1〜2点だけの方は、<a href="/brand-takuhai-kaitori/" style="color:#1565C0;">全国対応の宅配買取</a>をご検討ください。</p>
+<p style="margin:10px 0 0 0;font-size:0.82em;color:#777;">※対応エリアは関東・東海・近畿・中国・四国・九州の一部です（東北・北海道・沖縄県などは対象外）。お住まいの地域は公式サイトでご確認を。エリア外の方や1〜2点だけの方は、<a href="/brand-takuhai-kaitori/" style="color:#1565C0;">全国対応の宅配買取</a>をご検討ください。</p>
 <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B3HQH+402XY2+5O4W+1THW9E" alt="">
 </div>
 </div>

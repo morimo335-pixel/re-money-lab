@@ -51,14 +51,6 @@ related:
   </ul>
 </div>
 
-<!-- ===== リード内ミニCTA ===== -->
-<div style="background:#F8F4E6;border:1px solid #D4A574;border-radius:8px;padding:16px 18px;margin:0 0 28px;">
-  <p style="margin:0 0 12px;font-size:0.95em;">結論から言うと、売るかどうかは金額を知ってから決めて間に合います。査定と売却は別の話だからです。</p>
-  <img src="/blog-images/konyaku/kD-cta.webp" alt="ブランドオフの無料査定は金額だけ聞いて断ってもOK・返送料も無料" width="1200" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:8px;margin:0 0 14px;">
-  <p style="margin:0 0 10px;"><span style="color:#C0392B;font-weight:bold;">売ると決めていない方こそ、ブランドオフの無料査定から。</span></p>
-  <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9VFTP6+56WW+5YRHE" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#D4A574,#C8923A);color:#fff;text-align:center;padding:15px 20px;border-radius:8px;text-decoration:none;font-weight:bold;box-shadow:0 4px 14px rgba(200,146,58,0.42);">▶ ブランドオフで婚約指輪の無料査定を申し込む</a>
-  <img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4B1SPX+9VFTP6+56WW+5YRHE" alt="">
-</div>
 
 <hr />
 
@@ -244,14 +236,6 @@ H2-2：売る以外の道もある
 
 <hr />
 
-<!-- ===== 中盤CTA（単独・内部リンクと隣接させない） ===== -->
-<div style="background:#F8F4E6;border:1px solid #D4A574;border-radius:8px;padding:16px 18px;margin:28px 0;">
-  <p style="margin:0 0 12px;font-size:0.95em;">リメイクと売却、どちらが得かは金額を並べないと比べられません。流れは3ステップだけで、途中でやめられます。</p>
-  <img src="/blog-images/konyaku/kE-cta.webp" alt="査定を受けても売らなくて大丈夫。概算を聞く・現物を送る・断って返却の3ステップ" width="1200" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:8px;margin:0 0 14px;">
-  <p style="margin:0 0 10px;"><span style="color:#C0392B;font-weight:bold;">リメイクで迷っている方は、ブランドオフの無料査定で先に金額を。</span></p>
-  <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9VFTP6+56WW+5YRHE" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#D4A574,#C8923A);color:#fff;text-align:center;padding:15px 20px;border-radius:8px;text-decoration:none;font-weight:bold;box-shadow:0 4px 14px rgba(200,146,58,0.42);">▶ ブランドオフで婚約指輪の無料査定を申し込む</a>
-  <img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4B1SPX+9VFTP6+56WW+5YRHE" alt="">
-</div>
 
 <!-- ============================================================
 H2-3：婚約破棄の指輪はいくらで売れる？
@@ -306,7 +290,7 @@ H2-3：婚約破棄の指輪はいくらで売れる？
 
 <p>金もプラチナも、いまは高い水準にあります。</p>
 
-<p>田中貴金属の年平均で見ると、5年前の2021年は金が1グラム6,402円、プラチナが3,927円でした（いずれも税抜）。2026年10月15日時点では金の買取価格が1グラム22,884円、プラチナが8,733円です。2026年8月時点では<strong>金がおよそ3倍、プラチナがおよそ2倍</strong>になっています。</p>
+<p>田中貴金属の年平均で見ると、5年前の2021年は金が1グラム6,402円、プラチナが3,927円でした（いずれも税抜）。2026年10月15日時点では金の買取価格が1グラム22,884円、プラチナが8,733円です。5年で<strong>金がおよそ3倍、プラチナがおよそ2倍</strong>になっています。</p>
 
 <p>ただし、相場は毎日動きます。<span style="background:linear-gradient(transparent 58%,#FCE9A8 58%);"><strong>この記事に書く金額は、あとでがっかりしないように低めの目安にしています。</strong></span>実際の査定はこれより上に出ることの方が多いです。</p>
 

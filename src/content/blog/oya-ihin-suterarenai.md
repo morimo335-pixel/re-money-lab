@@ -220,7 +220,7 @@ related:
 <ul style="margin:0 0 16px 0;padding-left:1.5em;">
 <li>査定料・出張費・キャンセル料すべて無料</li>
 <li>古物商許可保有・全国対応・LINE査定可</li>
-<li>クーリングオフ8日適用・押し買い行為ゼロ</li>
+<li>出張買取はクーリング・オフ（8日間）の対象</li>
 </ul>
 <div style="text-align:center;margin:18px 0 0 0;">
 <span style="display:inline-block;background:#FFEB3B;color:#E74C3C;font-weight:bold;font-size:0.95em;padding:5px 22px;border-radius:3px;letter-spacing:0.03em;box-shadow:0 2px 4px rgba(0,0,0,0.08);">＼ 女性査定員 指名OK ／</span>

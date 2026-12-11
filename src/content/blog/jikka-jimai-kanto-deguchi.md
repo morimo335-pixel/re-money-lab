@@ -57,19 +57,6 @@ related:
 </ul>
 </div>
 
-<!-- ===== 冒頭A8 mybest風カード（記事46同型・関東4都県限定の早期送客） ===== -->
-<div style="border:2px solid #1E3A5F;border-radius:10px;overflow:hidden;margin:24px 0;box-shadow:0 4px 12px rgba(30,58,95,0.15);">
-<div style="background:linear-gradient(135deg,#1E3A5F,#2A4A75);color:#fff;padding:14px 20px;font-weight:bold;font-size:1.1em;">🏆 関東4都県の借地・空き家・再建築不可でお困りの方へ</div>
-<div style="padding:20px;">
-<p style="margin:0 0 12px 0;">借地権・再建築不可・他社で断られた物件は、専門業者なら<strong>現状有姿（家財もそのまま）で査定可能</strong>。本記事の費用シミュレーションを読む前に、まず自分の物件が動かせるかだけ確認しておくと判断が早くなります。</p>
-<div style="text-align:center;margin:18px 0 0 0;">
-<span style="display:inline-block;background:#FFEB3B;color:#E74C3C;font-weight:bold;font-size:0.95em;padding:5px 22px;border-radius:3px;letter-spacing:0.03em;box-shadow:0 2px 4px rgba(0,0,0,0.08);">＼ 関東4都県・無料相談OK ／</span>
-</div>
-<a href="https://px.a8.net/svt/ejp?a8mat=4B3YV9+BIDQL6+5TF6+5YJRM" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;text-align:center;padding:16px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.05em;margin-top:10px;box-shadow:0 4px 14px rgba(26,188,156,0.42);">▶ 借地・空き家・再建築不可の物件を無料査定する</a>
-<p style="text-align:center;font-size:0.82em;color:#888;margin:8px 0 0 0;">公式サイト：<a href="https://px.a8.net/svt/ejp?a8mat=4B3YV9+BIDQL6+5TF6+5YJRM" rel="sponsored nofollow" target="_blank" style="color:#1565C0;text-decoration:underline;">訳あり物件買取センター</a></p>
-<img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4B3YV9+BIDQL6+5TF6+5YJRM" alt="">
-</div>
-</div>
 
 <!-- ===== 早期送客BOX（F型配色・ロイヤルブルー） ===== -->
 <div style="background:linear-gradient(135deg,#E8EEF6,#C8D3E8);border:3px solid #1B3A6F;border-radius:8px;padding:14px 16px;margin:24px 0;">
@@ -156,7 +143,7 @@ related:
 </div>
 
 <!-- ===== H2-2 ===== -->
-<h2>42歳主婦が実家じまいで直面する5つの本音</h2>
+<h2>実家じまいで多くの人が直面する5つの本音</h2>
 
 <!-- 💡 結論 -->
 <div style="background:#FFF8E1;border-left:4px solid #C8923A;padding:18px 22px;margin:24px 0;border-radius:4px;">
@@ -168,7 +155,7 @@ related:
 </ul>
 </div>
 
-<p>査定の現場や遺品整理の立ち会いで、施主であるお客様（多くは40-50代の主婦の方）からこっそり打ち明けられる本音には共通したパターンがあります。これは特別な感情ではなく、実家じまいを経験する人なら誰もが通る5つの心の動きです。</p>
+<p>査定の現場や遺品整理の立ち会いで、施主であるお客様からこっそり打ち明けられる本音には共通したパターンがあります。これは特別な感情ではなく、実家じまいを経験する人なら誰もが通る5つの心の動きです。</p>
 
 <h3>本音①｜親がまだ生きているうちに家を片付ける罪悪感</h3>
 
@@ -417,7 +404,7 @@ related:
 <tr>
 <td style="padding:10px;border:1px solid #ccc;"><strong>埼玉県</strong></td>
 <td style="padding:10px;border:1px solid #ccc;">3.5〜6.0万円</td>
-<td style="padding:10px;border:1px solid #ccc;">平坦地が多く重機侵入可で首都圏最安。<strong>ただし古い分譲地は接道狭く要確認</strong></td>
+<td style="padding:10px;border:1px solid #ccc;">平坦地が多く重機侵入可で首都圏最安。<strong>ただし古い分譲地は前の道路が狭く、重機が入れないと費用が上がることがあります</strong></td>
 </tr>
 <tr style="background:#E8EEF6;">
 <td style="padding:10px;border:1px solid #ccc;"><strong>千葉県</strong></td>
@@ -499,7 +486,7 @@ related:
 
 <!-- ハックベリーズ役割分担CTA（2026-06-12差し込み・もしもp_id7447） -->
 <div style="background:#F1F8E9;border:1px solid #AED581;border-radius:8px;padding:14px 18px;margin:18px 0;">
-<p style="margin:0;line-height:1.85;font-size:0.96em;">出口は物件の状態で分けると迷いません。<strong>借地・再建築不可など「訳あり」なら前述の専門買取</strong>へ。逆に<strong>東京都・埼玉県にある、普通に売れる相続した実家</strong>なら、相続に特化した会社へまとめて相談すると、登記などの手続きから売却まで一括で前に進みます。→ <a href="//af.moshimo.com/af/c/click?a_id=5603503&p_id=7447&pc_id=21494&pl_id=93524&url=https%3A%2F%2Freal-estate.hackberrys.net%2Fsouzoku-lp-for-af%3Frd_code%3D%7B%7BCODE%7D%7D%26utm_source%3Daffiliate%26utm_medium%3Dbanner%26utm_campaign%3Dmoshimo" rel="sponsored nofollow" referrerpolicy="no-referrer-when-downgrade" target="_blank" style="color:#558B2F;font-weight:bold;text-decoration:underline;">相続不動産の無料相談（東京・埼玉／要事前予約）</a></p>
+<p style="margin:0;line-height:1.85;font-size:0.96em;">出口は物件の状態で分けると迷いません。<strong>借地・再建築不可など「訳あり」なら前述の専門買取</strong>へ。逆に<strong>東京都・埼玉県にある、普通に売れる相続した実家</strong>なら、相続に特化した会社へまとめて相談すると、登記などの手続きから売却まで一括で前に進みます。→ <a href="//af.moshimo.com/af/c/click?a_id=5603503&p_id=7447&pc_id=21494&pl_id=93524&url=https%3A%2F%2Freal-estate.hackberrys.net%2Fsouzoku-lp-for-af%3Frd_code%3D%7B%7BCODE%7D%7D%26utm_source%3Daffiliate%26utm_medium%3Dbanner%26utm_campaign%3Dmoshimo" rel="sponsored nofollow" referrerpolicy="no-referrer-when-downgrade" target="_blank" style="color:#558B2F;font-weight:bold;text-decoration:underline;">【PR】相続不動産の無料相談（東京・埼玉／要事前予約）</a></p>
 <img src="//i.moshimo.com/af/i/impression?a_id=5603503&p_id=7447&pc_id=21494&pl_id=93524" width="1" height="1" style="border:none;" alt="" loading="lazy">
 </div>
 
@@ -689,24 +676,6 @@ related:
 
 <p>借地権で地主が非協力的、共有持分で兄弟がまとまらない、隣地境界で揉めている——こうした「人間関係の障害」を抱えるご家庭が、自分で交渉して動かなくなるパターンがほとんどです。借地権・訳あり物件専門の買取業者は、<strong>無料相談・現地調査・査定・売買契約・地主との代理交渉までワンストップで対応</strong>するため、施主が直接交渉する必要がありません。</p>
 
-<!-- ===== A8 mybest風カード：訳あり物件買取センター（記事46準拠） ===== -->
-<div style="border:2px solid #1E3A5F;border-radius:10px;overflow:hidden;margin:24px 0;box-shadow:0 4px 12px rgba(30,58,95,0.15);">
-<div style="background:linear-gradient(135deg,#1E3A5F,#2A4A75);color:#fff;padding:14px 20px;font-weight:bold;font-size:1.1em;">🏆 関東4都県の借地権・空き家でお困りの方へ</div>
-<div style="padding:20px;">
-<p style="margin:0 0 12px 0;">大手の仲介会社に「売れない」と断られた物件でも、借地権・空き家の専門業者にとっては<strong>「再生して売却できる得意分野の物件」</strong>であるケースが多くあります。家財もそのままで、地主さんとの面倒な交渉も丸ごと任せて、まずは<strong>「いくらで引き取ってもらえるか」の数字</strong>を確認するところから始められます。</p>
-<ul style="margin:0 0 16px 0;padding-left:1.5em;">
-<li>他社で断られた物件も積極的に査定（借地権・再建築不可・共有持分）</li>
-<li>無料相談・現地調査・査定・売買契約・地主との代理交渉まで一括対応</li>
-<li>対応エリア：東京都・神奈川県・埼玉県・千葉県の首都圏4都県</li>
-</ul>
-<div style="text-align:center;margin:18px 0 0 0;">
-<span style="display:inline-block;background:#FFEB3B;color:#E74C3C;font-weight:bold;font-size:0.95em;padding:5px 22px;border-radius:3px;letter-spacing:0.03em;box-shadow:0 2px 4px rgba(0,0,0,0.08);">＼ 関東4都県・無料相談OK ／</span>
-</div>
-<a href="https://px.a8.net/svt/ejp?a8mat=4B3YV9+BIDQL6+5TF6+5YJRM" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;text-align:center;padding:16px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.05em;margin-top:10px;box-shadow:0 4px 14px rgba(26,188,156,0.42);">▶ 家財もそのままで無料査定を依頼する</a>
-<p style="text-align:center;font-size:0.82em;color:#888;margin:8px 0 0 0;">公式サイト：<a href="https://px.a8.net/svt/ejp?a8mat=4B3YV9+BIDQL6+5TF6+5YJRM" rel="sponsored nofollow" target="_blank" style="color:#1565C0;text-decoration:underline;">訳あり物件買取センター</a></p>
-<img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4B3YV9+BIDQL6+5TF6+5YJRM" alt="">
-</div>
-</div>
 
 <div style="background:#E0F2F1;border:4px solid #00695C;border-radius:8px;padding:18px 22px;margin:28px 0;">
 <p style="margin:0 0 10px 0;"><strong style="color:#004D40;">💡 業界人ワンポイント</strong></p>
@@ -747,7 +716,7 @@ related:
 <p>A. 2023年12月施行の改正空家対策特別措置法で<strong>「管理不全空き家」</strong>に指定されると、住宅用地特例（固定資産税が6分の1になる特例）が解除され、<strong>翌年の固定資産税が約6倍に跳ね上がります</strong>。庭木の道路越境、外壁の剥がれ、窓ガラスの破損などで自治体から改善勧告を受けると対象になるため、「とりあえず放置」は最も損する選択肢になりました。</p>
 
 <!-- ===== H2-11 まとめ ===== -->
-<h2>まとめ｜実家じまいの費用と手順を失敗しない主婦目線の3ステップ</h2>
+<h2>まとめ｜実家じまいの費用と手順で失敗しないための3ステップ</h2>
 
 <p>関東4都県で実家じまいを進めるとき、覚えておきたい大原則は次の3つに集約されます。</p>
 

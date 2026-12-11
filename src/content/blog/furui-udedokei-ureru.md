@@ -88,7 +88,7 @@ related:
 <li>「ただの古時計」と「価値あるヴィンテージ」の線引き</li>
 <li>保証書・箱なしのブランド別減額目安と、減額を防ぐ「代替書類」のテクニック</li>
 <li>磨く・直す・裏蓋を開けるが絶対NGな理由（損失額つき）</li>
-<li>古い時計に強い売り先3つの比較と、実際に売った人の声10件</li>
+<li>古い時計に強い売り先3つの比較と、実際に売った人の声9件</li>
 </ul>
 </div>
 </div>
@@ -314,7 +314,7 @@ related:
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9UUE3E+2OUY+HV7V6" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:15px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.02em;margin-bottom:12px;box-shadow:0 4px 14px rgba(26,188,156,0.42);">⌚ 海外ブランドの古い時計｜複数社が競う一括査定 ラクーダ（全国）　▶</a>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9H5F6I+3VEM+61C2P" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:15px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.02em;margin-bottom:12px;box-shadow:0 4px 14px rgba(26,188,156,0.42);">🏢 国産の名機・1点もの｜目利きと自社工房の コメ兵（全国）　▶</a>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1VU1+GE0M1M+5O4W+1ZGNQP" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:15px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.02em;box-shadow:0 4px 14px rgba(26,188,156,0.42);">🏠 価値不明＋遺品まるごと｜自宅で出張買取 ウリエル　▶</a>
-<p style="margin:12px 0 0 0;font-size:0.82em;color:#777;">※ウリエルは関東・中部・関西ほかエリア限定の出張です。ラクーダは主要ハイブランドのみ対象。いずれも査定・送料無料。</p>
+<p style="margin:12px 0 0 0;font-size:0.82em;color:#777;">※ウリエルの出張は関東・東海・近畿・中国・四国・九州の一部が対象です（東北・北海道・沖縄県などは対象外）。ラクーダは主要ハイブランドのみ対象。いずれも査定・送料無料。</p>
 <img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4B1SPX+9UUE3E+2OUY+HV7V6" alt="">
 <img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4B1SPX+9H5F6I+3VEM+61C2P" alt="">
 <img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4B1VU1+GE0M1M+5O4W+1ZGNQP" alt="">
@@ -374,7 +374,7 @@ related:
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9UUE3E+2OUY+HV7V6" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:15px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.02em;margin-bottom:12px;box-shadow:0 4px 14px rgba(26,188,156,0.42);">⌚ 海外ブランドの古い時計｜複数社が競う一括査定 ラクーダ（全国）　▶</a>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9H5F6I+3VEM+61C2P" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:15px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.02em;margin-bottom:12px;box-shadow:0 4px 14px rgba(26,188,156,0.42);">🏢 国産の名機・1点もの｜目利きと自社工房の コメ兵（全国）　▶</a>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1VU1+GE0M1M+5O4W+1ZGNQP" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:15px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.02em;box-shadow:0 4px 14px rgba(26,188,156,0.42);">🏠 価値不明＋遺品まるごと｜自宅で出張買取 ウリエル　▶</a>
-<p style="margin:12px 0 0 0;font-size:0.82em;color:#777;">※ウリエルは関東・中部・関西ほかエリア限定の出張です。ラクーダは主要ハイブランドのみ対象。いずれも査定・送料無料。</p>
+<p style="margin:12px 0 0 0;font-size:0.82em;color:#777;">※ウリエルの出張は関東・東海・近畿・中国・四国・九州の一部が対象です（東北・北海道・沖縄県などは対象外）。ラクーダは主要ハイブランドのみ対象。いずれも査定・送料無料。</p>
 <img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4B1SPX+9UUE3E+2OUY+HV7V6" alt="">
 <img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4B1SPX+9H5F6I+3VEM+61C2P" alt="">
 <img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4B1VU1+GE0M1M+5O4W+1ZGNQP" alt="">

@@ -133,7 +133,7 @@ related:
 <!-- ===== H2-2 ===== -->
 <h2>義実家から出る「売れやすい5品目」と買取相場（3グレード別）</h2>
 
-<img src="/blog-images/gijikka/j2-h2.webp" alt="義実家から出る売れやすい5品目｜切手・茶道具・ブランドバッグ・着物・骨董" width="1200" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:10px;margin:22px 0;">
+<img src="/blog-images/gijikka/j2-h2.webp" alt="「ゴミの山」ではない。実は「価値の倉庫」かもしれない" width="1200" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:10px;margin:22px 0;">
 
 <!-- 💡 結論 -->
 <div style="background:#FFF5F8;border-left:4px solid #C8923A;padding:18px 22px;margin:24px 0;border-radius:4px;">
@@ -149,7 +149,6 @@ related:
 
 <h3>義実家から出やすい売れやすい5品目（買取額の目安）</h3>
 
-<img src="/blog-images/gijikka/j2a.webp" alt="ゴミの山ではなく、実は価値の倉庫かもしれない" width="1200" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:10px;margin:22px 0;">
 
 <div style="overflow-x:auto;margin:24px 0;">
 <table style="border-collapse:collapse;width:100%;font-size:0.93em;">
@@ -203,7 +202,7 @@ related:
 <div style="border:2px solid #1E3A5F;border-radius:10px;overflow:hidden;margin:24px 0;box-shadow:0 4px 12px rgba(30,58,95,0.15);">
 <div style="background:linear-gradient(135deg,#1E3A5F,#2A4A75);color:#fff;padding:14px 20px;font-weight:bold;font-size:1.1em;">💎 義実家から金製品が出てきた方へ：福ちゃん金買取</div>
 <div style="padding:20px;">
-<p style="margin:0 0 12px 0;">義母の結婚指輪・記念金貨・地金・喜平ネックレスなどが出てきたら、金相場が<strong>1g 25,000円超の歴史的高値圏（2026年5月時点）</strong>で今が売却タイミング。K18喜平50gなら状態次第で35〜45万円規模の例もあります。</p>
+<p style="margin:0 0 12px 0;">義母の結婚指輪・記念金貨・地金・喜平ネックレスなどが出てきたら、金の値段は田中貴金属の店頭買取価格（税込）で<strong>1g 20,805円（2026年12月11日時点）</strong>と高い水準です。たとえばK18（純度75%）50gなら、素材の計算上は約78万円（20,805円×0.75×50g）。実際の買取額は、ここから業者の手数料分が引かれます。</p>
 <ul style="margin:0 0 16px 0;padding-left:1.5em;">
 <li>当日その場で現金化・査定料無料</li>
 <li>K18・K24・プラチナ・銀製品まで対応</li>
@@ -333,7 +332,7 @@ related:
 <ul style="margin:0 0 16px 0;padding-left:1.5em;">
 <li>査定料・出張費・キャンセル料すべて無料</li>
 <li>古物商許可保有・全国対応・LINE査定可</li>
-<li>クーリングオフ8日適用・押し買い行為ゼロ</li>
+<li>出張買取はクーリング・オフ（8日間）の対象</li>
 </ul>
 <div style="text-align:center;margin:18px 0 0 0;">
 <span style="display:inline-block;background:#FFEB3B;color:#E74C3C;font-weight:bold;font-size:0.95em;padding:5px 22px;border-radius:3px;letter-spacing:0.03em;box-shadow:0 2px 4px rgba(0,0,0,0.08);">＼ 女性査定員 指名OK ／</span>
@@ -519,16 +518,16 @@ related:
 
 <p>「いつか何とかしないと」と思いながら10年経つご家庭が本当に多いです。今日が、その「いつか」を「今」に変える1日になれば幸いです。</p>
 
-<p>なお<strong>「福ちゃんで売れるものは全部お金に換えたけれど、それでもまだ家具やゴミが部屋に残っている」</strong>という場合は、処分専門の<strong>遺品整理110番</strong>に丸ごと見積もりを依頼するのが、トータルコストを一番安く抑える正解ルートです。<strong>2社の使い分け順（先に福ちゃん→必要なら110番）</strong>を意識すると、家計負担も心理負担も最小化できます。</p>
+<p>なお<strong>「福ちゃんで売れるものは全部お金に換えたけれど、それでもまだ家具やゴミが部屋に残っている」</strong>という場合は、処分専門の<strong>遺品整理110番</strong>に丸ごと見積もりを依頼するのが、有力な選択肢です。<strong>2社の使い分け順（先に福ちゃん→必要なら110番）</strong>を意識すると、家計負担も心理負担も最小化できます。</p>
 
 <!-- ===== まとめ末尾A8カード②：遺品整理110番 ===== -->
 <div style="border:2px solid #1E3A5F;border-radius:10px;overflow:hidden;margin:24px 0;box-shadow:0 4px 12px rgba(30,58,95,0.15);">
 <div style="background:linear-gradient(135deg,#1E3A5F,#2A4A75);color:#fff;padding:14px 20px;font-weight:bold;font-size:1.1em;">🏆 自力で限界を感じた時：遺品整理110番</div>
 <div style="padding:20px;">
-<p style="margin:0 0 12px 0;">家全体が物で溢れている義実家を丸ごと処分する場合に対応。全国対応の複数業者から<strong>一括見積り</strong>でき、買取と処分を同時に依頼可能。許可証保有業者だけが登録されているので<strong>選定の手間が省けます</strong>。</p>
+<p style="margin:0 0 12px 0;">家全体が物で溢れている義実家を丸ごと処分する場合に対応。全国対応の複数業者から<strong>一括見積り</strong>でき、買取と処分を同時に依頼可能。公式サイトでは、許可を持つ業者を登録していると説明されています。</p>
 <ul style="margin:0 0 16px 0;padding-left:1.5em;">
 <li>無料見積り・全国24時間対応</li>
-<li>一般廃棄物許可・古物商許可保有業者のみ登録</li>
+<li>公式サイトでは、一般廃棄物許可・古物商許可を持つ業者を登録していると説明</li>
 <li>買取と処分をまとめて依頼OK</li>
 </ul>
 <div style="text-align:center;margin:18px 0 0 0;">

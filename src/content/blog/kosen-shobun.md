@@ -29,7 +29,6 @@ a8mat：4B1SPX+B2WGUY+35HU+ZQ80I（pixel www13・EPC 50以上・確定率80.16%�
 <!-- ===== PR表記 ===== -->
 <div style="display:flex;gap:10px;align-items:center;margin:0 0 18px 0;flex-wrap:wrap;">
 <span style="background:#FFF3E0;border:1px solid #FFB74D;color:#E65100;padding:5px 14px;border-radius:20px;font-size:0.85em;font-weight:bold;">📖 約10分で読める</span>
-<span style="background:#F5F5F5;border:1px solid #BDBDBD;color:#616161;padding:5px 14px;border-radius:20px;font-size:0.8em;">※本記事はPR（広告）を含みます</span>
 </div>
 
 <!-- リード文 -->
@@ -302,13 +301,13 @@ H2-6：おすすめ買取業者【元業界人が福ちゃんを推す3つの理
 <h2>おすすめ買取業者【元業界人が福ちゃんを推す3つの理由】</h2>
 
 <div style="background:#FFF8E1;border-left:4px solid #C8923A;padding:14px 20px;margin:14px 0 22px 0;border-radius:4px;">
-<strong>結論：</strong>古銭の買取業者は、上場グループ傘下で総合査定が可能な<strong>福ちゃん</strong>が主婦層・遺品整理層に最も使い勝手が良いです。
+<strong>結論：</strong>古銭の買取業者は、上場企業バイセルのグループ会社が運営し、古銭以外もまとめて査定できる<strong>福ちゃん</strong>が使いやすいです。
 </div>
 
 <p>古銭買取業者は数あれど、私が現場経験から自信を持っておすすめできるのは<strong>福ちゃん</strong>です。理由は3つあります。</p>
 
-<h3>理由1：上場グループ傘下で「丁寧さ」が違う</h3>
-<p>福ちゃんは上場グループ企業の傘下で、テレビCMも全国放送中です。査定員の応対研修が徹底されており、<strong>大量の古銭を一つひとつ並べて種類と理由を説明</strong>してくれます。「亡くなった母のコレクションを尊重してくれた」という口コミが多いのは伊達ではありません。</p>
+<h3>理由1：上場企業のグループ会社が運営している</h3>
+<p>福ちゃんを運営する株式会社REGATEは、東証グロース上場の株式会社BuySell Technologies（バイセル）のグループ会社です（バイセル公式サイトの会社概要に記載）。<strong>運営元がはっきりしているので、初めて出張買取を頼む人でも相手を確かめやすい</strong>のが利点です。</p>
 
 <h3>理由2：古銭以外（着物・食器・お酒）も同時査定できる</h3>
 <p>古銭が出てくる家庭は、ほぼ確実に<strong>古い着物・贈答用食器・古酒・骨董品</strong>も眠っています。福ちゃんは14品目すべて提携の総合買取業者なので、出張1回で「家まるごと査定」が可能です。タイパ重視の現代家庭にはこれが一番合います。</p>

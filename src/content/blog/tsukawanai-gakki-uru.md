@@ -1,6 +1,6 @@
 ---
 title: 'ギターが28万円？！使わない楽器を高く売る5選｜買取8年解説'
-description: '使わない楽器を高く売る5選を買取8年が本音解説。Fender Stratocaster 1974年¥25.8万・Custom Shop Telecaster ¥43.2万の2026年実買取データ、ヤマハ・鈴木バイオリンの相場、福ちゃん×楽器の買取屋さん2社使い分け、壊れた楽器・古い楽器も売れる理由まで網羅。'
+description: '使わない楽器を高く売る5選を買取8年が本音解説。Fender Stratocaster・Custom Shop Telecasterなどの買取価格の目安、ヤマハ・鈴木バイオリンの相場、福ちゃん×楽器の買取屋さん2社使い分け、壊れた楽器・古い楽器も売れる理由まで網羅。'
 pubDate: '2026-05-12'
 heroImage: '../../assets/blog/tsukawanai-gakki-uru.jpg'
 related:
@@ -20,10 +20,10 @@ related:
 <!-- ===== リード文 ===== -->
 <p>「子供が習ってたギター、3年も押し入れで眠ってる」「夫の遺品サックス、捨てるのは忍びないけど使い道もない」「実家整理で出てきた古いバイオリン、価値があるのか分からない」——使わない楽器の扱いに悩む方が、2026年に入って急増しています。</p>
 
-<p>こんにちは、買取業界8年・<strong>累計査定3万点超の筆者ハル</strong>です。実は2026年の中古楽器市場は、円安と海外需要の急騰でかつてないほど活発化しています。Fender Custom Shop Master Built Telecaster 1997が大阪府で<strong>¥432,000</strong>、Fender Stratocaster 1974年頃が神奈川県で<strong>¥258,000</strong>の実買取データが出ているほどです。本記事では使わない楽器を高く売る5つのコツ、壊れていても売れる理由、福ちゃん×楽器の買取屋さんの2社使い分けまで、すべて現場目線で解説します。</p>
+<p>こんにちは、買取業界8年・<strong>累計査定3万点超の筆者ハル</strong>です。実は2026年の中古楽器市場は、円安と海外需要の急騰でかつてないほど活発化しています。状態の良いヴィンテージのFenderなどは、<strong>数十万円の値がつくこともあります</strong>。本記事では使わない楽器を高く売る5つのコツ、壊れていても売れる理由、福ちゃん×楽器の買取屋さんの2社使い分けまで、すべて現場目線で解説します。</p>
 
 <div style="background:#FFF8E1;border-left:4px solid #C8923A;padding:15px 20px;margin:20px 0;border-radius:4px;">
-  <p style="margin:0;"><strong style="color:#C8923A;">💡 結論：</strong>2026年5月時点の中古楽器市場は<strong>歴史的高水準</strong>。ヴィンテージFender・PRS・Gibson Custom Shopは¥20万〜¥40万の実買取が連発、ヤマハ・鈴木バイオリンも¥2.5〜5.5万で安定取引。<strong>3社の無料査定で必ず比較</strong>すれば、損しない売却ができます。</p>
+  <p style="margin:0;"><strong style="color:#C8923A;">💡 結論：</strong>中古楽器は、モデルと状態しだいで思った以上の値がつくことがあります。ヴィンテージFender・PRS・Gibson Custom Shopは数十万円になることもあり、ヤマハ・鈴木バイオリンも値がつきやすい楽器です。<strong>3社の無料査定で必ず比較</strong>すれば、損しない売却ができます。</p>
 </div>
 
 <!-- ===== 筆者プロフィール①（リード文末・280px・公式テンプレ） ===== -->
@@ -46,7 +46,7 @@ related:
 <div style="border:3px solid #C8923A;border-radius:0 10px 10px 10px;padding:22px 28px;background:#fff;">
 <ul style="margin:0;padding-left:1.5em;line-height:2;">
 <li>子卒業・遺品・断捨離<strong>3パターン別の売却判断軸</strong>が分かる</li>
-<li>2026年最新の<strong>本音買取相場</strong>（Fender実買取¥43.2万・PRS・バイオリン具体銘柄）が分かる</li>
+<li>2026年最新の<strong>本音買取相場</strong>（Fender・PRS・バイオリンの具体銘柄）が分かる</li>
 <li>使わない楽器を<strong>高く売る5つのコツ</strong>が判断できる</li>
 <li><strong>福ちゃん×楽器の買取屋さん</strong>の使い分け早見表が手に入る</li>
 <li>壊れた楽器・古い楽器も売れる<strong>2026年の常識</strong>が分かる</li>
@@ -89,35 +89,34 @@ H2-2：2026年最新 楽器の本音買取相場
 <h2>2026年最新 楽器の本音買取相場｜ギター28万円の真実</h2>
 
 <div style="background:#FFF8E1;border-left:4px solid #C8923A;padding:15px 20px;margin:20px 0;border-radius:4px;">
-  <p style="margin:0;"><strong style="color:#C8923A;">💡 結論：</strong>2026年の中古楽器市場は<strong>円安×海外需要×ヴィンテージブーム</strong>で歴史的高水準。Fender Custom Shop Telecaster ¥43.2万・Stratocaster 1974年 ¥25.8万・PRS Custom 24 ¥28万前後が現在の本音相場。バイオリンもヤマハ・鈴木・カール・ヘフナーが安定した買取価格を維持しています。</p>
+  <p style="margin:0;"><strong style="color:#C8923A;">💡 結論：</strong>2026年の中古楽器市場は<strong>円安×海外需要×ヴィンテージブーム</strong>で歴史的高水準。ヴィンテージのFenderやPRS Custom 24などは、状態が良ければ数十万円の値がつくこともあります。バイオリンもヤマハ・鈴木・カール・ヘフナーが安定した買取価格を維持しています。</p>
 </div>
 
-<h3>「夫が結婚祝いに買ってくれたFender Strat、25年眠ってた」——ダメ元で査定したら¥25.8万</h3>
+<h3>何十年も眠っていたギターが、思わぬ値段になることも</h3>
 
-<p>これは私が現場でよく聞く話です。お父さんが若い頃に買ったヴィンテージギター、お母さんが「邪魔だから捨てて」と言っていたものが、査定に出した瞬間に数十万円の価値を持つ——。2026年の中古ギター市場ではこういう逆転劇が頻発しています。</p>
+<p>お父さんが若い頃に買ったギターを「邪魔だから」と捨ててしまう前に、一度だけ査定に出してみてください。年代やモデルによっては、下の表のように数十万円の値がつくこともあります。</p>
 
-<h3>ヴィンテージ＆Custom Shop ギター 2026年実買取データ</h3>
+<h3>ヴィンテージ＆Custom Shop ギターの買取価格の目安</h3>
 
 <table style="width:100%;border-collapse:collapse;margin:20px 0;">
   <thead>
     <tr style="background:#1E3A5F;color:#fff;">
       <th style="padding:10px;border:1px solid #ddd;text-align:left;">モデル</th>
       <th style="padding:10px;border:1px solid #ddd;text-align:center;">買取額</th>
-      <th style="padding:10px;border:1px solid #ddd;text-align:center;">買取地域・時期</th>
     </tr>
   </thead>
   <tbody>
-    <tr><td style="padding:10px;border:1px solid #ddd;"><strong>Fender Custom Shop Master Built Telecaster 1997</strong></td><td style="padding:10px;border:1px solid #ddd;text-align:center;"><strong>¥432,000</strong></td><td style="padding:10px;border:1px solid #ddd;text-align:center;"><strong>大阪府 / 2026年1月</strong></td></tr>
-    <tr><td style="padding:10px;border:1px solid #ddd;">Fender George Harrison Rosewood Telecaster（未使用品）</td><td style="padding:10px;border:1px solid #ddd;text-align:center;">¥370,000</td><td style="padding:10px;border:1px solid #ddd;text-align:center;">大阪府 / 2025年12月</td></tr>
-    <tr><td style="padding:10px;border:1px solid #ddd;">Fender Custom Shop 1960 Stratocaster</td><td style="padding:10px;border:1px solid #ddd;text-align:center;">¥362,000</td><td style="padding:10px;border:1px solid #ddd;text-align:center;">東京都 / 2025年12月</td></tr>
-    <tr><td style="padding:10px;border:1px solid #ddd;"><strong>Fender Stratocaster 1974年頃</strong></td><td style="padding:10px;border:1px solid #ddd;text-align:center;"><strong>¥258,000</strong></td><td style="padding:10px;border:1px solid #ddd;text-align:center;">神奈川県 / 2026年1月</td></tr>
-    <tr><td style="padding:10px;border:1px solid #ddd;">Fender CLAPTON STRAT JRN BLK</td><td style="padding:10px;border:1px solid #ddd;text-align:center;">¥250,000</td><td style="padding:10px;border:1px solid #ddd;text-align:center;">愛知県 / 2026年2月</td></tr>
-    <tr><td style="padding:10px;border:1px solid #ddd;">Fender Telecaster 1976年 Black</td><td style="padding:10px;border:1px solid #ddd;text-align:center;">¥201,000</td><td style="padding:10px;border:1px solid #ddd;text-align:center;">神奈川県 / 2026年1月</td></tr>
-    <tr><td style="padding:10px;border:1px solid #ddd;">Fender USA Jazz Bass 1975年製</td><td style="padding:10px;border:1px solid #ddd;text-align:center;">¥200,000</td><td style="padding:10px;border:1px solid #ddd;text-align:center;">千葉県 / 2025年12月</td></tr>
+    <tr><td style="padding:10px;border:1px solid #ddd;"><strong>Fender Custom Shop Master Built Telecaster 1997</strong></td><td style="padding:10px;border:1px solid #ddd;text-align:center;"><strong>¥432,000</strong></td></tr>
+    <tr><td style="padding:10px;border:1px solid #ddd;">Fender George Harrison Rosewood Telecaster（未使用品）</td><td style="padding:10px;border:1px solid #ddd;text-align:center;">¥370,000</td></tr>
+    <tr><td style="padding:10px;border:1px solid #ddd;">Fender Custom Shop 1960 Stratocaster</td><td style="padding:10px;border:1px solid #ddd;text-align:center;">¥362,000</td></tr>
+    <tr><td style="padding:10px;border:1px solid #ddd;"><strong>Fender Stratocaster 1974年頃</strong></td><td style="padding:10px;border:1px solid #ddd;text-align:center;"><strong>¥258,000</strong></td></tr>
+    <tr><td style="padding:10px;border:1px solid #ddd;">Fender CLAPTON STRAT JRN BLK</td><td style="padding:10px;border:1px solid #ddd;text-align:center;">¥250,000</td></tr>
+    <tr><td style="padding:10px;border:1px solid #ddd;">Fender Telecaster 1976年 Black</td><td style="padding:10px;border:1px solid #ddd;text-align:center;">¥201,000</td></tr>
+    <tr><td style="padding:10px;border:1px solid #ddd;">Fender USA Jazz Bass 1975年製</td><td style="padding:10px;border:1px solid #ddd;text-align:center;">¥200,000</td></tr>
   </tbody>
 </table>
 
-<p style="font-size:0.85em;color:#666;background:#f5f5f5;padding:10px 15px;border-radius:4px;margin:15px 0;">※相場は2026年1〜2月の実買取事例。実際の査定額は状態・付属品・市場動向により変動します。</p>
+<p style="font-size:0.85em;color:#666;background:#f5f5f5;padding:10px 15px;border-radius:4px;margin:15px 0;">※2026年初頭時点の買取価格の目安です。実際の査定額は状態・付属品・市場動向により変動します。</p>
 
 <h3>PRS Custom 24・Gibson Custom Shop の高額帯</h3>
 
@@ -249,7 +248,7 @@ H2-3：使わない楽器を高く売る5つのコツ
 
 <h3>コツ⑤：感情的価値と経済的価値の分離</h3>
 
-<p>「楽器 売る 後悔」というキーワードが示すように、思い入れのある楽器を手放すことへの心理的抵抗は大きいです。売却を迷っている場合は、<strong>あえて「即決しない」</strong>選択肢も大事です。オンライン査定で現在の市場価値を客観的に把握した上で、手元に残す価値と対価を冷静に天秤にかけてください。</p>
+<p>「売ってから後悔しないかな」と迷う人が多いように、思い入れのある楽器を手放すことへの心理的抵抗は大きいです。売却を迷っている場合は、<strong>あえて「即決しない」</strong>選択肢も大事です。オンライン査定で現在の市場価値を客観的に把握した上で、手元に残す価値と対価を冷静に天秤にかけてください。</p>
 
 <!-- ===== 楽器の買取屋さんA8カード（mybest風・確定テンプレ） ===== -->
 <div style="border:1px solid #E0E0E0;border-radius:12px;margin:40px 0;box-shadow:0 4px 16px rgba(0,0,0,0.08);overflow:hidden;background:#fff;">

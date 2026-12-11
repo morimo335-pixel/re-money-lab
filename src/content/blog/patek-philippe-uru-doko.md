@@ -44,7 +44,7 @@ related:
 <div style="border:3px solid #C8923A;border-radius:0 10px 10px 10px;padding:22px 28px;background:#fff;">
 <ul style="margin:0;padding-left:1.5em;line-height:2;">
 <li>遺品・離婚・買い替え<strong>3パターン別の判断軸</strong>が分かる</li>
-<li>2026年最新の<strong>本音買取相場</strong>（ノーチラス・アクアノート・カラトラバ実勢）が分かる</li>
+<li>2026年最新の<strong>本音買取相場</strong>（ノーチラス・アクアノート・カラトラバ）が分かる</li>
 <li>パテックを<strong>高く売る5つのコツ</strong>が判断できる</li>
 <li><strong>3社（PREMIER VALUE・コメ兵宅配・米田屋）</strong>の使い分け早見表が手に入る</li>
 <li>30万円・50万円・5年ルールの<strong>税金の基本</strong>が分かる</li>
@@ -92,7 +92,7 @@ H2-2：2026年最新 パテックフィリップ買取相場
   <p style="margin:0;"><strong style="color:#C8923A;">💡 結論：</strong>2026年5月時点でノーチラス5711/1A未使用<strong>955万円</strong>、アクアノート5167A最大<strong>1,351万円</strong>、カラトラバ6000R<strong>296万円</strong>。生産終了モデルと未研磨個体は特に評価が跳ね上がっています。</p>
 </div>
 
-<h3>モデル別 実勢買取相場（2026年5月時点）</h3>
+<h3>モデル別 買取相場の目安（2026年5月時点）</h3>
 
 <table style="width:100%;border-collapse:collapse;margin:20px 0;">
   <thead>
@@ -114,7 +114,7 @@ H2-2：2026年最新 パテックフィリップ買取相場
   </tbody>
 </table>
 
-<p style="font-size:0.85em;color:#666;background:#f5f5f5;padding:10px 15px;border-radius:4px;margin:15px 0;">※相場は2026年5月時点の参考値。実際の査定額は状態・付属品・市場動向により変動します。</p>
+<p style="font-size:0.85em;color:#666;background:#f5f5f5;padding:10px 15px;border-radius:4px;margin:15px 0;">※相場は2026年5月時点の目安です。実際の査定額は状態・付属品・市場動向により変動します。</p>
 
 <h3>2026年の市場動向：スポーツモデル再加速</h3>
 <p>2020〜2022年の異常高騰が2024年に沈静化したものの、2026年に入って<strong>ステンレス製スポーツモデルへの需要が再加速</strong>しています。背景は世界的インフレと円安継続による「実物資産」需要の再評価。ノーチラスとアクアノートの現行モデルは、2026年4〜5月にかけて買取上限価格が数百万単位で変動する局面を迎えています。</p>
@@ -177,7 +177,7 @@ H2-4：3社比較（リベ大流7要素）
 <h2>3社比較｜パテックフィリップを売るならどこ？買取8年の本音ガイド</h2>
 
 <div style="background:#FFF8E1;border-left:4px solid #C8923A;padding:15px 20px;margin:20px 0;border-radius:4px;">
-  <p style="margin:0;"><strong style="color:#C8923A;">💡 結論：</strong>最大80社一括査定で最高値を即発見するなら<strong>PREMIER VALUE</strong>、上場大手の安心感と3,000万円運送保険なら<strong>コメ兵宅配</strong>、関西在住で老舗質舗の専門目利きが欲しいなら<strong>米田屋</strong>。役割が違うので「使い分け」が正解です。</p>
+  <p style="margin:0;"><strong style="color:#C8923A;">💡 結論：</strong>最大80社一括査定で数日のうちに最高値を知りたいなら<strong>PREMIER VALUE</strong>、上場大手の安心感と3,000万円運送保険なら<strong>コメ兵宅配</strong>、関西在住で老舗質舗の専門目利きが欲しいなら<strong>米田屋</strong>。役割が違うので「使い分け」が正解です。</p>
 </div>
 
 <h3>比較の基準（5項目）</h3>
@@ -204,16 +204,16 @@ H2-4：3社比較（リベ大流7要素）
 <tr><td style="padding:10px;border:1px solid #ddd;">得意モデル帯</td><td style="padding:10px;border:1px solid #ddd;text-align:center;"><strong>超高額（ノーチラス級）</strong></td><td style="padding:10px;border:1px solid #ddd;text-align:center;">全モデル汎用</td><td style="padding:10px;border:1px solid #ddd;text-align:center;">アンティーク・希少個体</td></tr>
 <tr><td style="padding:10px;border:1px solid #ddd;">査定スピード</td><td style="padding:10px;border:1px solid #ddd;text-align:center;">数日（比較のため）</td><td style="padding:10px;border:1px solid #ddd;text-align:center;"><strong>最短翌営業日入金</strong></td><td style="padding:10px;border:1px solid #ddd;text-align:center;">店頭・宅配で変動</td></tr>
 <tr><td style="padding:10px;border:1px solid #ddd;">運送保険</td><td style="padding:10px;border:1px solid #ddd;text-align:center;">各業者規定</td><td style="padding:10px;border:1px solid #ddd;text-align:center;"><strong>最大3,000万円</strong></td><td style="padding:10px;border:1px solid #ddd;text-align:center;">店舗確認</td></tr>
-<tr><td style="padding:10px;border:1px solid #ddd;">手数料</td><td style="padding:10px;border:1px solid #ddd;text-align:center;">無料（フリマは2.5%）</td><td style="padding:10px;border:1px solid #ddd;text-align:center;">完全無料</td><td style="padding:10px;border:1px solid #ddd;text-align:center;">完全無料</td></tr>
+<tr><td style="padding:10px;border:1px solid #ddd;">手数料</td><td style="padding:10px;border:1px solid #ddd;text-align:center;">無料</td><td style="padding:10px;border:1px solid #ddd;text-align:center;">完全無料</td><td style="padding:10px;border:1px solid #ddd;text-align:center;">完全無料</td></tr>
 </tbody>
 </table>
 
-<h3>① PREMIER VALUE｜最大80社一括査定で本日最高値を即発見</h3>
+<h3>① PREMIER VALUE｜最大80社一括査定で数日のうちに最高値が分かる</h3>
 <p>高級時計・ブランドバッグ・ジュエリー専門の<strong>一括査定サービス</strong>。最大80社へ一斉査定でき、<strong>専任プロが各専門店と価格交渉</strong>。利用者からは「電話対応の手間が少ない」「市場価格を踏まえた透明性」と評価が高く、ノーチラス級で「他店では出ない査定額」が出るケースが多数あります。</p>
 
 <!-- もしもカード フル：PREMIER VALUE -->
 <div style="background:#fff;border-radius:12px;overflow:hidden;margin:30px 0;box-shadow:0 4px 16px rgba(0,0,0,0.1);border:1px solid #e0e0e0;">
-<div style="background:#1E3A5F;color:#fff;padding:14px 20px;font-weight:bold;font-size:1.05em;">🔍 最大80社一括査定で最高値を即発見｜PREMIER VALUE</div>
+<div style="background:#1E3A5F;color:#fff;padding:14px 20px;font-weight:bold;font-size:1.05em;">🔍 最大80社一括査定で数日のうちに最高値が分かる｜PREMIER VALUE</div>
 <div style="padding:22px 24px;">
 <ul style="margin:0 0 18px 0;padding-left:1.3em;line-height:1.9;">
 <li>高級時計・ブランドバッグ・ジュエリー専門の一括査定</li>

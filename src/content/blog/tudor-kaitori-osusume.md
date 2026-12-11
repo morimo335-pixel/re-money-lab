@@ -131,15 +131,16 @@ related:
 </tr>
 </thead>
 <tbody>
-<tr><td style="padding:8px;border:1px solid #ccc;">ペラゴス（チタン） 25600TN</td><td style="padding:8px;border:1px solid #ccc;">中古良品</td><td style="padding:8px;border:1px solid #ccc;"><strong>464,500円</strong></td></tr>
-<tr style="background:#E5EEF3;"><td style="padding:8px;border:1px solid #ccc;">ブラックベイ54 79000N</td><td style="padding:8px;border:1px solid #ccc;">中古良品</td><td style="padding:8px;border:1px solid #ccc;"><strong>464,500円</strong></td></tr>
+<tr style="background:#E5EEF3;"><td style="padding:8px;border:1px solid #ccc;">ペラゴス 25600TB</td><td style="padding:8px;border:1px solid #ccc;">参考買取価格</td><td style="padding:8px;border:1px solid #ccc;"><strong>280,000円</strong></td></tr>
+<tr><td style="padding:8px;border:1px solid #ccc;">ブラックベイ プロ 79470</td><td style="padding:8px;border:1px solid #ccc;">中古良品</td><td style="padding:8px;border:1px solid #ccc;"><strong>464,500円</strong></td></tr>
+<tr style="background:#E5EEF3;"><td style="padding:8px;border:1px solid #ccc;">ブラックベイ54 79000N</td><td style="padding:8px;border:1px solid #ccc;">中古良品</td><td style="padding:8px;border:1px solid #ccc;"><strong>498,500円</strong></td></tr>
 <tr><td style="padding:8px;border:1px solid #ccc;">ブラックベイ GMT 79830RB</td><td style="padding:8px;border:1px solid #ccc;">中古良品</td><td style="padding:8px;border:1px solid #ccc;"><strong>396,500円</strong></td></tr>
 <tr style="background:#E5EEF3;"><td style="padding:8px;border:1px solid #ccc;">ロイヤル38 28500</td><td style="padding:8px;border:1px solid #ccc;">中古良品</td><td style="padding:8px;border:1px solid #ccc;"><strong>263,900円</strong></td></tr>
 <tr><td style="padding:8px;border:1px solid #ccc;">クロノタイム 79260P（1990年代〜）</td><td style="padding:8px;border:1px solid #ccc;">中古美品</td><td style="padding:8px;border:1px solid #ccc;"><strong>509,800円</strong></td></tr>
 <tr style="background:#E5EEF3;"><td style="padding:8px;border:1px solid #ccc;">プリンスデイト 74000（旧チュードル）</td><td style="padding:8px;border:1px solid #ccc;">中古美品</td><td style="padding:8px;border:1px solid #ccc;"><strong>140,400円</strong></td></tr>
 </tbody>
 </table>
-<p style="font-size:0.8em;color:#888;margin:8px 0 0 0;">※出典：ブランドリバリューの2026年公開買取実績より。状態・付属品で変動します。</p>
+<p style="font-size:0.8em;color:#888;margin:8px 0 0 0;">※出典：ブランドリバリュー（ブラリバ）の2026年公開買取実績より（ブラックベイ プロとブラックベイ54は2026年11月の実績、ペラゴスは2026年11月時点の参考買取価格）。状態・付属品で変動します。</p>
 </div>
 
 <p>相場感としては、<strong>ブラックベイやペラゴスの美品で定価の65〜75%</strong>、ふだん使いの中古良品で22万〜35万円前後、不動や保証書なしの状態難で5万〜15万円前後が目安。ロレックスのような一発の値上がりはない代わりに、<strong>値崩れも小さく、安定して高く売れる</strong>のがチューダーの強みです。</p>
@@ -208,7 +209,7 @@ related:
 <p style="margin:0 0 12px 0;font-weight:bold;color:#1F5673;font-size:1.05em;">🎯 あなたはどのタイプ？</p>
 <ul style="margin:0;padding-left:1.4em;line-height:2;">
 <li><strong>「形見の時計だから、素性の知れない店に渡すのは不安」</strong>→ <strong>コメ兵</strong>。創業70年超の上場企業で、査定根拠を1点ずつ説明してくれます。<strong>社内に時計の修理部門があるので、動かない・傷ありの個体でも修理コストを安く見積もれて高値が出やすい</strong>のが隠れた強み（<a href="/komehyo-evaluation/" style="color:#1F5673;font-weight:600;">コメ兵の評判</a>）</li>
-<li><strong>「時計だけじゃなく、実家の着物や骨董もまとめて片付けたい」</strong>→ <strong>ウリエル</strong>。自宅に査定士が来てその場で現金化。<strong>売却に同意した後でも8日間は無条件で取り消せる（クーリングオフ）ので、形見をあわてて手放す後悔を防げます</strong>。<strong>※対応できない市町村があり、沖縄県は出張の対象外（お住まいの地域は公式サイトで確認してください）</strong></li>
+<li><strong>「時計だけじゃなく、実家の着物や骨董もまとめて片付けたい」</strong>→ <strong>ウリエル</strong>。自宅に査定士が来てその場で現金化。<strong>売却に同意した後でも8日間は無条件で取り消せる（クーリングオフ）ので、形見をあわてて手放す後悔を防げます</strong>。<strong>※出張の対象は関東・東海・近畿・中国・四国・九州の一部（東北・北海道・沖縄県などは対象外）。対応できない市町村もあるので、お住まいの地域は公式サイトで確認してください</strong></li>
 <li><strong>「数日待ってもいいから、1円でも高く」</strong>→ <strong>ラクーダ</strong>。1回送れば、裏で最大88社が金額を競います。<strong>チューダーは店ごとの評価差が大きいブランドなので、競わせる効果がとくに出やすい</strong>。営業電話の嵐もなし</li>
 </ul>
 </div>
@@ -235,7 +236,7 @@ related:
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9UUE3E+2OUY+HV7V6" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:15px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.02em;margin-bottom:12px;box-shadow:0 4px 14px rgba(26,188,156,0.42);">⌚ 1円でも高く｜複数社が競う一括査定 ラクーダ（全国）　▶</a>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9H5F6I+3VEM+61C2P" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:15px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.02em;margin-bottom:12px;box-shadow:0 4px 14px rgba(26,188,156,0.42);">🏢 失敗したくない｜創業70年超の安心査定 コメ兵（全国）　▶</a>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1VU1+GE0M1M+5O4W+1ZGNQP" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:15px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.02em;box-shadow:0 4px 14px rgba(26,188,156,0.42);">🏠 手間なく即現金｜自宅で出張買取 ウリエル　▶</a>
-<p style="margin:12px 0 0 0;font-size:0.82em;color:#777;">※ウリエルは関東・中部・関西ほかエリア限定の出張です。全国どこでも・自宅から出さず売りたいなら一括査定が便利。いずれも査定・送料無料。</p>
+<p style="margin:12px 0 0 0;font-size:0.82em;color:#777;">※ウリエルの出張は関東・東海・近畿・中国・四国・九州の一部が対象です（東北・北海道・沖縄県などは対象外）。全国どこでも・自宅から出さず売りたいなら一括査定が便利。いずれも査定・送料無料。</p>
 <img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4B1SPX+9UUE3E+2OUY+HV7V6" alt="">
 <img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4B1SPX+9H5F6I+3VEM+61C2P" alt="">
 <img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4B1VU1+GE0M1M+5O4W+1ZGNQP" alt="">
@@ -243,12 +244,12 @@ related:
 </div>
 
 <!-- ===== H2-3 チューダー特有のコツ ===== -->
-<h2>チューダーを高く売るコツ｜保証書なしは最大30万円減</h2>
+<h2>チューダーを高く売るコツ｜保証書なしは数万円以上の減額も</h2>
 
 <!-- 🛡️ 保証書・付属品（記事の核を突出させる） -->
 <div style="background:#E9F1F5;border:3px solid #1F5673;border-radius:10px;padding:18px 22px;margin:24px 0;">
 <p style="margin:0 0 8px 0;font-weight:bold;color:#1F5673;font-size:1.05em;">🛡️ 売る前の「宝探し」が最大の防衛策——付属品の減額は具体額で知っておく</p>
-<p style="margin:0;line-height:1.85;">チューダーの保証書（ギャランティカード）は<strong>1本につき1枚だけ。再発行は絶対にできません</strong>。そして保証書なしのブラックベイなどスポーツモデルは、それだけで<strong>5万〜最大30万円の減額</strong>になります。さらに、ブレスレットの長さ調整で外した<strong>「余りコマ」は1個あたり1万〜3万円、箱なしは5千〜1万5千円の減額</strong>。つまり、引き出しやクローゼットの奥を30分探すことが、時給数万円の「宝探し」になるのです。それでも見つからない場合も諦めないで——<strong>保証書がなくても売れます</strong>。減額幅は店によって違うので、複数社で比べれば傷は最小限にできます。</p>
+<p style="margin:0;line-height:1.85;">チューダーの保証書（ギャランティカード）は<strong>1本につき1枚だけ。再発行は絶対にできません</strong>。そして保証書なしのブラックベイなどスポーツモデルは、それだけで<strong>数万円以上の減額</strong>になることがあります（金額はモデルと状態で大きく変わります）。さらに、ブレスレットの長さ調整で外した<strong>「余りコマ」は1個あたり1万〜3万円、箱なしは5千〜1万5千円の減額</strong>。つまり、引き出しやクローゼットの奥を30分探すことが、時給数万円の「宝探し」になるのです。それでも見つからない場合も諦めないで——<strong>保証書がなくても売れます</strong>。減額幅は店によって違うので、複数社で比べれば傷は最小限にできます。</p>
 </div>
 
 <p>この大前提を押さえたうえで、チューダーならではの「査定の勘所」も3つ見ておきましょう。</p>
@@ -320,7 +321,7 @@ related:
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9UUE3E+2OUY+HV7V6" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:15px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.02em;margin-bottom:12px;box-shadow:0 4px 14px rgba(26,188,156,0.42);">⌚ 1円でも高く｜複数社が競う一括査定 ラクーダ（全国）　▶</a>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9H5F6I+3VEM+61C2P" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:15px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.02em;margin-bottom:12px;box-shadow:0 4px 14px rgba(26,188,156,0.42);">🏢 失敗したくない｜創業70年超の安心査定 コメ兵（全国）　▶</a>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1VU1+GE0M1M+5O4W+1ZGNQP" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:15px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.02em;box-shadow:0 4px 14px rgba(26,188,156,0.42);">🏠 手間なく即現金｜自宅で出張買取 ウリエル　▶</a>
-<p style="margin:12px 0 0 0;font-size:0.82em;color:#777;">※ウリエルは関東・中部・関西ほかエリア限定の出張です。全国どこでも・自宅から出さず売りたいなら一括査定が便利。いずれも査定・送料無料。</p>
+<p style="margin:12px 0 0 0;font-size:0.82em;color:#777;">※ウリエルの出張は関東・東海・近畿・中国・四国・九州の一部が対象です（東北・北海道・沖縄県などは対象外）。全国どこでも・自宅から出さず売りたいなら一括査定が便利。いずれも査定・送料無料。</p>
 <img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4B1SPX+9UUE3E+2OUY+HV7V6" alt="">
 <img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4B1SPX+9H5F6I+3VEM+61C2P" alt="">
 <img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4B1VU1+GE0M1M+5O4W+1ZGNQP" alt="">
@@ -335,7 +336,7 @@ related:
 <p style="margin:0 0 18px 0;">A. 目的で選ぶのがおすすめです。1円でも高く売りたいなら複数社が競う一括査定のラクーダ、大手の安心感で失敗したくないならコメ兵、外出せず自宅で即現金化したいなら出張買取のウリエル（対応エリア限定）。チューダーは店による査定差が大きいブランドなので、いずれにせよ1社で即決しないことが大切です。</p>
 
 <p style="margin:0 0 6px 0;font-weight:bold;color:#1F5673;">Q. 保証書（ギャランティカード）がなくても売れる？</p>
-<p style="margin:0 0 18px 0;">A. 売れます。ただしブラックベイなどスポーツモデルでは5万〜最大30万円の減額要因になります。保証書は再発行できないので、売る前に引き出しやクローゼットの奥まで必ず探してください。見つからない場合も、減額幅は店によって違うため、複数社で比べることで損を最小限にできます。</p>
+<p style="margin:0 0 18px 0;">A. 売れます。ただしブラックベイなどスポーツモデルでは、数万円以上の減額要因になることがあります。保証書は再発行できないので、売る前に引き出しやクローゼットの奥まで必ず探してください。見つからない場合も、減額幅は店によって違うため、複数社で比べることで損を最小限にできます。</p>
 
 <p style="margin:0 0 6px 0;font-weight:bold;color:#1F5673;">Q. 古い「チュードル」表記の時計にも価値はある？</p>
 <p style="margin:0 0 18px 0;">A. あります。1990年代以前の旧チュードル期のプリンスデイトやサブマリーナなどは、ロレックスと部品を共有していた時代の個体としてコレクター需要が厚く、古いプリンスデイトで14万円、1990年代のクロノタイムで50万円超の買取実績があります。「古いからゴミ」と処分するのが、いちばん惜しい選択です。</p>
@@ -351,7 +352,7 @@ related:
   "@type": "FAQPage",
   "mainEntity": [
     {"@type": "Question", "name": "チューダーを売るならどこがおすすめですか？", "acceptedAnswer": {"@type": "Answer", "text": "目的で選ぶのがおすすめです。1円でも高く売りたいなら複数社が競う一括査定のラクーダ、大手の安心感で失敗したくないならコメ兵、外出せず自宅で即現金化したいなら出張買取のウリエル（対応エリア限定）。チューダーは店による査定差が大きいブランドなので1社で即決しないことが大切です。"}},
-    {"@type": "Question", "name": "チューダーは保証書（ギャランティカード）がなくても売れますか？", "acceptedAnswer": {"@type": "Answer", "text": "売れます。ただしブラックベイなどスポーツモデルでは5万〜最大30万円の減額要因になります。保証書は再発行できないので売る前に必ず探してください。見つからない場合も減額幅は店によって違うため複数社で比べることで損を最小限にできます。"}},
+    {"@type": "Question", "name": "チューダーは保証書（ギャランティカード）がなくても売れますか？", "acceptedAnswer": {"@type": "Answer", "text": "売れます。ただしブラックベイなどスポーツモデルでは、数万円以上の減額要因になることがあります。保証書は再発行できないので売る前に必ず探してください。見つからない場合も減額幅は店によって違うため複数社で比べることで損を最小限にできます。"}},
     {"@type": "Question", "name": "古いチュードル表記の時計にも価値はありますか？", "acceptedAnswer": {"@type": "Answer", "text": "あります。1990年代以前の旧チュードル期のプリンスデイトやサブマリーナなどはコレクター需要が厚く、古いプリンスデイトで14万円、1990年代のクロノタイムで50万円超の買取実績があります。古いからゴミと決めて処分するのが、いちばんもったいない。"}},
     {"@type": "Question", "name": "チューダーは売る前にオーバーホールした方が高く売れますか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ、損になります。オーバーホールは3万〜8万円かかりますがその費用ぶん査定が上がることはまずありません。買取店は自社や提携工房で安く整備できるためです。動かなくても現状のまま不具合を正直に伝えて査定に出すのが手取りを最大化する方法です。"}}
   ]

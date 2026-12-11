@@ -29,7 +29,6 @@ a8mat：4B1SPX+AV5TZU+35HU+1NJK7M（pixel www11）
 <!-- ===== PR表記 ===== -->
 <div style="display:flex;gap:10px;align-items:center;margin:0 0 18px 0;flex-wrap:wrap;">
 <span style="background:#FFF3E0;border:1px solid #FFB74D;color:#E65100;padding:5px 14px;border-radius:20px;font-size:0.85em;font-weight:bold;">📖 約9分で読める</span>
-<span style="background:#F5F5F5;border:1px solid #BDBDBD;color:#616161;padding:5px 14px;border-radius:20px;font-size:0.8em;">※本記事はPR（広告）を含みます</span>
 </div>
 
 <!-- リード文（本文後に組立） -->
@@ -320,7 +319,6 @@ H2-5：お酒のおすすめ買取業者【福ちゃん】
 <tr><td style="padding:8px 12px;background:#F8F4E6;border:1px solid #E8D9B5;font-weight:bold;">買取方法</td><td style="padding:8px 12px;border:1px solid #E8D9B5;">出張・宅配・店頭の3パターン</td></tr>
 <tr><td style="padding:8px 12px;background:#F8F4E6;border:1px solid #E8D9B5;font-weight:bold;">査定料</td><td style="padding:8px 12px;border:1px solid #E8D9B5;">完全無料（出張・キャンセルも無料）</td></tr>
 <tr><td style="padding:8px 12px;background:#F8F4E6;border:1px solid #E8D9B5;font-weight:bold;">レディースプラン</td><td style="padding:8px 12px;border:1px solid #E8D9B5;">あり（女性査定士指名可）</td></tr>
-<tr><td style="padding:8px 12px;background:#F8F4E6;border:1px solid #E8D9B5;font-weight:bold;">ハル評価</td><td style="padding:8px 12px;border:1px solid #E8D9B5;">★★★★★（業界14品目で実績）</td></tr>
 </table>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+AV5TZU+35HU+1NJK7M" rel="sponsored nofollow" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#E8B658,#C8923A);color:#fff;text-align:center;padding:18px;border-radius:10px;text-decoration:none;font-weight:bold;font-size:1.15em;box-shadow:0 6px 14px rgba(200,146,58,0.4);">▶ 公式サイトで無料査定を申し込む</a>
 <img class="a8-pixel" border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4B1SPX+AV5TZU+35HU+1NJK7M" alt="">

@@ -115,7 +115,7 @@ related:
 </div>
 <hr />
 <h2>売れる7つのコツ</h2>
-<p>ここからが本題。先ほどの「7つの原因」を裏返した、売れる服を確実に売るための7つのコツです。順番も最初の章の原因に対応しているので、心当たりのあるところから読んでもOKです。</p>
+<p>ここからが本題。先ほどの「7つの原因」を裏返した、売れる服を確実に売るための7つのコツです。順番も先ほどの7つの原因に対応しているので、心当たりのあるところから読んでもOKです。</p>
 <h3>第1条：プロ風の写真を撮る</h3>
 <p>晴れた日の午前〜午後早い時間に、<strong>レースカーテン越しの柔らかい光</strong>で撮影。背景は白い壁か清潔なシーツ、木目調の床。アイロンがけ＋シワ伸ばしで数千円の差が生まれます。正面・背面・タグ・気になる部分を複数枚撮るのが鉄則です。</p>
 <h3>第2条：タイトル40文字をフル活用する</h3>
@@ -313,7 +313,7 @@ related:
 <span style="background:transparent;color:rgba(255,255,255,0.7);border:1px solid rgba(255,255,255,0.4);padding:3px 10px;border-radius:12px;font-size:0.8em;">PR</span>
 </div>
 <div style="padding:18px 22px;">
-<p style="margin:0 0 14px 0;line-height:1.7;color:#333;">24時間メルカリと格闘するより、<strong>写真撮影なし・梱包なし・発送なし</strong>で完了。<strong>ブランドオフ宅配買取</strong>なら査定料・送料・キャンセル料すべて無料で、家から一歩も出ずに完了します。</p>
+<p style="margin:0 0 14px 0;line-height:1.7;color:#333;">24時間メルカリと格闘するより、<strong>写真撮影なし・出品なし</strong>。段ボールに詰めて集荷を待つだけです。<strong>ブランドオフ宅配買取</strong>なら査定料・送料・キャンセル料すべて無料で、家から一歩も出ずに完了します。</p>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9VFTP6+56WW+5YRHE" rel="sponsored nofollow noopener" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#E8B658,#C8923A);color:#fff;text-align:center;padding:14px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.05em;box-shadow:0 4px 10px rgba(200,146,58,0.35);">▶ ブランドオフ宅配買取の無料査定を申し込む</a>
 <img class="a8-pixel" border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4B1SPX+9VFTP6+56WW+5YRHE" alt="">
 </div>

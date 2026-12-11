@@ -364,19 +364,19 @@ related:
 
 <img src="/blog-images/kegawa/k5-h2.webp" alt="福ちゃん毛皮買取の評判｜業界人イチオシの3つの理由" width="1200" height="1553" loading="lazy" decoding="async" style="width:100%;height:auto;display:block;margin:26px auto;border-radius:10px;" />
 
-<p><strong>福ちゃんは「ミンク・セーブルに強い」「女性査定士指名可能」「ネーム入りでも対応」の3点で他社より頭一つ抜けています。</strong></p>
+<p><strong>福ちゃんは「毛皮の買取実績を公式サイトで公開している」「女性査定士を指名できる」「ネーム入りでも相談できる」の3点が、毛皮を売るときに使いやすいところです。</strong></p>
 
 <p>毛皮の買取で、業界人として一番おすすめできるのが福ちゃんです。</p>
 
 <p>理由は3つあります。</p>
 
-<h3>理由① 高級毛皮の査定実績が圧倒的</h3>
+<h3>理由① 毛皮の買取実績を公式サイトで公開している</h3>
 
-<img src="/blog-images/kegawa/k5-h3a.webp" alt="理由① 高級毛皮の査定実績が圧倒的" width="1200" height="1057" loading="lazy" decoding="async" style="width:100%;height:auto;display:block;margin:26px auto;border-radius:10px;" />
+<img src="/blog-images/kegawa/k5-h3a.webp" alt="理由① 毛皮の買取実績を公式サイトで公開している" width="1200" height="1057" loading="lazy" decoding="async" style="width:100%;height:auto;display:block;margin:26px auto;border-radius:10px;" />
 
-<p>査定の点数と、卸売市場への太いパイプが他社と違います。</p>
+<p>福ちゃんの公式サイトには、毛皮の買取実績が参考買取価格つきで載っています（例：ロシアンセーブル（ソボル）のロングコートで参考買取価格15万円）。</p>
 
-<p>上の図のとおり、素材が良いほど他社との差が開きます。</p>
+<p>ただし、どれも状態や付属品で変わる参考価格です。手元の毛皮がいくらになるかは、査定を受けて確かめてください。</p>
 
 <h3>理由② 女性査定士を指名できる</h3>
 
@@ -415,7 +415,6 @@ related:
 <tr style="background:#F8F4E6;"><td style="padding:10px;border:1px solid #E0DCC8;font-weight:bold;width:35%;">買取方法</td><td style="padding:10px;border:1px solid #E0DCC8;">出張・宅配・店頭</td></tr>
 <tr><td style="padding:10px;border:1px solid #E0DCC8;font-weight:bold;">査定料・送料</td><td style="padding:10px;border:1px solid #E0DCC8;">完全無料・キャンセル料も0円</td></tr>
 <tr style="background:#F8F4E6;"><td style="padding:10px;border:1px solid #E0DCC8;font-weight:bold;">対応毛皮</td><td style="padding:10px;border:1px solid #E0DCC8;">ミンク・セーブル・チンチラ・フォックス・ラビット他</td></tr>
-<tr><td style="padding:10px;border:1px solid #E0DCC8;font-weight:bold;">満足度</td><td style="padding:10px;border:1px solid #E0DCC8;">4年連続価格満足度1位（複数調査）</td></tr>
 <tr style="background:#F8F4E6;"><td style="padding:10px;border:1px solid #E0DCC8;font-weight:bold;">こんな人に</td><td style="padding:10px;border:1px solid #E0DCC8;">高級毛皮所有・女性査定士希望・出張査定希望</td></tr>
 </table>
 <p style="margin:0 0 14px 0;background:#FFF8E1;padding:12px 16px;border-radius:6px;font-size:0.92em;color:#C8923A;font-weight:bold;border-left:3px solid #C8923A;">🎁 出張買取限定キャンペーンを定期開催中（最新情報は公式サイトでご確認ください）</p>

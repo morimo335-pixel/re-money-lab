@@ -354,7 +354,7 @@ related:
 <td style="padding:10px;border:1px solid #ccc;">全国どこでも・ジャンルを問わずまとめて売りたい</td>
 </tr>
 <tr style="background:#E7F1EC;">
-<td style="padding:10px;border:1px solid #ccc;"><strong>関東中心・総合型</strong><br>（ウリエル 等）</td>
+<td style="padding:10px;border:1px solid #ccc;"><strong>関東〜九州の一部・総合型</strong><br>（ウリエル 等）</td>
 <td style="padding:10px;border:1px solid #ccc;">関東・中部・近畿などで大量の品を一気に引き取り／玄関先査定</td>
 <td style="padding:10px;border:1px solid #ccc;">対応エリア内で、押し入れごと一気に片付けたい</td>
 </tr>

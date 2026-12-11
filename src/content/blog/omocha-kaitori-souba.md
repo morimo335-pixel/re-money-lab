@@ -30,12 +30,11 @@ a8mat（バナー）：4B1SPX+AWY4T6+35HU+2BFWFL（pixel www11）
 <!-- ===== PR表記 ===== -->
 <div style="display:flex;gap:10px;align-items:center;margin:0 0 18px 0;flex-wrap:wrap;">
 <span style="background:#FFF3E0;border:1px solid #FFB74D;color:#E65100;padding:5px 14px;border-radius:20px;font-size:0.85em;font-weight:bold;">📖 約10分で読める</span>
-<span style="background:#F5F5F5;border:1px solid #BDBDBD;color:#616161;padding:5px 14px;border-radius:20px;font-size:0.8em;">※本記事はPR（広告）を含みます</span>
 </div>
 
 <!-- リード文 -->
 <p>「子供が卒業したおもちゃが押入れにダンボール3箱、捨てるのも気が引けるけど価値があるのか分からない…」「実家の整理で出てきたトミカやLEGO、古いブリキ人形。これってお宝なの？それともただの古いプラスチック？」そんな風に手が止まっていませんか？</p>
-<p>結論からお伝えすると、<strong>2026年は円安と海外コレクター需要の重なりで、家の眠るおもちゃが過去最高水準で売れています</strong>。トミカの黒箱は1台5万円、LEGOの廃盤テクニックは3万円超、昭和のブリキ「鉄人28号」は1体70万円という値段が現場で普通に出ています。</p>
+<p>結論からお伝えすると、<strong>2026年は円安と海外コレクター需要の重なりで、家の眠るおもちゃが過去最高水準で売れています</strong>。トミカの黒箱は1台5万円、LEGOの廃盤テクニックは3万円超、昭和のブリキ「鉄人28号」には数十万円の高値がつく例も出ています。</p>
 <p>こんにちは、買取業界8年・<strong>累計査定3万点超の筆者ハル</strong>です。家庭から出るおもちゃの「価値の見極め方」「銘柄別の本音相場」「査定で値段がつかなかった時の正直な処分方法」まで、すべて現場目線で解説します。</p>
 <p>読み終わるころには、家のおもちゃが<strong>いくらで売れるのか</strong>と、<strong>罪悪感なく手放すための5つの選択肢</strong>が身についているはずです。</p>
 
@@ -323,8 +322,8 @@ H2-6：おすすめ買取業者【元業界人が福ちゃんを推す3つの理
 <h3>理由②：女性査定士限定の「レディースプラン」がある</h3>
 <p>「家に見知らぬ男性が来るのは不安」という主婦層・高齢層の声を受け、福ちゃんは<strong>査定士が全員女性のレディースプラン</strong>を提供。受付から訪問・査定・アフターまで女性スタッフが対応してくれます。一人で在宅中の査定でも安心して呼べる業者は実は限られています。</p>
 
-<h3>理由③：業界14品目の長期実績で査定基準がブレない</h3>
-<p>福ちゃんは着物・切手・骨董品から食器・お酒・カメラ・楽器・レコードまで<strong>14品目すべてで提携承認の長期実績</strong>を持ち、査定士もマナー研修・専門研修を経て配属されます。「査定基準が業者によってバラバラ」という不安が少なく、初めての査定でも安心して任せられます。</p>
+<h3>理由③：14品目に対応する総合買取として実績がある</h3>
+<p>福ちゃんは着物・切手・骨董品から食器・お酒・カメラ・楽器・レコードまで<strong>14品目に対応する総合買取として長く実績を持ち</strong>、査定士もマナー研修・専門研修を経て配属されます。「査定基準が業者によってバラバラ」という不安が少なく、初めての査定でも安心して任せられます。</p>
 
 <!-- A8 mybest風フルカード（H2-6内） -->
 <div style="border:2px solid #1E3A5F;border-radius:14px;margin:28px 0;overflow:hidden;background:#fff;box-shadow:0 6px 18px rgba(30,58,95,0.15);">
@@ -404,6 +403,20 @@ H2-8：危ない業者の手口と自衛術
 
 <h3>自衛術：必ず2社以上で相見積もりを取る</h3>
 <p>1社の査定額をうのみにせず、必ず<strong>2社以上で相見積もり</strong>を取りましょう。出張査定なら家にいるだけで完結するので、午前と午後で別業者を呼ぶことも可能。<strong>古物商許可番号が公式サイトに明記されている業者</strong>を選ぶのが大前提です。</p>
+
+<p>相見積もりでは、<strong>タイプの違う売り先を組み合わせる</strong>と比べやすくなります。</p>
+
+<table style="width:100%;border-collapse:collapse;margin:16px 0;font-size:0.95em;">
+<thead>
+<tr style="background:#1E3A5F;color:#fff;"><th style="padding:10px;border:1px solid #DDD;text-align:left;">売り先のタイプ</th><th style="padding:10px;border:1px solid #DDD;text-align:left;">向いている人</th><th style="padding:10px;border:1px solid #DDD;text-align:left;">注意点</th></tr>
+</thead>
+<tbody>
+<tr><td style="padding:10px;border:1px solid #DDD;"><strong>総合の出張買取</strong>（福ちゃんなど）</td><td style="padding:10px;border:1px solid #DDD;">おもちゃ以外もまとめて家で見てほしい</td><td style="padding:10px;border:1px solid #DDD;">マニアックな品は、専門店のほうが高くなることもある</td></tr>
+<tr><td style="padding:10px;border:1px solid #DDD;"><strong>おもちゃ専門の買取店</strong>（店頭・宅配）</td><td style="padding:10px;border:1px solid #DDD;">トミカ・LEGO・ソフビなど、ジャンルがはっきりしている</td><td style="padding:10px;border:1px solid #DDD;">持ち込みや梱包の手間がかかる。他ジャンルは別に売る必要がある</td></tr>
+<tr><td style="padding:10px;border:1px solid #DDD;"><strong>フリマ・ネットオークション</strong></td><td style="padding:10px;border:1px solid #DDD;">相場を調べて、自分で値段を決めたい</td><td style="padding:10px;border:1px solid #DDD;">撮影・やり取り・発送の手間と、手数料がかかる</td></tr>
+</tbody>
+</table>
+
 
 <!-- 内部リンク水色カード（G-3=宅配買取トラブル・H2-8危ない業者と完全同テーマ） -->
 <div style="background:#E3F2FD;border-left:5px solid #1E3A5F;padding:14px 20px;margin:22px 0;border-radius:4px;">

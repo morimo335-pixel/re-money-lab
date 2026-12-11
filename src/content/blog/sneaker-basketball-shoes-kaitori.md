@@ -148,11 +148,11 @@ related:
 <tr><td>状態極悪</td><td>加水分解・破れ・カビあり</td><td>0〜10%（買取不可も多い）</td></tr>
 </table>
 
-<h3>🏀 なぜ「子供のバッシュ」がそんなに高いのか</h3>
+<h3>🏀 なぜ「子供のバッシュ」でも値段がつくのか</h3>
 
 <p>「子供サイズだから値段つかないんじゃ？」「部活の汗が染み込んだ靴なんて…」と思っていませんか？<strong>実は、競技者モデルは中古でも『グリップさえ生きていれば』、練習用として喉から手が出るほど欲しい人がいるんです</strong>。</p>
 
-<p>理由は3つ。①新品バッシュは1足1.5〜2万円する高額品で、社会人バスケサークル層が「練習用に中古でいい」と狙っている。②人気選手モデル（コービー・カイリー・カリー）は廃盤が早く、中古市場でしか手に入らない型が多い。③子供は試合用と練習用を分けることが多く、<strong>試合用は驚くほど状態が良い</strong>。</p>
+<p>理由は3つ。①新品バッシュは1足1.5〜2万円する高額品で、社会人バスケサークル層が「練習用に中古でいい」と狙っている。②人気選手モデル（コービー・カイリー・カリー）は廃盤が早く、中古市場でしか手に入らない型が多い。③子供は試合用と練習用を分けることが多く、<strong>試合用は驚くほど状態が良い</strong>。サイズだけで見ると29cm前後の大きいサイズが有利ですが、子供のバッシュは<strong>「状態の良さ」</strong>で評価されやすいのが強みです。</p>
 
 <p><strong>23.0〜25.0cmの人気モデルは、大人サイズに匹敵する査定額がつく</strong>こともあり、お子さんが部活引退・卒業のタイミングで処分するのが業界的にはベストです。</p>
 
@@ -172,7 +172,7 @@ related:
 
 <div style="background:#FFF3E0;border-left:5px solid #E65100;padding:14px 20px;margin:20px 0;border-radius:4px;">
 <strong style="color:#E65100;">💡 業界人ワンポイント</strong><br>
-たとえば子供が数回しか履いていない人気シリーズのバッシュは、1足で1万円前後になることがあります。一方で、未使用・箱付きの限定カラーでも、30cm近い大きいサイズは欲しい人が少なく、思ったほど伸びないことも。<strong>「人気モデル × 需要のあるサイズ × 良好な状態」の3点が揃うと、相場の上限が一気に取れます</strong>。
+たとえば子供が数回しか履いていない人気シリーズのバッシュは、1足で1万円前後になることがあります。一方で、街履きスニーカーの場合は、未使用・箱付きの限定カラーでも30cm近い大きいサイズは欲しい人が少なく、思ったほど伸びないことも（バッシュは逆に29〜31cmが好まれます）。<strong>「人気モデル × 需要のあるサイズ × 良好な状態」の3点が揃うと、相場の上限が一気に取れます</strong>。
 </div>
 
 <h2>スニーカー・バッシュを高く売る5つのコツ｜業界の仕組みから解説</h2>
@@ -372,7 +372,7 @@ related:
 <h2>おすすめ買取業者：買取王国の徹底解説</h2>
 
 <div style="background:#FFF8E1;border-left:5px solid #D4A574;padding:14px 20px;margin:20px 0;border-radius:4px;">
-<strong>💡 結論</strong>：スニーカー・バッシュの宅配買取なら、業界でも実績豊富な「買取王国」が安心。手数料完全無料・全国対応・複数足の総額査定に強い業者です。
+<strong>💡 結論</strong>：スニーカー・バッシュの宅配買取なら、業界でも実績豊富な「買取王国」が安心。査定料・宅配キット無料（返送料は条件あり）・全国対応・複数足の総額査定に強い業者です。
 </div>
 
 <p>「で、結局どこに送ればいいの？」という方のために、私が現場経験から自信を持っておすすめできる業者を1社、徹底解説します。</p>
@@ -431,7 +431,7 @@ related:
 </div>
 <div style="padding:28px 24px;">
 <h3 style="margin:0 0 14px 0;font-size:1.4em;color:#1E3A5F;border:none;padding:0;">買取王国</h3>
-<p style="margin:0 0 16px 0;color:#666;font-size:0.95em;line-height:1.7;">全国対応の総合リユース企業。スニーカー・バッシュ・スポーツ用品も取り扱い品目が幅広い。出張・宅配・店頭の3方式から選べて、宅配キット・査定料・キャンセル料すべて無料。</p>
+<p style="margin:0 0 16px 0;color:#666;font-size:0.95em;line-height:1.7;">全国対応の総合リユース企業。スニーカー・バッシュ・スポーツ用品も取り扱い品目が幅広い。出張・宅配・店頭の3方式から選べて、宅配キット・査定料・キャンセル料は無料（返送料は条件あり）。</p>
 <table style="width:100%;border-collapse:collapse;margin:16px 0;font-size:0.92em;">
 <tr><td style="padding:8px 0;border-bottom:1px solid #EEE;width:35%;color:#888;background:#fff;">買取方法</td><td style="padding:8px 0;border-bottom:1px solid #EEE;background:#fff;">出張・宅配・店頭</td></tr>
 <tr><td style="padding:8px 0;border-bottom:1px solid #EEE;color:#888;background:#fff;">査定料</td><td style="padding:8px 0;border-bottom:1px solid #EEE;background:#fff;"><strong>無料</strong>（送料・キャンセル料も無料）</td></tr>
@@ -563,7 +563,7 @@ related:
 </div>
 <div style="padding:24px;">
 <h3 style="margin:0 0 12px 0;font-size:1.3em;color:#1E3A5F;border:none;padding:0;">買取王国（宅配買取）</h3>
-<p style="margin:0 0 16px 0;color:#666;font-size:0.95em;">送料・査定料・キャンセル料すべて無料。複数足まとめて総額査定OK。</p>
+<p style="margin:0 0 16px 0;color:#666;font-size:0.95em;">送料・査定料・キャンセル料は無料（返送料は条件あり）。複数足まとめて総額査定OK。</p>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+8WWOM2+3CAA+HWXLD" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#D4A574,#B8884D);color:#fff;text-align:center;padding:16px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.05em;box-shadow:0 4px 12px rgba(212,165,116,0.35);">▶ 買取王国の無料査定を申し込む</a>
 <img class="a8-pixel" src="https://www13.a8.net/0.gif?a8mat=4B1SPX+8WWOM2+3CAA+HWXLD" alt="" width="1" height="1" style="border:0;" />
 </div>

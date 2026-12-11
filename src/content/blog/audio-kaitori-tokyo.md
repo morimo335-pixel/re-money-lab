@@ -574,7 +574,7 @@ H2-9：まとめ
   <ul style="margin:0;padding-left:1.4em;line-height:1.85;">
     <li>古いオーディオ・動かない真空管アンプも<strong>査定対象</strong></li>
     <li>遺品整理士の資格＋<strong>査定料・出張料・搬出費すべて無料</strong></li>
-    <li><strong>押し買いを徹底排除</strong>する七福の出張買取が業界人No.1おすすめ</li>
+    <li><strong>押し買いを徹底排除</strong>する七福の出張買取が業界人おすすめ</li>
     <li>処分費を払うつもりだった夫のアンプが、<strong>次の世代のオーディオファンへ</strong></li>
   </ul>
 </div>

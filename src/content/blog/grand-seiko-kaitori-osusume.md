@@ -227,7 +227,7 @@ related:
 <ul style="margin:0;padding-left:1.4em;line-height:2;">
 <li><strong>「数日待ってもいいから、1円でも高く」</strong>→ <strong>ラクーダ</strong>。1回送れば、裏で複数の専門店や海外バイヤーが金額を競う。グランドセイコーは海外に強い店・限定に強い店で評価が分かれるので、競わせると買い叩きを防げる。営業電話の嵐もなし</li>
 <li><strong>「とにかく失敗したくない。大手に安心して任せたい」</strong>→ <strong>コメ兵</strong>。創業70年超の総合リユース大手。自社に時計修理部門があり、状態の悪い個体でも手堅く評価される（<a href="/komehyo-evaluation/" style="color:#2C5F7C;font-weight:600;">コメ兵の評判</a>）</li>
-<li><strong>「外に持ち歩きたくない・今日中に現金が欲しい」</strong>→ <strong>ウリエル</strong>。自宅に査定士が来てその場で現金化。もとは遺品整理がルーツで、<strong>時計以外に実家整理で出た着物・骨董・貴金属もまとめて出張で片付けたい人に最適</strong>。<strong>※対応は関東・関西ほかエリア限定</strong>。エリア外なら一括査定が便利</li>
+<li><strong>「外に持ち歩きたくない・今日中に現金が欲しい」</strong>→ <strong>ウリエル</strong>。自宅に査定士が来てその場で現金化。もとは遺品整理がルーツで、<strong>時計以外に実家整理で出た着物・骨董・貴金属もまとめて出張で片付けたい人に最適</strong>。<strong>※対応は関東・東海・近畿・中国・四国・九州の一部（東北・北海道・沖縄県などは対象外）</strong>。エリア外なら一括査定が便利</li>
 </ul>
 </div>
 
@@ -251,7 +251,7 @@ related:
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9UUE3E+2OUY+HV7V6" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:15px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.02em;margin-bottom:12px;box-shadow:0 4px 14px rgba(26,188,156,0.42);">⌚ 1円でも高く｜複数社が競う一括査定 ラクーダ（全国）　▶</a>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9H5F6I+3VEM+61C2P" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:15px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.02em;margin-bottom:12px;box-shadow:0 4px 14px rgba(26,188,156,0.42);">🏢 失敗したくない｜創業70年超の安心査定 コメ兵（全国）　▶</a>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1VU1+GE0M1M+5O4W+1ZGNQP" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:15px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.02em;box-shadow:0 4px 14px rgba(26,188,156,0.42);">🏠 手間なく即現金｜自宅で出張買取 ウリエル　▶</a>
-<p style="margin:12px 0 0 0;font-size:0.82em;color:#777;">※ウリエルは関東・関西ほかエリア限定の出張です。全国どこでも・自宅から出さず売りたいなら一括査定が便利。いずれも査定・送料無料。</p>
+<p style="margin:12px 0 0 0;font-size:0.82em;color:#777;">※ウリエルの出張は関東・東海・近畿・中国・四国・九州の一部が対象です（東北・北海道・沖縄県などは対象外）。全国どこでも・自宅から出さず売りたいなら一括査定が便利。いずれも査定・送料無料。</p>
 <img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4B1SPX+9UUE3E+2OUY+HV7V6" alt="">
 <img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4B1SPX+9H5F6I+3VEM+61C2P" alt="">
 <img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4B1VU1+GE0M1M+5O4W+1ZGNQP" alt="">
@@ -360,7 +360,7 @@ related:
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9UUE3E+2OUY+HV7V6" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:15px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.02em;margin-bottom:12px;box-shadow:0 4px 14px rgba(26,188,156,0.42);">⌚ 1円でも高く｜複数社が競う一括査定 ラクーダ（全国）　▶</a>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9H5F6I+3VEM+61C2P" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:15px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.02em;margin-bottom:12px;box-shadow:0 4px 14px rgba(26,188,156,0.42);">🏢 失敗したくない｜創業70年超の安心査定 コメ兵（全国）　▶</a>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1VU1+GE0M1M+5O4W+1ZGNQP" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:15px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.02em;box-shadow:0 4px 14px rgba(26,188,156,0.42);">🏠 手間なく即現金｜自宅で出張買取 ウリエル　▶</a>
-<p style="margin:12px 0 0 0;font-size:0.82em;color:#777;">※ウリエルは関東・関西ほかエリア限定の出張です。全国どこでも・自宅から出さず売りたいなら一括査定が便利。いずれも査定・送料無料。</p>
+<p style="margin:12px 0 0 0;font-size:0.82em;color:#777;">※ウリエルの出張は関東・東海・近畿・中国・四国・九州の一部が対象です（東北・北海道・沖縄県などは対象外）。全国どこでも・自宅から出さず売りたいなら一括査定が便利。いずれも査定・送料無料。</p>
 <img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4B1SPX+9UUE3E+2OUY+HV7V6" alt="">
 <img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4B1SPX+9H5F6I+3VEM+61C2P" alt="">
 <img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4B1VU1+GE0M1M+5O4W+1ZGNQP" alt="">

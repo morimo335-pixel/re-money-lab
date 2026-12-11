@@ -80,7 +80,6 @@ related:
 <a href="https://re-money-lab.com/shucchou-kaitori-yobu-mae/#oshigai" style="color:#1E3A5F;text-decoration:none;font-weight:600;">押し買いに遭いやすい人の5つの特徴｜買取営業8年の自衛術</a><br>
 <a href="/haha-no-kimono-shobun/" style="color:#1E3A5F;text-decoration:none;font-weight:600;">母の着物、捨てられない…処分で後悔しない手放し方（形見の仕分け方）</a>
 </div>
-<div style="border:2px solid #1E3A5F;border-radius:12px;overflow:hidden;margin:32px 0;background:#fff;box-shadow:0 4px 16px rgba(0,0,0,0.08);"><div style="background:linear-gradient(135deg,#1E3A5F,#2A4A75);color:#fff;padding:14px 24px;display:flex;justify-content:space-between;align-items:center;"><span style="font-weight:bold;font-size:0.95em;">🎯 大量の着物を一度に手放したい方へ</span><span style="font-size:0.75em;background:rgba(255,255,255,0.2);padding:3px 10px;border-radius:12px;">PR</span></div><div style="padding:24px 28px;"><a class="gold-cta-shine" href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+AZBV8A+35HU+2N9KIA" rel="sponsored nofollow noopener" target="_blank" style="display:block;background:linear-gradient(135deg,#D4A574,#C8923A);color:#fff;text-align:center;padding:20px 24px;border-radius:10px;text-decoration:none;font-weight:bold;font-size:1.15em;box-shadow:0 4px 12px rgba(200,146,58,0.35);margin:0;">福ちゃんで無料出張査定を申し込む　▶</a><img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B1SPX+AZBV8A+35HU+2N9KIA" alt="" style="display:block;margin:0;"></div></div>
 <h3>方法②：宅配買取｜数枚だけ・忙しい方向け</h3>
 <p>段ボールに着物を詰めて送り、業者が査定後に金額を連絡してくれる方法です。</p>
 <p><strong>こんな方に向いています</strong><br />
@@ -237,10 +236,10 @@ related:
 <h2>業界人が実際におすすめする着物買取業者「福ちゃん」</h2>
 <p>ここまで読んでいただいた前提で、「<strong>じゃあ業界人として、自分の母の着物を売るならどこに頼むか</strong>」という具体的な答えをお伝えします。</p>
 <p>業界の内側を知っている立場から、<strong>現時点で安心してご紹介できる選択肢の一つ</strong>が「<strong>福ちゃん</strong>」という買取業者です。</p>
-<p>ただし、<strong>「ここしかない」と言うつもりはありません</strong>。あくまで、業界基準で見て<strong>バランスの取れた信頼できる選択肢の一つ</strong>として紹介します。</p>
+<p>ただし、<strong>「ここしかない」と言うつもりはありません</strong>。着物の買取業者はほかにもあるので、<strong>福ちゃんを含めて2社以上で査定を比べる</strong>のがおすすめです。あくまで、業界基準で見て<strong>バランスの取れた信頼できる選択肢の一つ</strong>として紹介します。</p>
 <h3>福ちゃんを業界人として勧める3つの理由</h3>
 <h4>理由①：着物専門の鑑定士が多数在籍</h4>
-<p>福ちゃんは<strong>着物・骨董・古美術</strong>を中心に、買取実績が業界でも上位クラスの業者です。</p>
+<p>福ちゃんは<strong>着物・骨董・古美術</strong>を中心に、幅広い品目の買取を行っている業者です。</p>
 <p>着物専門の鑑定士が<strong>全国の拠点に在籍</strong>しており、大島紬のマルキ数の見極め、産地の証紙の確認、作家物の真贋判定などを、<strong>標準化された基準</strong>で行っています。</p>
 <div style="border:2px solid #1E3A5F;border-radius:12px;overflow:hidden;margin:32px 0;background:#fff;box-shadow:0 4px 16px rgba(0,0,0,0.08);">
 <div style="background:linear-gradient(135deg,#1E3A5F,#2A4A75);color:#fff;padding:14px 24px;display:flex;justify-content:space-between;align-items:center;">

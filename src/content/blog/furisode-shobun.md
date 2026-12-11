@@ -243,7 +243,7 @@ related:
 <div style="background:#FBF2F4;border-left:4px solid #B23A55;padding:18px 22px;margin:24px 0;border-radius:4px;">
 <p style="margin:0 0 8px 0;"><strong style="color:#B23A55;">💡 解決策（結論）</strong></p>
 <ul style="margin:0;padding-left:1.4em;line-height:1.85;">
-<li><span style="color:#27AE60;">✅</span> <strong>女性査定士に来てほしい → 着物専門の「福ちゃん」（レディースプラン・全国）</strong></li>
+<li><span style="color:#27AE60;">✅</span> <strong>女性査定士に来てほしい → 着物も見てもらえる「福ちゃん」（女性査定士を選べるレディースプラン・全国）</strong></li>
 <li><span style="color:#27AE60;">✅</span> <strong>着物以外の遺品もまとめて → 出張買取「ウリエル」（エリア限定）</strong></li>
 <li><span style="color:#27AE60;">✅</span> <strong>近所のリサイクルショップは避ける（重さ売りで数百円のリスク）</strong></li>
 </ul>
@@ -251,7 +251,7 @@ related:
 
 <p>振袖は、出す先で結果が大きく割れます。着物の知識がない総合リサイクル店に持ち込むと、正絹の作家物でも「まとめて数百円」の重量計算で処理されることが現実にあります。<strong>必ず「振袖・着物を専門に見られる査定士」がいる店</strong>を選んでください。</p>
 
-<p>使い分けはシンプルです。<strong>振袖が主役なら、年間の査定実績が豊富で女性査定士を指名できる福ちゃん</strong>。自宅に女性だけで立ち会う場合も安心で、海外への販路があるので状態に不安がある振袖も見てもらえます。<strong>振袖のほかに親の着物や食器・骨董など遺品がまるごとあるなら、不用品回収が母体のウリエル</strong>が、一度の訪問で家全体を片付けられて便利です（※対応エリアは関東・東海・関西＋一部地域の限定）。なお大手のバイセル（東証上場・査定後の確認電話など押し買い防止の仕組みあり）も有名ですが、当サイトでは実際の評判を確認できた上記2社を中心にご紹介します。</p>
+<p>使い分けはシンプルです。<strong>振袖が主役なら、年間の査定実績が豊富で女性査定士を指名できる福ちゃん</strong>。自宅に女性だけで立ち会う場合も安心で、海外への販路があるので状態に不安がある振袖も見てもらえます。<strong>振袖のほかに親の着物や食器・骨董など遺品がまるごとあるなら、不用品回収が母体のウリエル</strong>が、一度の訪問で家全体を片付けられて便利です（※対応エリアは関東・東海・近畿・中国・四国・九州の一部（東北・北海道・沖縄県などは対象外））。なお大手のバイセル（東証上場・査定後の確認電話など押し買い防止の仕組みあり）も有名ですが、当サイトでは実際の評判を確認できた上記2社を中心にご紹介します。</p>
 
 <!-- ===== ▶ あわせて読みたい（H2-5内・評判へ・A8とは離す） ===== -->
 <div style="background:#E3F2FD;border:3px solid #1E3A5F;border-radius:8px;padding:16px 20px;margin:24px 0;">
@@ -292,7 +292,7 @@ related:
 <p style="margin:0 0 14px 0;">「もう古いかも」くらいの気持ちで大丈夫。<strong>運ばず・洗わず・切らず</strong>、プロに1枚ずつ見てもらってください。出張も査定もキャンセルも無料です。</p>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+AUKEE2+35HU+60OXE" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:15px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.02em;margin-bottom:12px;box-shadow:0 4px 14px rgba(26,188,156,0.42);">👘 振袖が主役なら｜女性査定士を呼べる 福ちゃん（全国）　▶</a>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1VU1+FUYQOQ+5O4W+HV7V6" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:15px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.02em;box-shadow:0 4px 14px rgba(26,188,156,0.42);">🏠 遺品・家まるごとなら｜出張買取 ウリエル　▶</a>
-<p style="margin:12px 0 0 0;font-size:0.82em;color:#777;">※ウリエルは関東・東海・関西など一部エリア限定です（対象地域は公式サイトでご確認を）。エリア外の方や振袖中心の方は、全国対応の福ちゃんへ。いずれも出張・査定無料。</p>
+<p style="margin:12px 0 0 0;font-size:0.82em;color:#777;">※ウリエルの出張は関東・東海・近畿・中国・四国・九州の一部が対象です（東北・北海道・沖縄県などは対象外）。お住まいの地域は公式サイトでご確認を。エリア外の方や振袖中心の方は、全国対応の福ちゃんへ。いずれも出張・査定無料。</p>
 <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B1SPX+AUKEE2+35HU+60OXE" alt="">
 <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B1VU1+FUYQOQ+5O4W+HV7V6" alt="">
 </div>
@@ -330,7 +330,7 @@ related:
 <p style="margin:0 0 14px 0;"><strong>一度着ただけの振袖が3万5千円、作家物なら8万円を超えることもあります。</strong>どちらにしても「捨てずに済んだ」が残ります。出張・査定・キャンセルすべて無料。<strong>あなたに合う方から、まずは見てもらってください。</strong></p>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+AUKEE2+35HU+60OXE" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:15px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.02em;margin-bottom:12px;box-shadow:0 4px 14px rgba(26,188,156,0.42);">👘 振袖が主役なら｜女性査定士を呼べる 福ちゃん（全国）　▶</a>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1VU1+FUYQOQ+5O4W+HV7V6" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:15px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.02em;box-shadow:0 4px 14px rgba(26,188,156,0.42);">🏠 遺品・家まるごとなら｜出張買取 ウリエル　▶</a>
-<p style="margin:12px 0 0 0;font-size:0.82em;color:#777;">※ウリエルは関東・東海・関西など一部エリア限定です（対象地域は公式サイトでご確認を）。エリア外の方や振袖中心の方は、全国対応の福ちゃんへ。いずれも出張・査定無料。</p>
+<p style="margin:12px 0 0 0;font-size:0.82em;color:#777;">※ウリエルの出張は関東・東海・近畿・中国・四国・九州の一部が対象です（東北・北海道・沖縄県などは対象外）。お住まいの地域は公式サイトでご確認を。エリア外の方や振袖中心の方は、全国対応の福ちゃんへ。いずれも出張・査定無料。</p>
 <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B1SPX+AUKEE2+35HU+60OXE" alt="">
 <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B1VU1+FUYQOQ+5O4W+HV7V6" alt="">
 </div>

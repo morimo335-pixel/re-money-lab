@@ -257,7 +257,7 @@ related:
 <tr style="background:#F7ECEF;">
 <td style="padding:10px;border:1px solid #ccc;"><strong>一括査定</strong></td>
 <td style="padding:10px;border:1px solid #ccc;">3〜4日</td>
-<td style="padding:10px;border:1px solid #ccc;">交渉の手間なく、構造的に最も高い金額で売りたい</td>
+<td style="padding:10px;border:1px solid #ccc;">交渉の手間なく、高値が出やすい仕組みで売りたい</td>
 </tr>
 </tbody>
 </table>
@@ -271,7 +271,7 @@ related:
 <a href="/laquda-evaluation/" style="color:#1E3A5F;text-decoration:none;font-weight:bold;font-size:17px;line-height:1.5;display:block;">📖 ラクーダの評判は？一括査定の口コミと現役査定員が見た注意点3つ →</a>
 </div>
 
-<p>形見や遺品を<strong>「一度も自宅から外に持ち出さずに売りたい」</strong>なら、宅配買取か出張買取が向いています。中でも、交渉の手間をかけずに高値を狙うなら<strong>一括査定</strong>が便利です。1回送るだけで、運営会社が提携する複数の買取店を競わせ、最も高い金額を提示してくれる仕組み。窓口は1社なので、たくさんの業者から勧誘電話が来ることもありません。</p>
+<p>形見や遺品を<strong>「一度も自宅から外に持ち出さずに売りたい」</strong>なら、宅配買取か出張買取が向いています。中でも、交渉の手間をかけずに高値を狙うなら<strong>一括査定</strong>が便利です。1回送るだけで、運営会社が提携する複数の買取店を競わせ、その中でいちばん高い金額が提示される仕組みです。ただし、ほかの売り方より必ず高くなるとは限りません。窓口は1社なので、たくさんの業者から勧誘電話が来ることもありません。</p>
 
 <!-- 瞬間理解ボックス＋比較表直後CTA（感情寄せ文言） -->
 <div style="background:#FBF3F5;border:2px dashed #6E2B3E;border-radius:10px;padding:18px 22px;margin:24px 0;">
@@ -321,7 +321,7 @@ related:
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9UUE3E+2OUY+HV7V6" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:14px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:0.98em;margin-bottom:10px;box-shadow:0 4px 14px rgba(26,188,156,0.45);">⌚ 複数社が競う一括査定｜ラクーダ</a>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1VU1+GE0M1M+5O4W+1ZGNQP" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:14px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:0.98em;margin-bottom:10px;box-shadow:0 4px 14px rgba(26,188,156,0.45);">🏠 時計も含む出張買取｜ウリエル</a>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9H5F6I+3VEM+61C2P" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:14px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:0.98em;box-shadow:0 4px 14px rgba(26,188,156,0.45);">📦 大手の宅配買取｜コメ兵</a>
-<p style="margin:12px 0 0 0;font-size:0.85em;color:#777;">※ウリエルは関東・中部・近畿などエリア限定の出張です。全国どこでも・自宅から出さず売りたいなら一括査定が便利。</p>
+<p style="margin:12px 0 0 0;font-size:0.85em;color:#777;">※ウリエルの出張は関東・東海・近畿・中国・四国・九州の一部が対象です（東北・北海道・沖縄県などは対象外）。全国どこでも・自宅から出さず売りたいなら一括査定が便利。</p>
 </div>
 
 <!-- ===== H2-6【ブランド別ハブ】 ===== -->
@@ -404,14 +404,14 @@ related:
 <p style="margin:0 0 8px 0;"><strong style="color:#C8923A;">💡 解決策（結論）</strong></p>
 <ul style="margin:0;padding-left:1.4em;line-height:1.85;">
 <li><span style="color:#27AE60;">✅</span> <strong>価値の高い形見を1人の判断で売ると、家族間のトラブルになりやすい</strong></li>
-<li><span style="color:#27AE60;">✅</span> <strong>無断で売られた遺品は、売却から2年以内なら返還請求できる（民法193条）</strong></li>
+<li><span style="color:#27AE60;">✅</span> <strong>形見の時計は、関係する家族の合意をとってから売る</strong></li>
 <li><span style="color:#27AE60;">✅</span> <strong>実家整理と一緒に「査定額」を共有すると、相続の話し合いも進む</strong></li>
 </ul>
 </div>
 
 <p>形見の高級時計は資産価値が大きいぶん、<strong>1人の判断で勝手に売ってしまうと、後で家族間の深刻なトラブルに発展する</strong >ことがあります。「あの時計、いくらで売ったの？」「相談もなく勝手に」——相続が絡むと、こうした不信が一気に噴き出します。</p>
 
-<p>知っておきたいのが、<strong>万一、価値の高い遺品を無断で売却されても、売却から2年以内なら買い取った店に直接、返還を請求できる</strong>という法律（民法193条）。身内同士のフリクションに対する、法的なセーフティネットです。だからこそ、形見の時計は<strong>必ず当事者を交えて、合意のうえで査定に出す</strong>のが安心です。</p>
+<p>遺品を誰かが無断で売ってしまうと、あとから取り戻すのは簡単ではありません。身内同士のトラブルを防ぐためにも、形見の時計は<strong>必ず当事者を交えて、合意のうえで査定に出す</strong>のが安心です。</p>
 
 <p>そして、時計だけでなく実家全体の整理を控えているなら、<strong>片付けと同時に査定額を把握しておく</strong>と話がスムーズになります。出張買取なら時計も着物も家具もまとめて見てもらえ、「誰が何をいくらで」という客観的な数字が、兄弟・家族の話し合いの物差しになります。実家整理の進め方は、こちらの記事も参考にしてください。</p>
 
@@ -458,7 +458,7 @@ related:
 <div style="border:2px solid #1E3A5F;border-radius:10px;overflow:hidden;margin:24px 0;box-shadow:0 4px 12px rgba(30,58,95,0.15);">
 <div style="background:linear-gradient(135deg,#1E3A5F,#2A4A75);color:#fff;padding:14px 20px;font-weight:bold;font-size:1.1em;">🏆 自宅から出さず最高値を狙うなら：複数社が競う一括査定【ラクーダ】</div>
 <div style="padding:20px;">
-<p style="margin:0 0 12px 0;">「1社ずつ回るのは大変」「営業電話の嵐は嫌」——そんな方に便利なのが、<strong>1回送るだけで提携する複数の買取店を競わせ、最も高い金額を提示してくれる一括査定のラクーダ</strong>です。窓口はラクーダ1社のみで完結するので、見知らぬ業者から電話攻めに遭うこともなし。<strong>査定料・宅配キット・キャンセル時の返送料まで無料</strong>で、ノーリスクで「自分の形見の時計が今いくらか」を確かめられます。</p>
+<p style="margin:0 0 12px 0;">「1社ずつ回るのは大変」「営業電話の嵐は嫌」——そんな方に便利なのが、<strong>1回送るだけで提携する複数の買取店を競わせ、高値が出やすい一括査定のラクーダ</strong>です（ほかの売り方より必ず高くなるとは限りません）。窓口はラクーダ1社のみで完結するので、見知らぬ業者から電話攻めに遭うこともなし。<strong>査定料・宅配キット・キャンセル時の返送料まで無料</strong>で、ノーリスクで「自分の形見の時計が今いくらか」を確かめられます。</p>
 <ul style="margin:0 0 16px 0;padding-left:1.5em;">
 <li>1回の発送で複数社が競合｜構造的に高値が出やすい</li>
 <li>やりとりの窓口は1社｜営業電話の嵐がない</li>

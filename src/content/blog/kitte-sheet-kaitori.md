@@ -65,7 +65,7 @@ related:
 <h2>【業界激変】2026年の切手買取市場で起きていること</h2>
 
 <div style="background:#FFF8E1;border-left:4px solid #C8923A;padding:15px 20px;margin:20px 0;border-radius:4px;">
-  <p style="margin:0;"><strong style="color:#C8923A;">💡 結論：</strong>2026年2月の別納郵便制限で切手の掛け率は90%超→80%台に下落。今が"売り時"の最終局面です。</p>
+  <p style="margin:0;"><strong style="color:#C8923A;">💡 結論：</strong>2026年2月の別納郵便制限で切手の掛け率は90%超→80%台に下落。今後も下がる可能性があるので、売るなら早めの検討がおすすめです。</p>
 </div>
 
 <p>2026年現在、切手買取市場は2つの大きな変化に直面しています。</p>
@@ -80,7 +80,7 @@ related:
 
 <p>かつて90%超で買い取られていた普通切手が、2026年現在は <strong>80%台前半が標準</strong> に。これは「切手が売れにくくなった」のではなく、「業者の利益確保のため掛け率が下がった」ことが原因です。</p>
 
-<p>業界人として正直に言うと、<strong>この下落は今後さらに進む可能性が高い</strong>です。デジタル化で郵便利用は減り続け、コレクター層の高齢化で遺品としての切手供給は増え続ける——典型的な需給バランス崩壊。今が"売り時"の最終局面、というのは大げさではなく現実です。</p>
+<p>業界人として正直に言うと、<strong>この下落は今後さらに進む可能性が高い</strong>です。デジタル化で郵便利用は減り続け、コレクター層の高齢化で遺品としての切手供給は増え続ける——典型的な需給バランス崩壊。</p>
 
 <!-- 内部リンクカード A -->
 <!-- ===== H2-2 ===== -->
@@ -105,12 +105,12 @@ related:
     <tr style="background:#f8f9fa;"><td style="padding:10px;border:1px solid #ddd;">記念切手（額面50円以上）</td><td style="padding:10px;border:1px solid #ddd;text-align:center;">58-63%</td><td style="padding:10px;border:1px solid #ddd;text-align:center;">40-50%</td></tr>
     <tr><td style="padding:10px;border:1px solid #ddd;">記念切手（額面10-49円）</td><td style="padding:10px;border:1px solid #ddd;text-align:center;">48%</td><td style="padding:10px;border:1px solid #ddd;text-align:center;">20-30%</td></tr>
     <tr style="background:#f8f9fa;"><td style="padding:10px;border:1px solid #ddd;">お年玉切手シート（最新）</td><td style="padding:10px;border:1px solid #ddd;text-align:center;">約50%</td><td style="padding:10px;border:1px solid #ddd;text-align:center;">—</td></tr>
-    <tr><td style="padding:10px;border:1px solid #ddd;"><strong>中国切手「赤猿」（1980年発行）</strong></td><td style="padding:10px;border:1px solid #ddd;text-align:center;"><strong style="color:#C0392B;">100万円〜（高額時800-1,000万円）</strong></td><td style="padding:10px;border:1px solid #ddd;text-align:center;">10〜15万円</td></tr>
+    <tr><td style="padding:10px;border:1px solid #ddd;"><strong>中国切手「赤猿」（1980年発行）</strong></td><td style="padding:10px;border:1px solid #ddd;text-align:center;"><strong style="color:#C0392B;">100万円〜（高額時800万円規模）</strong></td><td style="padding:10px;border:1px solid #ddd;text-align:center;">10〜15万円</td></tr>
     <tr style="background:#f8f9fa;"><td style="padding:10px;border:1px solid #ddd;">文化大革命切手（毛主席系）</td><td style="padding:10px;border:1px solid #ddd;text-align:center;">10〜40万円規模</td><td style="padding:10px;border:1px solid #ddd;text-align:center;">数万円〜</td></tr>
   </tbody>
 </table>
 
-<p>注目すべきは <strong>中国切手の異常な値上がり</strong>。1980年発行の「赤猿」切手は、額面わずか8元（当時数百円相当）でしたが、現在はバラ1枚で10万円超、状態の良いシートなら100万円〜800万円規模で取引されるケースもあります。中国経済の発展と、文化大革命期に多くの切手が消失したことで希少性が極めて高まっているのです。実家の切手シートに中国切手が混ざっていたら、絶対に金券ショップで額面計算してもらってはいけません。</p>
+<p>注目すべきは <strong>中国切手の異常な値上がり</strong>。1980年発行の「赤猿」切手は、額面わずか8分（0.08元）でしたが、現在はバラ1枚で10万円超、状態の良いシートなら100万円〜800万円規模で取引されるケースもあります。中国経済の発展と、文化大革命期に多くの切手が消失したことで希少性が極めて高まっているのです。実家の切手シートに中国切手が混ざっていたら、絶対に金券ショップで額面計算してもらってはいけません。</p>
 
 <p style="font-size:0.85em;color:#666;background:#f5f5f5;padding:10px 15px;border-radius:4px;margin:15px 0;">※掲載の買取相場は2026年5月時点の参考値です。実際の買取価格は<strong>時期・保存状態・業者・市場動向</strong>により変動します。正確な金額は各買取業者の無料査定でご確認ください。</p>
 
@@ -261,7 +261,7 @@ related:
 
 <h3>コツ② 売却タイミングは"今"</h3>
 
-<p>2026年2月の別納郵便制限以降、市場掛け率は構造的に下落中。<strong>今後さらに下がる可能性が高い</strong>です。「もう少し置いておこう」は、ほぼ確実に損になります。早期売却が鉄則。</p>
+<p>2026年2月の別納郵便制限以降、市場掛け率は構造的に下落中。<strong>今後さらに下がる可能性が高い</strong>です。「もう少し置いておこう」と考えている間に、掛け率が下がるかもしれません。</p>
 
 <h3>コツ③ 業者選びは"専門査定士のいる店"</h3>
 
@@ -348,7 +348,7 @@ related:
 <h2>まとめ｜親の切手シートを後悔なく現金化するために</h2>
 
 <div style="background:#FFF8E1;border-left:4px solid #C8923A;padding:15px 20px;margin:20px 0;border-radius:4px;">
-  <p style="margin:0;"><strong style="color:#C8923A;">💡 結論：</strong>切手シートは「シートのまま」「今すぐ」「専門店」で売るのが鉄則。1日でも早い行動が、最終的な手取り額を大きく左右します。</p>
+  <p style="margin:0;"><strong style="color:#C8923A;">💡 結論：</strong>切手シートは「シートのまま」「専門店」で売るのが基本です。</p>
 </div>
 
 <p>2026年の切手買取市場は、日本郵便の制度改正とデジタル化の進展で構造的に下落しています。しかし<strong>シート状態の切手・中国切手・初期プレミア切手</strong>は、依然として高い資産価値を維持しています。</p>
@@ -376,7 +376,6 @@ related:
 <tr><td style="padding:8px 0;border-bottom:1px solid #EEE;width:35%;color:#888;">買取方法</td><td style="padding:8px 0;border-bottom:1px solid #EEE;">出張・店頭・宅配の3方式</td></tr>
 <tr><td style="padding:8px 0;border-bottom:1px solid #EEE;color:#888;">査定料</td><td style="padding:8px 0;border-bottom:1px solid #EEE;"><strong>無料</strong>（出張料・キャンセル料も無料）</td></tr>
 <tr><td style="padding:8px 0;border-bottom:1px solid #EEE;color:#888;">対応品目</td><td style="padding:8px 0;border-bottom:1px solid #EEE;">普通切手・記念切手・お年玉切手・中国切手・特殊切手</td></tr>
-<tr><td style="padding:8px 0;border-bottom:1px solid #EEE;color:#888;">満足度</td><td style="padding:8px 0;border-bottom:1px solid #EEE;">価格満足度業界1位（複数調査・4年連続）</td></tr>
 <tr><td style="padding:8px 0;color:#888;">こんな人に</td><td style="padding:8px 0;">親世代の切手シート・中国切手・古いお年玉切手を売りたい人</td></tr>
 </table>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+AZXAU2+35HU+BWVTE" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#D4A574,#B8884D);color:#fff;text-align:center;padding:16px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.05em;margin-top:16px;box-shadow:0 4px 12px rgba(212,165,116,0.35);">▶ 福ちゃんで無料査定を申し込む（公式サイト）</a><img src="https://www18.a8.net/0.gif?a8mat=4B1SPX+AZXAU2+35HU+BWVTE" alt="" width="1" height="1" class="a8-pixel" style="border:0;" /></div>

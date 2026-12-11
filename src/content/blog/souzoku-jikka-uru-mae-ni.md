@@ -121,7 +121,7 @@ noindex: true
 <tbody>
 <tr><td style="padding:9px;border:1px solid #ccc;"><strong>①相続登記の過料</strong></td><td style="padding:9px;border:1px solid #ccc;">2024年4月から登記が義務化。<strong>3年以内に手続きしないと10万円以下の過料</strong></td></tr>
 <tr style="background:#EFEBE9;"><td style="padding:9px;border:1px solid #ccc;"><strong>②固定資産税が最大6倍</strong></td><td style="padding:9px;border:1px solid #ccc;">管理不全と判断され勧告を受けると、土地の軽減特例が外れ<strong>税が最大6倍</strong></td></tr>
-<tr><td style="padding:9px;border:1px solid #ccc;"><strong>③倒壊・落下の賠償</strong></td><td style="padding:9px;border:1px solid #ccc;">塀や屋根が倒れて人に被害が出ると、所有者が賠償責任（死亡事故の試算は約2億円）</td></tr>
+<tr><td style="padding:9px;border:1px solid #ccc;"><strong>③倒壊・落下の賠償</strong></td><td style="padding:9px;border:1px solid #ccc;">塀や屋根が倒れて人に被害が出ると、所有者が賠償責任を負うことがある（人身事故なら高額になりえる）</td></tr>
 <tr style="background:#EFEBE9;"><td style="padding:9px;border:1px solid #ccc;"><strong>④行政代執行</strong></td><td style="padding:9px;border:1px solid #ccc;">危険な空き家は自治体が強制解体し、<strong>解体費を所有者に全額請求</strong></td></tr>
 <tr><td style="padding:9px;border:1px solid #ccc;"><strong>⑤資産価値の下落</strong></td><td style="padding:9px;border:1px solid #ccc;">放置するほど家は傷み、売れる金額もどんどん下がる</td></tr>
 </tbody>
