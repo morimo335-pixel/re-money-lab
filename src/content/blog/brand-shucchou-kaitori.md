@@ -74,7 +74,7 @@ related:
 <div style="background:#E3F2FD;border:3px solid #1E3A5F;border-radius:8px;padding:16px 20px;margin:24px 0;">
 <p style="margin:0 0 10px 0;font-weight:bold;color:#1E3A5F;font-size:0.98em;">▶ あわせて読みたい（売り方で迷ったら）</p>
 <ul style="margin:0;padding-left:1.3em;line-height:2;">
-<li><a href="/brand-takuhai-kaitori/" style="color:#1E3A5F;font-weight:600;text-decoration:none;">ブランド品の宅配買取は結局どこ？主要3社を比較（1〜2点・全国の方へ）</a></li>
+<li><a href="/brand-takuhai-kaitori/" style="color:#1E3A5F;font-weight:600;text-decoration:none;">ブランド品の宅配買取は結局どこ？コメ兵・ブランドオフ2社を比較（1〜2点・全国の方へ）</a></li>
 <li><a href="/shucchou-kaitori-yobu-mae/" style="color:#1E3A5F;font-weight:600;text-decoration:none;">出張買取は怖い？当日の流れと女性1人の安全対策・断り方</a></li>
 </ul>
 </div>

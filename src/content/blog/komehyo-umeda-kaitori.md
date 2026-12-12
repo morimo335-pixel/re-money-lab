@@ -563,7 +563,7 @@ related:
 
 <div style="background:#E3F2FD;border-left:5px solid #1E3A5F;border-radius:6px;padding:20px 24px;margin:25px 0;">
 <p style="margin:0 0 8px;color:#1E3A5F;font-weight:bold;font-size:1.05em;">▶ あわせて読みたい</p>
-<p style="margin:0;"><a href="https://re-money-lab.com/brand-takuhai-kaitori/" style="color:#1E3A5F;font-weight:bold;text-decoration:none;border-bottom:1px solid #1E3A5F;">ブランド品宅配買取は結局どこ？コメ兵など主要3社を比較｜買取8年</a></p>
+<p style="margin:0;"><a href="https://re-money-lab.com/brand-takuhai-kaitori/" style="color:#1E3A5F;font-weight:bold;text-decoration:none;border-bottom:1px solid #1E3A5F;">ブランド品宅配買取は結局どこ？コメ兵・ブランドオフ2社を比較｜買取8年</a></p>
 </div>
 
 
