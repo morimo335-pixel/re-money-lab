@@ -160,12 +160,27 @@ related:
 <img src="/blog-images/kegawa/k2-h2.webp" alt="毛皮の買取相場｜素材別とミンクの本音価格" width="1200" height="1543" loading="lazy" decoding="async" style="width:100%;height:auto;display:block;margin:26px auto;border-radius:10px;" />
 
 <div style="background:#FFF8E1;border-left:4px solid #C8923A;padding:15px 20px;margin:20px 0;border-radius:4px;">
-  <p style="margin:0;"><strong style="color:#C8923A;">💡 結論：</strong>ロシアンセーブルなら最大13万円超、ミンク・チンチラも数万円〜10万円規模。ラビット系は数千円が現実です。ミンクは<strong>SAGA MINKタグの有無で1.5〜3倍</strong>変わります。</p>
+  <p style="margin:0;"><strong style="color:#C8923A;">💡 結論：</strong>福ちゃん公式の買取実績では、ロシアンセーブルのロングコートが15万円、ミンクは5,000円〜1.5万円ほど。素材と状態で金額は大きく変わります。ミンクは<strong>SAGA MINKタグの有無で1.5〜3倍</strong>変わります。</p>
 </div>
 
-<h3>素材別の買取相場【早見表】</h3>
+<h3>素材別の買取実績【福ちゃん公式】</h3>
 
-<img src="/blog-images/kegawa/k2-h3a.webp" alt="素材別の買取相場【早見表】" width="1200" height="1295" loading="lazy" decoding="async" style="width:100%;height:auto;display:block;margin:26px auto;border-radius:10px;" />
+<p>まずは、実際の買取例を見てみましょう。福ちゃんの公式サイトに載っている毛皮の買取実績です。</p>
+
+<div style="overflow-x:auto;margin:24px 0;">
+<table style="border-collapse:collapse;width:100%;font-size:0.9em;">
+<thead><tr style="background:#C8923A;color:#fff;"><th style="padding:9px;border:1px solid #E0DCC8;text-align:left;">素材</th><th style="padding:9px;border:1px solid #E0DCC8;text-align:left;">品物</th><th style="padding:9px;border:1px solid #E0DCC8;text-align:right;">買取価格</th></tr></thead>
+<tbody>
+<tr><td style="padding:9px;border:1px solid #E0DCC8;">セーブル</td><td style="padding:9px;border:1px solid #E0DCC8;">ロシアンセーブル（ソボル）ロングコート</td><td style="padding:9px;border:1px solid #E0DCC8;text-align:right;">150,000円</td></tr>
+<tr style="background:#F8F4E6;"><td style="padding:9px;border:1px solid #E0DCC8;">ミンク</td><td style="padding:9px;border:1px solid #E0DCC8;">シェアードミンク（サガミンク）ロングコート</td><td style="padding:9px;border:1px solid #E0DCC8;text-align:right;">15,000円</td></tr>
+<tr><td style="padding:9px;border:1px solid #E0DCC8;">チンチラ</td><td style="padding:9px;border:1px solid #E0DCC8;">首巻き</td><td style="padding:9px;border:1px solid #E0DCC8;text-align:right;">10,000円</td></tr>
+<tr style="background:#F8F4E6;"><td style="padding:9px;border:1px solid #E0DCC8;">フォックス</td><td style="padding:9px;border:1px solid #E0DCC8;">サガフォックス ロングコート</td><td style="padding:9px;border:1px solid #E0DCC8;text-align:right;">8,000円</td></tr>
+<tr><td style="padding:9px;border:1px solid #E0DCC8;">ミンク</td><td style="padding:9px;border:1px solid #E0DCC8;">エンバ ハーフコート／ミンク ハーフコート</td><td style="padding:9px;border:1px solid #E0DCC8;text-align:right;">各5,000円</td></tr>
+<tr style="background:#F8F4E6;"><td style="padding:9px;border:1px solid #E0DCC8;">ムートン</td><td style="padding:9px;border:1px solid #E0DCC8;">ムートン（ラム）ロングコート</td><td style="padding:9px;border:1px solid #E0DCC8;text-align:right;">1,000円</td></tr>
+</tbody>
+</table>
+<p style="font-size:0.82em;color:#888;margin:8px 0 0 0;">出典：福ちゃん公式サイト「毛皮買取」ページの買取実績（2026年12月13日確認）。公式では「買取価格は参考価格であり、買取価格を保証するものではありません」とされています。</p>
+</div>
 
 <h3>査定額を左右する「品質保証タグ」</h3>
 
@@ -177,7 +192,7 @@ related:
 
 <p>コートの裏地や襟元を、一度めくって確認してみてください。</p>
 
-<p style="font-size:0.85em;color:#666;background:#f5f5f5;padding:10px 15px;border-radius:4px;margin:15px 0;">※掲載の買取相場は2026年5月時点の参考値です。実際の価格は<strong>素材・タグ・状態・業者・市場動向</strong>により変動します。</p>
+<p style="font-size:0.85em;color:#666;background:#f5f5f5;padding:10px 15px;border-radius:4px;margin:15px 0;">※買取実績は一部の例です。実際の価格は<strong>素材・タグ・状態・業者・市場動向</strong>により変動します。</p>
 
 <p>ここからは、いちばん相談の多いミンクを掘り下げます。</p>
 
@@ -226,8 +241,8 @@ related:
 <p>この温度感だけは、最初に正直にお伝えしておきます。</p>
 
 <div style="background:#E0F2F1;border-left:4px solid #00695C;border-radius:6px;padding:18px;margin:20px 0;">
-  <p style="margin:0 0 8px 0;font-weight:bold;color:#004D40;">💡 業界人ワンポイント｜過去最高査定の1着</p>
-  <p style="margin:0;">私が現場で「これは高い」と即座に査定額を上げたのは、<strong>SAGA MINKタグ付き・ロング丈・毛艶◎・1980年代後半製の1着で12万円</strong>。お客様は「祖母がヨーロッパ旅行で買った」と仰っていて、湿度管理されたタンスに防虫剤と共に大切に眠っていたんです。<strong>ミンクは「タグ＋保管状態」で査定額が決まる</strong>——これだけは覚えてお帰りください。</p>
+  <p style="margin:0 0 8px 0;font-weight:bold;color:#004D40;">💡 業界人ワンポイント｜高く売れるミンクの共通点</p>
+  <p style="margin:0;">ミンクで評価が上がりやすいのは、SAGA MINKなどのタグがあり、ロング丈で毛艶が残っているもの。そして、湿気の少ない場所で防虫剤と一緒に保管されてきたものです。<strong>ミンクは「タグ＋保管状態」で査定額が決まる</strong>——これだけは覚えてお帰りください。</p>
 </div>
 
 <!-- ===== H2-4 ===== -->
@@ -409,7 +424,7 @@ related:
 </div>
 <div style="padding:24px;">
 <div style="margin:0 0 14px 0;font-size:1.4em;font-weight:bold;color:#1E3A5F;">福ちゃん 毛皮買取</div>
-<p style="margin:0 0 16px 0;color:#666;font-size:0.95em;line-height:1.7;">ミンク・セーブル・チンチラの高額査定実績が豊富。女性査定士の指名可能で押し買い不安ゼロ。ネーム入り・状態難でも相談OK。</p>
+<p style="margin:0 0 16px 0;color:#666;font-size:0.95em;line-height:1.7;">ミンク・セーブル・チンチラの高額査定実績が豊富。女性査定士の指名も可能。ネーム入り・状態難でも相談OK。</p>
 <table style="width:100%;border-collapse:collapse;margin:0 0 18px 0;font-size:0.9em;">
 <tr style="background:#F8F4E6;"><td style="padding:10px;border:1px solid #E0DCC8;font-weight:bold;width:35%;">買取方法</td><td style="padding:10px;border:1px solid #E0DCC8;">出張・宅配・店頭</td></tr>
 <tr><td style="padding:10px;border:1px solid #E0DCC8;font-weight:bold;">査定料・送料</td><td style="padding:10px;border:1px solid #E0DCC8;">完全無料・キャンセル料も0円</td></tr>

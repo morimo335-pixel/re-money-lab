@@ -350,15 +350,15 @@ H2-7：おすすめの店舗買取はどこ？コメ兵店頭の本音レビュ�
 
 <h3>もっと高値を狙うなら「最大80社一括査定」を併用する</h3>
 
-<p>「コツ⑤即決せず複数店比較」を効率的にやりたいなら、<strong>PREMIER VALUE</strong>のような一括査定サービスの併用が有効です。1社1社問い合わせる手間なく、最大80社へ一斉に査定依頼でき、<strong>本日最高値の業者を即座に発見</strong>できます。高級時計・ブランドバッグ・宝飾品の売却で、コメ兵店頭と比較する第2の見積もり源として最適です。</p>
+<p>「コツ⑤即決せず複数店比較」を効率的にやりたいなら、<strong>PREMIER VALUE</strong>のような一括査定サービスの併用が有効です。1社1社問い合わせる手間なく、最大80社へ一斉に査定依頼でき、<strong>数日のうちに最高値の業者が分かります</strong>。高級時計・ブランドバッグ・宝飾品の売却で、コメ兵店頭と比較する第2の見積もり源として最適です。</p>
 
 <!-- もしもカード フル：PREMIER VALUE -->
 <div style="background:#fff;border-radius:12px;overflow:hidden;margin:30px 0;box-shadow:0 4px 16px rgba(0,0,0,0.1);border:1px solid #e0e0e0;">
-<div style="background:#1E3A5F;color:#fff;padding:14px 20px;font-weight:bold;font-size:1.05em;">🔍 最大80社一括査定で本日最高値を即発見｜PREMIER VALUE</div>
+<div style="background:#1E3A5F;color:#fff;padding:14px 20px;font-weight:bold;font-size:1.05em;">🔍 最大80社一括査定で数日のうちに最高値が分かる｜PREMIER VALUE</div>
 <div style="padding:22px 24px;">
 <ul style="margin:0 0 18px 0;padding-left:1.3em;line-height:1.9;">
 <li>高級時計・ブランドバッグ・宝飾品専門の一括査定</li>
-<li>最大80社へ一斉査定・<strong>本日最高値を即座に提示</strong></li>
+<li>最大80社へ一斉査定・<strong>数日のうちに最高値が分かる</strong></li>
 <li>相見積もりの手間ゼロ・コツ⑤「複数店比較」を最も効率化</li>
 </ul>
 <a href="https://af.moshimo.com/af/c/click?a_id=5533260&p_id=5634&pc_id=15507&pl_id=72760" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#D4A574,#C8923A);color:#fff;text-align:center;padding:18px 24px;border-radius:10px;text-decoration:none;font-weight:bold;font-size:1.15em;box-shadow:0 4px 12px rgba(200,146,58,0.35);">最高額査定はこちら　▶</a>
@@ -433,7 +433,7 @@ H2-9：まとめ
 <!-- ===== shineバナー2社横並び ===== -->
 <div style="display:flex;gap:12px;flex-wrap:wrap;margin:30px 0;">
   <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9GJZKQ+3VEM+BX3J6" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="flex:1;min-width:200px;display:block;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;text-align:center;padding:18px 12px;border-radius:10px;text-decoration:none;font-weight:bold;font-size:1.0em;box-shadow:0 4px 14px rgba(26,188,156,0.42);">💎 コメ兵 店頭買取<br><span style="font-size:0.82em;font-weight:normal;">上場・AI査定5分</span></a>
-  <a href="https://af.moshimo.com/af/c/click?a_id=5533260&p_id=5634&pc_id=15507&pl_id=72760" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="flex:1;min-width:200px;display:block;background:linear-gradient(135deg,#D4A574,#C8923A);color:#fff;text-align:center;padding:18px 12px;border-radius:10px;text-decoration:none;font-weight:bold;font-size:1.0em;box-shadow:0 4px 12px rgba(200,146,58,0.35);">🔍 PREMIER VALUE<br><span style="font-size:0.82em;font-weight:normal;">最大80社一括査定・最高値即発見</span></a>
+  <a href="https://af.moshimo.com/af/c/click?a_id=5533260&p_id=5634&pc_id=15507&pl_id=72760" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="flex:1;min-width:200px;display:block;background:linear-gradient(135deg,#D4A574,#C8923A);color:#fff;text-align:center;padding:18px 12px;border-radius:10px;text-decoration:none;font-weight:bold;font-size:1.0em;box-shadow:0 4px 12px rgba(200,146,58,0.35);">🔍 PREMIER VALUE<br><span style="font-size:0.82em;font-weight:normal;">最大80社一括査定・数日で最高値が分かる</span></a>
 </div>
 
 <!-- ===== 注意事項BOX ===== -->
