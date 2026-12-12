@@ -157,10 +157,9 @@ related:
 <!-- ===== H2-2（2026-07-29 Phase4：旧H2-2「素材別相場」＋旧H2-3「ミンク相場」を統合。H2を9本→7本へ）===== -->
 <h2>毛皮の買取相場｜素材別とミンクの本音価格</h2>
 
-<img src="/blog-images/kegawa/k2-h2.webp" alt="毛皮の買取相場｜素材別とミンクの本音価格" width="1200" height="1543" loading="lazy" decoding="async" style="width:100%;height:auto;display:block;margin:26px auto;border-radius:10px;" />
 
 <div style="background:#FFF8E1;border-left:4px solid #C8923A;padding:15px 20px;margin:20px 0;border-radius:4px;">
-  <p style="margin:0;"><strong style="color:#C8923A;">💡 結論：</strong>福ちゃん公式の買取実績では、ロシアンセーブルのロングコートが15万円、ミンクは5,000円〜1.5万円ほど。素材と状態で金額は大きく変わります。ミンクは<strong>SAGA MINKタグの有無で1.5〜3倍</strong>変わります。</p>
+  <p style="margin:0;"><strong style="color:#C8923A;">💡 結論：</strong>福ちゃん公式の買取実績では、ロシアンセーブルのロングコートが15万円、ミンクは5,000円〜1.5万円ほど。素材と状態で金額は大きく変わります。ミンクは<strong>SAGA MINKなどのタグがあるかどうか</strong>でも評価が変わりやすいです。</p>
 </div>
 
 <h3>素材別の買取実績【福ちゃん公式】</h3>
@@ -188,7 +187,7 @@ related:
 
 <p>注目してほしいのは、<span style="background:linear-gradient(transparent 58%,#FCE9A8 58%);font-weight:bold;">「SAGA MINK」「BLACKGLAMA」「SOBOL」などのブランドタグ</span>です。</p>
 
-<p>このタグがあるかないかで、査定額は数万円単位で変わります。</p>
+<p>このタグがあるかないかで、査定額が変わりやすくなります。</p>
 
 <p>コートの裏地や襟元を、一度めくって確認してみてください。</p>
 
@@ -198,11 +197,10 @@ related:
 
 <p>母の形見のミンクが、いくらで売れるのか。</p>
 
-<p>現場で査定してきた経験から、ブランドタグ別・状態別の本音の相場をお伝えします。</p>
+<p>現場で査定してきた経験から、査定で見られるポイント（タグと状態）をお伝えします。</p>
 
-<h3>SAGA MINKタグの有無で査定額が1.5〜3倍違う</h3>
+<h3>SAGA MINKタグがあると評価が上がりやすい</h3>
 
-<img src="/blog-images/kegawa/k2-h3c.webp" alt="SAGA MINKタグの有無で査定額が1.5〜3倍違う" width="1200" height="1033" loading="lazy" decoding="async" style="width:100%;height:auto;display:block;margin:26px auto;border-radius:10px;" />
 
 <p>同じミンクでも、襟元や裏地に縫い付けられた<strong>「SAGA MINK」のメタルタグ</strong>があるかどうかで、査定額は大きく変わります。</p>
 
@@ -212,19 +210,17 @@ related:
 
 <p><span style="background:linear-gradient(transparent 58%,#FCE9A8 58%);font-weight:bold;">タグの有無だけで、査定のスタートラインが変わります。</span></p>
 
-<p>上の図が、査定現場のリアルです。</p>
 
 <p>査定士が最初に見るのは、襟元・裏地・ポケットの内側。</p>
 
 <p>タグの有無で査定のスタートラインが変わるので、<strong>クリーニングのときにタグを外してしまった方は要注意</strong>です。</p>
 
-<h3>ブランドタグ別 買取相場一覧</h3>
+<h3>状態でも評価は大きく変わる</h3>
 
-<img src="/blog-images/kegawa/k2-h3d.webp" alt="ブランドタグ別 買取相場一覧" width="1200" height="1139" loading="lazy" decoding="async" style="width:100%;height:auto;display:block;margin:26px auto;border-radius:10px;" />
+<p>同じミンクでも、状態によって査定額は大きく変わります。査定で見られるのは、<strong>毛艶・毛抜け・破れ・カビ・黄ばみ・型崩れ</strong>など。着用が少なく、湿気の少ない場所で保管されてきたものほど評価されやすく、毛抜けやカビがあると値段がつきにくくなります。</p>
 
-<h3>状態別の査定例（業界8年の現場目線）</h3>
+<p>「古いから無理」と決めつけず、まずは状態のまま査定に出して確かめるのが確実です。</p>
 
-<img src="/blog-images/kegawa/k2-h3e.webp" alt="状態別の査定例（業界8年の現場目線）" width="1200" height="956" loading="lazy" decoding="async" style="width:100%;height:auto;display:block;margin:26px auto;border-radius:10px;" />
 
 <h3>バブル期100万円のミンクが、2026年は数万円という現実</h3>
 
