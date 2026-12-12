@@ -85,9 +85,8 @@ related:
 
 <h3>① ハイブランドが相次いでファーを止めた</h3>
 
-<img src="/blog-images/kegawa/k1-h3a.webp" alt="① ハイブランドが相次いでファーを止めた" width="1200" height="1463" loading="lazy" decoding="async" style="width:100%;height:auto;display:block;margin:26px auto;border-radius:10px;" />
 
-<p>2017年のグッチを皮切りに、プラダ・アルマーニ・バレンティノが毛皮の使用を止めました。</p>
+<p>2016年のアルマーニ、2017年のグッチをはじめ、プラダやバレンティノなども毛皮の使用を止めると発表しました。</p>
 
 <p>毛皮を使うとブランドの印象が悪くなる。</p>
 
@@ -259,7 +258,6 @@ related:
 
 <h3>② 付属品をそろえる</h3>
 
-<img src="/blog-images/kegawa/k3-h3b.webp" alt="② 付属品をそろえる" width="1200" height="1750" loading="lazy" decoding="async" style="width:100%;height:auto;display:block;margin:26px auto;border-radius:10px;" />
 
 <p>保証書・品質タグ・予備のボタンを、できるだけ一緒に出してください。</p>
 
@@ -285,11 +283,10 @@ related:
 
 <h3>⑤ 2〜3社を比べる</h3>
 
-<img src="/blog-images/kegawa/k3-h3e.webp" alt="⑤ 2〜3社を比べる" width="1200" height="1033" loading="lazy" decoding="async" style="width:100%;height:auto;display:block;margin:26px auto;border-radius:10px;" />
 
 <p>最低でも2〜3社に見てもらってください。</p>
 
-<p><strong>1社で決めてしまうと、相場の半額になることもあります。</strong></p>
+<p><strong>1社だけで決めてしまうと、本来より安い金額で手放してしまうこともあります。</strong></p>
 
 <p>査定は無料の業者がほとんどなので、比べない理由がありません。</p>
 
@@ -325,6 +322,7 @@ related:
 <h3>③ リメイクする｜思い出を形を変えて残す</h3>
 
 <img src="/blog-images/kegawa/k4-h3c.webp" alt="③ リメイクする｜思い出を形を変えて残す" width="1200" height="1479" loading="lazy" decoding="async" style="width:100%;height:auto;display:block;margin:26px auto;border-radius:10px;" />
+<p style="font-size:0.85em;color:#666;margin:-14px 0 16px 0;">※画像のリメイク料金は目安です。実際の料金は工房や仕立て直しの内容によって変わります。</p>
 
 <p>コートのままでは着づらくても、バッグやストールに作り替えれば日常で使えます。</p>
 
@@ -364,7 +362,7 @@ related:
 </div>
 <div style="padding:24px 24px 12px 24px;">
 <div style="margin:0 0 14px 0;font-size:1.4em;font-weight:bold;color:#1E3A5F;">福ちゃん 毛皮買取</div>
-<p style="margin:0 0 16px 0;color:#666;font-size:0.95em;line-height:1.7;">テレビCMでもおなじみ。ミンク・セーブル・チンチラなど高級毛皮の正確な査定が強み。女性査定士の指名も可能で安心。</p>
+<p style="margin:0 0 16px 0;color:#666;font-size:0.95em;line-height:1.7;">ミンク・セーブル・チンチラなど高級毛皮の正確な査定が強み。女性査定士の指名も可能で安心。</p>
 <p style="margin:0 0 10px 0;font-weight:bold;color:#C8923A;font-size:0.95em;">▼ もう着ない1着が今いくらか、先に知りたい方はこちら</p>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+B1461M+35HU+1HL85U" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#D4A574,#B8884D);color:#fff;text-align:center;padding:16px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.05em;margin-top:8px;box-shadow:0 4px 12px rgba(212,165,116,0.35);">▶ 福ちゃんで無料査定してみる</a></div>
 </div>
@@ -372,7 +370,6 @@ related:
 <!-- ===== H2-6 ===== -->
 <h2>福ちゃん毛皮買取の評判｜業界人イチオシの3つの理由</h2>
 
-<img src="/blog-images/kegawa/k5-h2.webp" alt="福ちゃん毛皮買取の評判｜業界人イチオシの3つの理由" width="1200" height="1553" loading="lazy" decoding="async" style="width:100%;height:auto;display:block;margin:26px auto;border-radius:10px;" />
 
 <p><strong>福ちゃんは「毛皮の買取実績を公式サイトで公開している」「女性査定士を指名できる」「ネーム入りでも相談できる」の3点が、毛皮を売るときに使いやすいところです。</strong></p>
 
@@ -466,11 +463,10 @@ related:
 
 <h3>④ ワシントン条約に当てはまる</h3>
 
-<img src="/blog-images/kegawa/k6-h3d.webp" alt="④ ワシントン条約に当てはまる" width="1200" height="1475" loading="lazy" decoding="async" style="width:100%;height:auto;display:block;margin:26px auto;border-radius:10px;" />
 
-<p>ヒョウ・トラ・チーター・カンガルーなどは、売買そのものが禁止されています。</p>
+<p>ヒョウ・トラ・チーターなど、ワシントン条約で取引が厳しく制限されている動物の毛皮は、国内で売るにも登録などの手続きが必要です。</p>
 
-<p>持っているだけなら問題ありませんが、売ることはできません。</p>
+<p>多くの買取業者では扱っていないので、当てはまりそうなら、まず業者に相談してください。</p>
 
 <p>逆に言えば、<span style="background:linear-gradient(transparent 58%,#FCE9A8 58%);font-weight:bold;">この4つに当てはまらなければ、ほとんどの毛皮には何かしらの値段がつきます。</span></p>
 
@@ -492,7 +488,6 @@ related:
 <!-- ===== H2-9 ===== -->
 <h2>まとめ｜母の毛皮、あなたの正解はどれ？</h2>
 
-<img src="/blog-images/kegawa/k7-h2.webp" alt="まとめ｜母の毛皮、あなたの正解はどれ？" width="1200" height="1838" loading="lazy" decoding="async" style="width:100%;height:auto;display:block;margin:26px auto;border-radius:10px;" />
 
 <div style="background:#FFF8E1;border-left:4px solid #C8923A;padding:15px 20px;margin:20px 0;border-radius:4px;">
   <p style="margin:0;"><strong style="color:#C8923A;">💡 結論：</strong>まず無料査定で価値を知る→納得できれば売る、思い出重視ならリメイク、状態悪なら処分。順序を間違えなければ後悔しません。</p>
