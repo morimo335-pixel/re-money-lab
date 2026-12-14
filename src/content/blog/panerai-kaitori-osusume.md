@@ -94,8 +94,8 @@ related:
 <!-- ===== リード内ミニCTA（2026-07-27 Clarity実測スクロール28.6%に基づき前方へ設置） ===== -->
 <div style="background:#F8F4E6;border:1px solid #D4A574;border-radius:8px;padding:16px 18px;margin:0 0 28px;">
   <p style="margin:0 0 12px;font-size:0.95em;">28万円差の話に入る前に、手元の一本が今いくらかを押さえておけます。</p>
-  <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9UUE3E+2OUY+HVFKY" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#D4A574,#C8923A);color:#fff;text-align:center;padding:15px 20px;border-radius:8px;text-decoration:none;font-weight:bold;box-shadow:0 4px 14px rgba(200,146,58,0.42);">▶ パネライの査定額を複数社で比べる</a>
-  <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B1SPX+9UUE3E+2OUY+HVFKY" alt="">
+  <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9UUE3E+2OUY+HW2QA" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#D4A574,#C8923A);color:#fff;text-align:center;padding:15px 20px;border-radius:8px;text-decoration:none;font-weight:bold;box-shadow:0 4px 14px rgba(200,146,58,0.42);">▶ パネライの査定額を複数社で比べる</a>
+  <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B1SPX+9UUE3E+2OUY+HW2QA" alt="">
 </div>
 
 <!-- ===== H2-1 実際の買取金額 ===== -->
@@ -247,11 +247,11 @@ related:
 <div style="background:linear-gradient(135deg,#1E3A5F,#2A4A75);color:#fff;padding:14px 20px;font-weight:bold;font-size:1.1em;">🎯 パネライは店で査定が大きく変わる｜まず無料で相場を比較する</div>
 <div style="padding:20px;">
 <p style="margin:0 0 14px 0;">パネライは公開買取価格で見ても、店によって二十数万円もの開きが出ます。どこも査定料・送料は無料なので、<strong>「高く／安心／手間なし」</strong>のどれを優先するか決めて、合うボタンから試してみてください。</p>
-<a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9UUE3E+2OUY+HVFKY" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:15px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.02em;margin-bottom:12px;box-shadow:0 4px 14px rgba(26,188,156,0.42);">⌚ 1円でも高く｜複数社が競う一括査定 ラクーダ（全国）　▶</a>
+<a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9UUE3E+2OUY+HW2QA" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:15px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.02em;margin-bottom:12px;box-shadow:0 4px 14px rgba(26,188,156,0.42);">⌚ 1円でも高く｜複数社が競う一括査定 ラクーダ（全国）　▶</a>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9H5F6I+3VEM+691UQ" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:15px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.02em;margin-bottom:12px;box-shadow:0 4px 14px rgba(26,188,156,0.42);">🏢 不動・傷ありも安心｜自社修理工房の コメ兵（全国）　▶</a>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1VU1+GE0M1M+5O4W+1ZGNQP" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:15px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.02em;box-shadow:0 4px 14px rgba(26,188,156,0.42);">🏠 手間なく即現金｜自宅で出張買取 ウリエル　▶</a>
 <p style="margin:12px 0 0 0;font-size:0.82em;color:#777;">※ウリエルの出張は関東・東海・近畿・中国・四国・九州の一部が対象です（東北・北海道・沖縄県などは対象外）。お住まいの地域は公式サイトでご確認を。全国対応の一括査定なら自宅から出さず売れます。いずれも査定・送料無料。</p>
-<img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B1SPX+9UUE3E+2OUY+HVFKY" alt="">
+<img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B1SPX+9UUE3E+2OUY+HW2QA" alt="">
 <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B1SPX+9H5F6I+3VEM+691UQ" alt="">
 <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B1VU1+GE0M1M+5O4W+1ZGNQP" alt="">
 </div>
@@ -330,11 +330,11 @@ related:
 <div style="background:linear-gradient(135deg,#1E3A5F,#2A4A75);color:#fff;padding:14px 20px;font-weight:bold;font-size:1.1em;">🏆 あなたのパネライに合う売り先を選ぶ</div>
 <div style="padding:20px;">
 <p style="margin:0 0 14px 0;"><strong>「もう古いし動かないし、二束三文かも…」</strong>——そう思っていた個体が、パネライなら数十万円になることもあります。3社とも査定料・送料は無料。<strong>あなたの優先（高く／安心／手間なし）に合うボタンから、まずは価値を確かめてみてください。</strong></p>
-<a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9UUE3E+2OUY+HVFKY" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:15px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.02em;margin-bottom:12px;box-shadow:0 4px 14px rgba(26,188,156,0.42);">⌚ 1円でも高く｜複数社が競う一括査定 ラクーダ（全国）　▶</a>
+<a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9UUE3E+2OUY+HW2QA" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:15px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.02em;margin-bottom:12px;box-shadow:0 4px 14px rgba(26,188,156,0.42);">⌚ 1円でも高く｜複数社が競う一括査定 ラクーダ（全国）　▶</a>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9H5F6I+3VEM+691UQ" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:15px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.02em;margin-bottom:12px;box-shadow:0 4px 14px rgba(26,188,156,0.42);">🏢 不動・傷ありも安心｜自社修理工房の コメ兵（全国）　▶</a>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B1VU1+GE0M1M+5O4W+1ZGNQP" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;text-align:center;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;padding:15px 18px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.02em;box-shadow:0 4px 14px rgba(26,188,156,0.42);">🏠 手間なく即現金｜自宅で出張買取 ウリエル　▶</a>
 <p style="margin:12px 0 0 0;font-size:0.82em;color:#777;">※ウリエルの出張は関東・東海・近畿・中国・四国・九州の一部が対象です（東北・北海道・沖縄県などは対象外）。お住まいの地域は公式サイトでご確認を。全国対応の一括査定なら自宅から出さず売れます。いずれも査定・送料無料。</p>
-<img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B1SPX+9UUE3E+2OUY+HVFKY" alt="">
+<img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B1SPX+9UUE3E+2OUY+HW2QA" alt="">
 <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B1SPX+9H5F6I+3VEM+691UQ" alt="">
 <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B1VU1+GE0M1M+5O4W+1ZGNQP" alt="">
 </div>

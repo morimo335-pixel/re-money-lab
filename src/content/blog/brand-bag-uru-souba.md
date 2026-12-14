@@ -432,8 +432,8 @@ noindex: true
 <p style="margin:8px 0 0 0;color:#666;font-size:0.95em;">業者間で3万円超の差が出る現実をLINE1本で比較</p>
 </div>
 <div style="padding:20px 28px;">
-<a class="gold-cta-shine" href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9UUE3E+2OUY+HVFKY" rel="sponsored nofollow" target="_blank" style="display:block;background:linear-gradient(135deg,#D4A574,#C8923A);color:#fff;text-align:center;padding:18px 24px;border-radius:10px;text-decoration:none;font-weight:bold;font-size:1.15em;box-shadow:0 4px 12px rgba(200,146,58,0.35);">公式サイトで詳細を見る　▶</a>
-<img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4B1SPX+9UUE3E+2OUY+HVFKY" alt="">
+<a class="gold-cta-shine" href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9UUE3E+2OUY+HWAG2" rel="sponsored nofollow" target="_blank" style="display:block;background:linear-gradient(135deg,#D4A574,#C8923A);color:#fff;text-align:center;padding:18px 24px;border-radius:10px;text-decoration:none;font-weight:bold;font-size:1.15em;box-shadow:0 4px 12px rgba(200,146,58,0.35);">公式サイトで詳細を見る　▶</a>
+<img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4B1SPX+9UUE3E+2OUY+HWAG2" alt="">
 </div>
 <div style="padding:0 28px 24px 28px;">
 <p style="margin-top:0;"><strong>こんな人におすすめ</strong></p>

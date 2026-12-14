@@ -487,9 +487,9 @@ H2-5：婚約破棄の指輪はどこで売る？3社の使い分け
 <span style="display:inline-block;background:#FFEB3B;color:#E74C3C;font-weight:bold;font-size:0.95em;padding:5px 22px;border-radius:3px;letter-spacing:0.03em;box-shadow:0 2px 4px rgba(0,0,0,0.08);">＼ ダイヤ・婚約指輪の査定 ／</span>
 </div>
 <p style="margin:12px 0 10px;"><span style="color:#C0392B;font-weight:bold;">査定の根拠を目の前で聞きたい方は、コメ兵へ。</span></p>
-<a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9GJZKQ+3VEM+BX3J6" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;text-align:center;padding:16px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.05em;margin-top:10px;box-shadow:0 4px 14px rgba(26,188,156,0.42);">▶ コメ兵で無料査定する</a>
-<p style="text-align:center;font-size:0.82em;color:#888;margin:8px 0 0 0;">公式サイト：<a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9GJZKQ+3VEM+BX3J6" rel="sponsored nofollow" target="_blank" style="color:#1565C0;text-decoration:underline;">komehyo.jp</a></p>
-<img class="a8-pixel" border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4B1SPX+9GJZKQ+3VEM+BX3J6" alt="">
+<a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9GJZKQ+3VEM+BWVTE" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;text-align:center;padding:16px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.05em;margin-top:10px;box-shadow:0 4px 14px rgba(26,188,156,0.42);">▶ コメ兵で無料査定する</a>
+<p style="text-align:center;font-size:0.82em;color:#888;margin:8px 0 0 0;">公式サイト：<a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9GJZKQ+3VEM+BWVTE" rel="sponsored nofollow" target="_blank" style="color:#1565C0;text-decoration:underline;">komehyo.jp</a></p>
+<img class="a8-pixel" border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4B1SPX+9GJZKQ+3VEM+BWVTE" alt="">
 </div>
 </div>
 
@@ -662,11 +662,11 @@ H2-7：まとめ
 <!-- ===== 3社横並びバナー ===== -->
 <div style="display:flex;gap:12px;flex-wrap:wrap;margin:30px 0;">
   <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9VFTP6+56WW+5YRHE" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="flex:1;min-width:240px;display:block;background:linear-gradient(135deg,#D4A574,#C8923A);color:#fff;text-align:center;padding:18px 14px;border-radius:10px;text-decoration:none;font-weight:bold;font-size:1.02em;box-shadow:0 4px 12px rgba(200,146,58,0.35);">🌸 ブランドオフ宅配<br><span style="font-size:0.85em;font-weight:normal;">カルティエ・ティファニー対応</span></a>
-  <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9GJZKQ+3VEM+BX3J6" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="flex:1;min-width:240px;display:block;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;text-align:center;padding:18px 14px;border-radius:10px;text-decoration:none;font-weight:bold;font-size:1.02em;box-shadow:0 4px 14px rgba(26,188,156,0.42);">💎 コメ兵 店頭買取<br><span style="font-size:0.85em;font-weight:normal;">ダイヤ重視・上場の安心</span></a>
+  <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9GJZKQ+3VEM+BWVTE" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="flex:1;min-width:240px;display:block;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;text-align:center;padding:18px 14px;border-radius:10px;text-decoration:none;font-weight:bold;font-size:1.02em;box-shadow:0 4px 14px rgba(26,188,156,0.42);">💎 コメ兵 店頭買取<br><span style="font-size:0.85em;font-weight:normal;">ダイヤ重視・上場の安心</span></a>
   <a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+AYQFMI+35HU+HV7V6" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="flex:1;min-width:240px;display:block;background:linear-gradient(135deg,#D4A574,#C8923A);color:#fff;text-align:center;padding:18px 14px;border-radius:10px;text-decoration:none;font-weight:bold;font-size:1.02em;box-shadow:0 4px 12px rgba(200,146,58,0.35);">💍 福ちゃん 金・貴金属<br><span style="font-size:0.85em;font-weight:normal;">ノーブランド・女性査定士指定可</span></a>
 </div>
 <img class="a8-pixel" border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4B1SPX+9VFTP6+56WW+5YRHE" alt="">
-<img class="a8-pixel" border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4B1SPX+9GJZKQ+3VEM+BX3J6" alt="">
+<img class="a8-pixel" border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4B1SPX+9GJZKQ+3VEM+BWVTE" alt="">
 <img class="a8-pixel" border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4B1SPX+AYQFMI+35HU+HV7V6" alt="">
 
 <!-- ===== 🎯 今日からやることチェックリスト ===== -->

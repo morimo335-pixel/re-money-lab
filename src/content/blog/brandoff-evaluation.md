@@ -468,8 +468,8 @@ related:
 </div>
 <div style="padding:18px 22px;">
 <p style="margin:0 0 14px 0;line-height:1.7;color:#333;">ラクーダは、1回の申し込みで最大88社が値段を競う一括査定です。<br><strong>やり取りはラクーダ1社だけで、断っても返送料はかかりません。</strong></p>
-<a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9UUE3E+2OUY+HVFKY" rel="sponsored nofollow noopener" target="_blank" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#E8B658,#C8923A);color:#fff;text-align:center;padding:14px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.05em;box-shadow:0 4px 10px rgba(200,146,58,0.35);">▶ ラクーダで無料査定を申し込む</a>
-<img class="a8-pixel" border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4B1SPX+9UUE3E+2OUY+HVFKY" alt="">
+<a href="https://px.a8.net/svt/ejp?a8mat=4B1SPX+9UUE3E+2OUY+HVV0I" rel="sponsored nofollow noopener" target="_blank" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#E8B658,#C8923A);color:#fff;text-align:center;padding:14px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.05em;box-shadow:0 4px 10px rgba(200,146,58,0.35);">▶ ラクーダで無料査定を申し込む</a>
+<img class="a8-pixel" border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4B1SPX+9UUE3E+2OUY+HVV0I" alt="">
 </div>
 </div>
 
