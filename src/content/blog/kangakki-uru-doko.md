@@ -343,6 +343,8 @@ related:
 
 <p>実家の片付けで出てきた管楽器を、<strong>手間なく・安心して・なるべく高く</strong>手放したいなら、答えはシンプルに<strong>「楽器専門の出張・宅配買取」</strong>です。大型のアンプや複数の楽器も自宅まで取りに来てくれて、専門の査定士が1本ずつ値づけしてくれる。フリマのように写真を撮ったり発送したりする手間もありません。</p>
 
+<p>楽器の買取屋さんの口コミや、査定だけ頼んで断る方法は、<a href="/gakki-kaitoriyasan-evaluation/" style="color:#1E3A5F;font-weight:600;">楽器の買取屋さんの評判・口コミの記事</a>で詳しく書いています。</p>
+
 <div style="background:#E0F2F1;border:4px solid #00695C;border-radius:8px;padding:18px 22px;margin:28px 0;">
 <p style="margin:0 0 10px 0;"><strong style="color:#004D40;">💡 業界人ワンポイント</strong></p>
 <p style="margin:0;line-height:1.85;">総合リサイクル店に重いサックスやアンプを苦労して運び込んだのに、<strong>「専門外なので…」と数百円の値か、査定すら断られて持ち帰り</strong>——という徒労、現場で本当によく聞きます。楽器は楽器の専門店へ。これだけで、運ぶ労力もムダにならず、査定額も段違いになります。</p>

@@ -403,6 +403,8 @@ H2-5：楽器の種類別 おすすめ業者の使い分け
 <li>夜遅くまで仕事で日中の連絡が難しい（22時まで電話受付）</li>
 </ul>
 
+<p>口コミが良い声と悪い声に分かれる理由や、査定だけ頼んで断る方法は、<a href="/gakki-kaitoriyasan-evaluation/" style="color:#1E3A5F;font-weight:600;">楽器の買取屋さんの評判・口コミの記事</a>にまとめています。</p>
+
 <div style="background:#E3F2FD;border-left:5px solid #1E3A5F;border-radius:6px;padding:18px 22px;margin:20px 0;box-shadow:0 2px 4px rgba(0,0,0,0.05);">
 <div style="font-size:12px;color:#1E3A5F;font-weight:bold;letter-spacing:0.05em;margin-bottom:8px;">▶ あわせて読みたい</div>
 <p style="margin:0;"><a href="https://re-money-lab.com/omocha-kaitori-souba/" style="color:#1E3A5F;text-decoration:none;font-weight:bold;font-size:17px;line-height:1.5;display:block;">📖 おもちゃ買取の本音相場5選｜買取8年がトミカ・LEGO解説 →</a></p>
