@@ -48,7 +48,7 @@ related:
 <li>「捨てたら罰当たり」の<strong>罪悪感を解消する考え方</strong>が分かる</li>
 <li>神社・お寺の<strong>人形供養の費用と全国の供養先</strong>が分かる</li>
 <li>真多呂・吉徳・久月など<strong>2026年最新の買取相場</strong>が分かる</li>
-<li><strong>COYASH・遺品整理110番の使い分け</strong>早見表が手に入る</li>
+<li>出張買取を呼ぶときの<strong>注意点</strong>と、<strong>処分をまとめて頼む先</strong>が分かる</li>
 </ul>
 </div>
 </div>
@@ -243,45 +243,42 @@ H2-5：処分前に必ず確認すべき5つのポイント
 <hr />
 
 <!-- ============================================================
-H2-6：おすすめ業者（COYASH・遺品整理110番 使い分け）
+H2-6：買取を頼む時の注意と、処分をまとめて頼む先
 ============================================================ -->
-<h2>2026年おすすめ買取・処分業者｜2社の使い分け早見表</h2>
+<h2>雛人形を買取に出す時の注意と、処分をまとめて頼む先</h2>
 
 <div style="background:#FFF8E1;border-left:4px solid #C8923A;padding:15px 20px;margin:20px 0;border-radius:4px;">
-  <p style="margin:0;"><strong style="color:#C8923A;">💡 結論：</strong>「人形特化で価値判断＝<strong>COYASH</strong>」「処分代行とまとめ依頼＝<strong>遺品整理110番</strong>」の2社使い分けが2026年のベスト解です。価値ある作品はCOYASHで査定→値段つかなければそのまま供養 or 大量処分なら遺品整理110番、というシンプルな2軸が主婦層のベスト戦略です。</p>
+  <p style="margin:0;"><strong style="color:#C8923A;">💡 結論：</strong>作家物かもしれない雛人形は、<strong>人形を扱う買取店に査定を頼む</strong>。ただし出張買取では、<strong>人形以外の貴金属を出すよう言われても断る</strong>。値段がつかない物や、実家の片付けとまとめて頼みたい時は、処分の業者に見積もりを取ります。</p>
 </div>
 
-<h3>🏆 用途別 業者使い分け早見表</h3>
+<h3>出張買取を呼ぶ時の注意｜貴金属を出すよう言われたら断る</h3>
 
-<table>
-<thead>
-<tr><th>業者</th><th>得意領域</th><th>こんな時に</th><th>査定方法</th></tr>
-</thead>
-<tbody>
-<tr><td><strong>COYASH</strong></td><td>人形特化・買取32万点超</td><td>真多呂・吉徳・久月など作家もの</td><td>出張・宅配・LINE査定</td></tr>
-<tr><td><strong>遺品整理110番</strong></td><td>処分代行・他不用品まとめ</td><td>実家じまい・処分量が多い</td><td>出張一括</td></tr>
-</tbody>
-</table>
+<p>人形の出張買取では、口コミサイトに「人形はほとんど見てもらえず、貴金属やブランド品はないかと何度も聞かれた」という声が見られます。</p>
 
-<!-- ===== A8カード①：COYASH (mybest風・記事18ベース版) ===== -->
-<div style="border:1px solid #E0E0E0;border-radius:12px;margin:40px 0;box-shadow:0 4px 16px rgba(0,0,0,0.08);overflow:hidden;background:#fff;">
-<div style="background:linear-gradient(135deg,#1E3A5F,#2A4A75);color:#fff;padding:14px 24px;display:flex;justify-content:space-between;align-items:center;">
-<span style="font-weight:bold;font-size:0.95em;">🎎 祖母の遺品の人形を価値そのまま手放したい人へ</span>
-<span style="font-size:0.75em;background:rgba(255,255,255,0.2);padding:3px 10px;border-radius:12px;">PR</span>
+<p>買取の営業を8年やってきた立場から言うと、<strong>売るつもりのない物は、最初から出さないのが一番の自衛</strong>です。</p>
+
+<ul>
+<li>申し込む時に「<strong>今日は人形だけ見てほしい</strong>」と伝えておく</li>
+<li>当日に貴金属や指輪を見せるよう言われても、<strong>「今日は人形だけで大丈夫です」と断る</strong></li>
+<li>家族がいる時間に来てもらい、1人で対応しない</li>
+<li>家で売った場合は、<strong>契約から8日以内ならクーリングオフで取り消せる</strong></li>
+</ul>
+
+<p>押し買いへの備え方は、こちらでくわしくまとめています。</p>
+
+<div style="background:#E3F2FD;border-left:5px solid #1E3A5F;border-radius:6px;padding:20px 24px;margin:25px 0;">
+<p style="margin:0 0 8px;color:#1E3A5F;font-weight:bold;font-size:1.05em;">▶ あわせて読みたい</p>
+<p style="margin:0;"><a href="https://re-money-lab.com/ng-actions-5/" style="color:#1E3A5F;font-weight:bold;text-decoration:none;border-bottom:1px solid #1E3A5F;">押し買いに遭いやすい人の5つの特徴｜買取営業8年の自衛術</a></p>
 </div>
-<div style="padding:28px 24px;">
-<h3 style="margin:0 0 14px 0;font-size:1.4em;color:#1E3A5F;">COYASH(コヤッシュ)</h3>
-<p style="margin:0 0 16px 0;color:#666;font-size:0.95em;line-height:1.7;">人形特化32万点超の買取実績を持つ、日本人形・西洋人形・骨董人形の専門業者。専門査定士が作家・年代を的確に判定し、査定料・出張料・キャンセル料すべて完全無料。買取不可品も提携先で人形供養対応可能。</p>
-<table style="width:100%;border-collapse:collapse;margin:16px 0;font-size:0.92em;">
-<tr><td style="padding:8px 0;border-bottom:1px solid #EEE;width:35%;color:#888;">買取方法</td><td style="padding:8px 0;border-bottom:1px solid #EEE;">出張・宅配・店頭</td></tr>
-<tr><td style="padding:8px 0;border-bottom:1px solid #EEE;color:#888;">査定料</td><td style="padding:8px 0;border-bottom:1px solid #EEE;"><strong>無料</strong>(出張料・キャンセル料も無料)</td></tr>
-<tr><td style="padding:8px 0;border-bottom:1px solid #EEE;color:#888;">対応品目</td><td style="padding:8px 0;border-bottom:1px solid #EEE;">日本人形・西洋人形・骨董人形・現代創作人形</td></tr>
-<tr><td style="padding:8px 0;color:#888;">こんな人に</td><td style="padding:8px 0;">祖母の遺品で市松／雛／西洋人形が出てきた50代女性・実家整理に悩む主婦</td></tr>
-</table>
-<a href="https://px.a8.net/svt/ejp?a8mat=4B3MEW+2IHXI2+5BZE+5YRHE" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#D4A574,#B8884D);color:#fff;text-align:center;padding:16px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.05em;margin-top:16px;box-shadow:0 4px 12px rgba(212,165,116,0.35);">▶ COYASHの無料査定を申し込む</a>
-<img src="https://www12.a8.net/0.gif?a8mat=4B3MEW+2IHXI2+5BZE+5YRHE" alt="" width="1" height="1" class="a8-pixel" style="border:0;" />
+
+<div style="background:#E3F2FD;border-left:5px solid #1E3A5F;border-radius:6px;padding:20px 24px;margin:25px 0;">
+<p style="margin:0 0 8px;color:#1E3A5F;font-weight:bold;font-size:1.05em;">▶ あわせて読みたい</p>
+<p style="margin:0;"><a href="https://re-money-lab.com/shucchou-kaitori-yobu-mae/" style="color:#1E3A5F;font-weight:bold;text-decoration:none;border-bottom:1px solid #1E3A5F;">出張買取は怖い？当日の流れと女性1人の断り方・安全対策｜買取8年</a></p>
 </div>
-</div>
+
+<h3>処分をまとめて頼むなら遺品整理の業者</h3>
+
+<p>値段がつかなかった雛人形や、実家の押し入れの中身をまとめて片付けたい時は、遺品整理の業者に見積もりを取ると早く済みます。</p>
 
 <!-- ===== A8カード③：遺品整理110番 (mybest風) ===== -->
 <div style="border:1px solid #E0E0E0;border-radius:12px;margin:40px 0;box-shadow:0 4px 16px rgba(0,0,0,0.08);overflow:hidden;background:#fff;">
@@ -318,13 +315,13 @@ H2-7：FAQ
 <p>A. 業界人として正直に答えると「<strong>捨て方による</strong>」です。粗大ごみに無造作に出すと、贈ってくれた両親や祖父母への罪悪感が後々残るのは事実です。一方、<strong>神社で供養</strong>or<strong>誰かに引き継ぐ買取・寄付</strong>を選べば「役目を全うしてもらった」という気持ちで送り出せるため、罪悪感はほぼゼロになります。「呪い」「祟り」の正体は、後ろめたさを残す手放し方への自分自身の後悔なのです。</p>
 
 <h3>Q2. 五月人形（兜・鎧）も同じ業者で売れますか？</h3>
-<p>A. はい、COYASHは五月人形（兜飾り・鎧飾り・武者人形）にも対応しています。2026年は「住居スペース問題で大型不可」のトレンドで<strong>兜飾りの需要が増加中</strong>。真多呂・平安武久などの有名作家ものは1万〜7万円の買取例もあります。</p>
+<p>A. 人形を扱う買取店なら、五月人形（兜飾り・鎧飾り・武者人形）も査定の対象になることが多いです。2026年は「住居スペース問題で大型不可」のトレンドで<strong>兜飾りの需要が増加中</strong>。真多呂・平安武久などの有名作家ものは1万〜7万円の買取例もあります。</p>
 
 <h3>Q3. 神社の人形供養の費用相場は？</h3>
 <p>A. 持ち込み・郵送とも<strong>5,000〜10,000円</strong>が相場です。雛人形のサイズ（親王飾り・五段・七段）や付属品の量で変動します。郵送供養の場合は別途送料が必要ですが、段ボール1箱で完結するため自宅から出ずに供養完了できます。</p>
 
 <h3>Q4. 古い雛人形（祖母・母の形見）はどうしたらいい？</h3>
-<p>A. 形見は感情的価値が高いので、まず<strong>「保管 or 手放し」を家族会議で決める</strong>のが業界人としての推奨です。手放す場合は明治・大正期の古今雛・京雛なら骨董級として10万〜50万円の評価例もあるため、COYASHのような人形特化業者での査定を強くおすすめします（骨董級も専門査定士が対応）。「供養してから手放す」という心理的二段階アプローチも有効です。</p>
+<p>A. 形見は感情的価値が高いので、まず<strong>「保管 or 手放し」を家族会議で決める</strong>のが業界人としての推奨です。手放す場合は明治・大正期の古今雛・京雛なら骨董級として10万〜50万円の評価例もあるため、人形を扱う買取店で査定してもらうのがおすすめです。出張で頼む場合は、人形以外の物は出さないと決めておきます。「供養してから手放す」という心理的二段階アプローチも有効です。</p>
 
 <h3>Q5. 買取してもらえない雛人形はどうなりますか？</h3>
 <p>A. 状態が極端に悪い・量販店の安価品で値段がつかない場合は、業者から「引き取り処分」を提案されることもあります（無料 or 数千円）。または最初から神社供養 or 遺品整理110番のような処分代行を選ぶのが現実的です。粗大ごみは最終手段としてください。</p>
@@ -341,7 +338,7 @@ H2-8：まとめ
 <p>業界8年の現場視点でまとめると、雛人形処分の正解はシンプルに3パターンです：</p>
 
 <ol>
-<li><strong>有名作家・有名ブランド・骨董級</strong>の可能性 → <strong>COYASH</strong>で無料査定</li>
+<li><strong>有名作家・有名ブランド・骨董級</strong>の可能性 → <strong>人形を扱う買取店</strong>で査定（人形以外は出さない）</li>
 <li><strong>値段がつかない一般品</strong> → <strong>神社・お寺で供養</strong>（罪悪感ゼロ）</li>
 <li><strong>実家まるごと整理・大量処分</strong> → <strong>遺品整理110番</strong>で一括対応</li>
 </ol>
@@ -349,7 +346,7 @@ H2-8：まとめ
 <p>「みんなどうしてる？」の答えは、<strong>「無料査定で価値を確認 → 値段がつかなければ神社供養」の2段階</strong>がおすすめです。粗大ごみで捨てる前に、5分の確認と1社の無料査定だけでも通してください。それだけで「数万円捨てる」リスクと「罪悪感を一生抱える」リスクの両方を回避できます。</p>
 
 <div style="background:#FFF8E1;border-left:4px solid #C8923A;padding:15px 20px;margin:20px 0;border-radius:4px;">
-  <p style="margin:0;"><strong style="color:#C8923A;">💡 最終結論：</strong>雛人形処分は「<strong>COYASHの無料査定 → 値段つかなければ神社供養 or 遺品整理110番</strong>」の流れがベストです。罪悪感ゼロ＋金銭的損失ゼロの両立を実現できます。</p>
+  <p style="margin:0;"><strong style="color:#C8923A;">💡 最終結論：</strong>雛人形処分は「<strong>人形を扱う買取店で査定 → 値段がつかなければ神社供養 or 遺品整理110番</strong>」の流れがベストです。罪悪感ゼロ＋金銭的損失ゼロの両立を実現できます。</p>
 </div>
 
 <!-- ===== 内部リンク水色カード ===== -->
@@ -360,12 +357,6 @@ H2-8：まとめ
 <li><a href="https://re-money-lab.com/ihinseiri-trouble/" style="color:#1E3A5F;text-decoration:underline;">遺品整理業者のトラブル事例｜買取8年が解説する回避策</a></li>
 <li><a href="https://re-money-lab.com/sell-unwanted-items/" style="color:#1E3A5F;text-decoration:underline;">不用品を高く売る完全ガイド｜元業界人が教える業者選びの全て</a></li>
 </ul>
-</div>
-
-<!-- ===== 記事末ミニCTA（A8リンク3箇所目） ===== -->
-<div style="text-align:center;margin:30px 0;">
-<a href="https://px.a8.net/svt/ejp?a8mat=4B3MEW+2IHXI2+5BZE+5YRHE" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:inline-block;background:linear-gradient(135deg,#D4A574,#B8884D);color:#fff;padding:14px 32px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.0em;box-shadow:0 4px 12px rgba(212,165,116,0.35);">▶ まずはCOYASHで無料査定（1分で完了）</a>
-<img src="https://www12.a8.net/0.gif?a8mat=4B3MEW+2IHXI2+5BZE+5YRHE" alt="" width="1" height="1" class="a8-pixel" style="border:0;" />
 </div>
 
 <!-- ===== 筆者プロフィール②（記事末・130px横並び） ===== -->

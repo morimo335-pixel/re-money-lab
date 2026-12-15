@@ -26,6 +26,7 @@ export default defineConfig({
 					'oya-kataduke-kyohi-setsutoku',
 					'ihinseiri-gyousha-hikaku',
 					'kangakki-uru-doko',
+					'nihon-ningyo-uru-doko',
 					'brand-fuku-uru-doko',
 					'oya-shisetsu-nyuuyo-checklist',
 					'piano-kaitori-tokyo',
