@@ -254,17 +254,12 @@ H2-6：高く売れる古いレコードの特徴【元業界人視点】
 <span style="font-size:0.72em;background:rgba(255,255,255,0.2);padding:3px 10px;border-radius:12px;">PR</span>
 </div>
 <div style="padding:18px 22px;">
-<p style="margin:0 0 14px 0;color:#444;font-size:0.95em;line-height:1.7;">レコード・LP・プレーヤー周辺機器に特化した宅配買取専門の<strong>BeeRecords</strong>。音楽専門スタッフが帯・マトリクス・盤質まで踏み込んで査定します。2026年11月1日からは、査定額に納得できずキャンセルした場合の返送料も無料になりました。送る送料・査定料・返送料まで、利用者の負担は0円です（査定結果が届く前に返却を頼んだ場合などは対象外）。</p>
+<p style="margin:0 0 14px 0;color:#444;font-size:0.95em;line-height:1.7;">レコード・LP・プレーヤー周辺機器に特化した宅配買取専門の<strong>BeeRecords</strong>。音楽専門スタッフが帯・マトリクス・盤質まで踏み込んで査定します。以前は返却の送料が利用者負担という声もありましたが、今の公式サイトでは、査定額に納得できず返してもらう時の送料も無料です。送る送料・査定料・返送料まで、利用者の負担は0円です（査定結果が届く前に返却を頼んだ場合などは対象外）。</p>
 <a href="https://px.a8.net/svt/ejp?a8mat=4B3JAH+EDZ5UI+2QOI+2HBG6A" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#D4A574,#C8923A);color:#fff;text-align:center;padding:14px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.02em;box-shadow:0 4px 10px rgba(200,146,58,0.32);">▶ BeeRecordsの宅配買取に申し込む</a>
 <img class="a8-pixel" border="0" src="https://www18.a8.net/0.gif?a8mat=4B3JAH+EDZ5UI+2QOI+2HBG6A" alt="">
 </div>
 </div>
 
-<!-- 内部リンク水色カード（H2-6末尾・21=289 鉄瓶 真贋見分け＝価値判定軸） -->
-<div style="background:#E3F2FD;border-left:5px solid #1E3A5F;padding:14px 20px;margin:22px 0;border-radius:4px;">
-▶ <strong>あわせて読みたい</strong><br>
-<a href="https://re-money-lab.com/tetsubin-mikiwakekata/">実家の鉄瓶、捨てて大丈夫？元業界人8年が真贋見分け5点を本音解説</a>
-</div>
 
 <!-- ============================================================
 H2-7：おすすめのレコード買取業者【元業界人厳選】
@@ -273,6 +268,13 @@ H2-7：おすすめのレコード買取業者【元業界人厳選】
 
 <div style="background:#FFF8E1;border-left:4px solid #C8923A;padding:14px 20px;margin:14px 0 22px 0;border-radius:4px;">
 <strong>結論：</strong>大量処分・出張対応なら<strong>福ちゃん</strong>、レコード専門知識・希少盤の査定なら<strong>BeeRecords</strong>。最低2社で相見積もりが鉄則です。
+</div>
+
+<p>ビーレコードの口コミや、送る前に知っておきたい返却のルールは、こちらの記事にくわしくまとめています。</p>
+
+<div style="background:#E3F2FD;border-left:5px solid #1E3A5F;border-radius:6px;padding:20px 24px;margin:25px 0;">
+<p style="margin:0 0 8px;color:#1E3A5F;font-weight:bold;font-size:1.05em;">▶ あわせて読みたい</p>
+<p style="margin:0;"><a href="https://re-money-lab.com/beerecords-evaluation/" style="color:#1E3A5F;font-weight:bold;text-decoration:none;border-bottom:1px solid #1E3A5F;">ビーレコードの評判は？レコード買取の「安い」口コミの正体｜買取8年</a></p>
 </div>
 
 <p>業界8年の実体験から、安心して任せられる業者を2社ご紹介します。<strong>すべて査定料・キャンセル料無料</strong>なので、相見積もりに使うのに最適です。</p>
@@ -290,11 +292,6 @@ H2-7：おすすめのレコード買取業者【元業界人厳選】
 </div>
 </div>
 
-<!-- 内部リンク水色カード（22=351 食器処分） -->
-<div style="background:#E3F2FD;border-left:5px solid #1E3A5F;padding:14px 20px;margin:22px 0;border-radius:4px;">
-▶ <strong>あわせて読みたい</strong><br>
-<a href="https://re-money-lab.com/shokki-shobun/">食器の処分どうする？元業界人8年が教える5つの正解と高く売るコツ</a>
-</div>
 
 <!-- ============================================================
 H2-8：業界人が見た古いレコード処分の3つの落とし穴
@@ -354,6 +351,18 @@ H2-10：まとめ｜捨てる前にまず査定を
 <li><strong>鉄則⑦</strong> 押し買い業者は8日以内ならクーリングオフ可能</li>
 </ol>
 
+<!-- 内部リンク水色カード（記事24・古いお酒・5/8追加） -->
+<div style="background:#E3F2FD;border-left:5px solid #1E3A5F;padding:14px 20px;margin:22px 0;border-radius:4px;">
+▶ <strong>あわせて読みたい</strong><br>
+<a href="https://re-money-lab.com/furui-osake-ureru/">山崎18年が9万円！？家の古いお酒は売れる？元業界人8年の7つのコツ</a>
+</div>
+
+<!-- 内部リンク水色カード（記事29・使わない楽器・2026-05-12追加） -->
+<div style="background:#E3F2FD;border-left:5px solid #1E3A5F;padding:14px 20px;margin:22px 0;border-radius:4px;">
+▶ <strong>あわせて読みたい</strong><br>
+<a href="https://re-money-lab.com/tsukawanai-gakki-uru/">ギターが28万円？！使わない楽器を高く売る5選｜買取8年解説</a>
+</div>
+
 <p>まずは無料査定で相場を知るところから。<strong>福ちゃん</strong>と<strong>BeeRecords</strong>の2社で相見積もりを取れば、あなたのレコードの「本当の市場価値」がはっきり見えます。</p>
 
 <!-- A8最終CTA：2社比較カード（H2-10末尾・福ちゃんレコード vs BeeRecords） -->
@@ -381,18 +390,6 @@ H2-10：まとめ｜捨てる前にまず査定を
 </div>
 <img class="a8-pixel" border="0" src="https://www16.a8.net/0.gif?a8mat=4B1SPX+AY500Q+35HU+25EKCY" alt="">
 <img class="a8-pixel" border="0" src="https://www18.a8.net/0.gif?a8mat=4B3JAH+EDZ5UI+2QOI+2HBG6A" alt="">
-</div>
-
-<!-- 内部リンク水色カード（記事24・古いお酒・5/8追加） -->
-<div style="background:#E3F2FD;border-left:5px solid #1E3A5F;padding:14px 20px;margin:22px 0;border-radius:4px;">
-▶ <strong>あわせて読みたい</strong><br>
-<a href="https://re-money-lab.com/furui-osake-ureru/">山崎18年が9万円！？家の古いお酒は売れる？元業界人8年の7つのコツ</a>
-</div>
-
-<!-- 内部リンク水色カード（記事29・使わない楽器・2026-05-12追加） -->
-<div style="background:#E3F2FD;border-left:5px solid #1E3A5F;padding:14px 20px;margin:22px 0;border-radius:4px;">
-▶ <strong>あわせて読みたい</strong><br>
-<a href="https://re-money-lab.com/tsukawanai-gakki-uru/">ギターが28万円？！使わない楽器を高く売る5選｜買取8年解説</a>
 </div>
 
 <!-- 筆者プロフィール②（記事末・130px横並び・公式テンプレ） -->
