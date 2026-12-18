@@ -312,17 +312,17 @@ related:
 
 <img src="/blog-images/gijikka/j3b.webp" alt="嫁が直接言うとNG｜夫から親への気遣いとして提案させるとOK" width="1200" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:10px;margin:22px 0;">
 
-<h3>多品目同時査定なら半日完結（出張買取の利点）</h3>
-
-<p>食器も着物も貴金属もバッグも骨董も、一度の出張査定でまとめて見てもらえるのが「多品目対応の出張買取」の最大の利点です。義母を何度も呼び出す必要がなく、体力的にも心理的にも負担が小さい——これが店頭持込型ではなく出張型を強く勧める理由です。</p>
-
-<img src="/blog-images/gijikka/j6-route.webp" alt="徹底的にコストを抑える2段階ルート｜先に売って、残りだけ捨てる" width="1200" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:10px;margin:22px 0;">
-
 <!-- ===== 水色内部リンクカード②：金・貴金属関連 ===== -->
 <div style="background:#E3F2FD;border:3px solid #1E3A5F;border-radius:8px;padding:14px 18px;margin:24px 0;">
 <p style="margin:0 0 8px 0;font-weight:bold;color:#1E3A5F;font-size:0.95em;">▶ あわせて読みたい</p>
 <a href="/kin-kaitori-chuiten/" style="text-decoration:none;color:#1E3A5F;font-weight:600;font-size:0.95em;display:block;">義実家から金製品が出てきた方へ：金買取の注意点7選｜元業界人8年が教える損しない自衛術</a>
 </div>
+
+<h3>多品目同時査定なら半日完結（出張買取の利点）</h3>
+
+<p>食器も着物も貴金属もバッグも骨董も、一度の出張査定でまとめて見てもらえるのが「多品目対応の出張買取」の最大の利点です。義母を何度も呼び出す必要がなく、体力的にも心理的にも負担が小さい——これが店頭持込型ではなく出張型を強く勧める理由です。</p>
+
+<img src="/blog-images/gijikka/j6-route.webp" alt="徹底的にコストを抑える2段階ルート｜先に売って、残りだけ捨てる" width="1200" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:10px;margin:22px 0;">
 
 <!-- ===== 中盤A8カード①：福ちゃん総合 ===== -->
 <div style="border:2px solid #1E3A5F;border-radius:10px;overflow:hidden;margin:24px 0;box-shadow:0 4px 12px rgba(30,58,95,0.15);">
@@ -446,6 +446,27 @@ related:
 <p><strong>② 2つの許可証を必ず提示してもらう</strong>：合法的な出張買取業者は「古物商許可証」と「行商従事者証（顔写真付）」の2つを必ず携帯しています。提示を拒んだり、会社名・住所を曖昧にする業者はその時点で違法です。「ちょっとお見せいただけますか」と一言聞ける家族体制を作りましょう。</p>
 
 <p><strong>③ クーリングオフ8日間は品物を渡さない権利を行使</strong>：契約書面を受領した日から8日間は無条件で契約解除できます。さらに重要なのは「<strong>クーリングオフ期間中の引渡し拒絶権</strong>」——契約完了後でも8日間は品物を自宅に置いておく権利があり、業者はこれを拒めません。万が一トラブルになったら消費者ホットライン「<strong>188</strong>」（局番なし）に即電話を。</p>
+
+<p>なお、<strong>着物や毛皮・骨董がまとまって出てきそうな義実家</strong>なら、福ちゃんに加えてもう1社、出張査定の見積もりを取って比べておくと安心です。比較先の候補が<strong>ハッピープライス</strong>。査定に来た人とは別に、本部のスタッフが電話で「本当に売ってよいか」を確認する仕組み（決裁コール）があり、納得できなければその場でキャンセルできると公式サイトに書かれています。</p>
+
+<!-- ===== 中盤A8カード：ハッピープライス（素材002＝義実家専用・12/16掲載）===== -->
+<div style="border:2px solid #1E3A5F;border-radius:10px;overflow:hidden;margin:24px 0;box-shadow:0 4px 12px rgba(30,58,95,0.15);">
+<div style="background:linear-gradient(135deg,#1E3A5F,#2A4A75);color:#fff;padding:14px 20px;font-weight:bold;font-size:1.1em;">🏆 着物・遺品が多い義実家の比較先に：ハッピープライス</div>
+<div style="padding:20px;">
+<p style="margin:0 0 12px 0;">着物・毛皮・骨董・古銭・金・時計などを、<strong>自宅への出張でまとめて査定</strong>。シミや汚れがある品、古い品でも査定してもらえます。</p>
+<ul style="margin:0 0 16px 0;padding-left:1.5em;">
+<li>出張料・査定料・キャンセル料は無料、全国に出張</li>
+<li>訪問時に「行商従業者証」を提示</li>
+<li>本部スタッフが意思を確認する「決裁コール」で、納得しないまま契約に進まない</li>
+</ul>
+<div style="text-align:center;margin:18px 0 0 0;">
+<span style="display:inline-block;background:#FFEB3B;color:#E74C3C;font-weight:bold;font-size:0.95em;padding:5px 22px;border-radius:3px;letter-spacing:0.03em;box-shadow:0 2px 4px rgba(0,0,0,0.08);">＼ WEB申込は24時間受付・1点からOK ／</span>
+</div>
+<a href="https://px.a8.net/svt/ejp?a8mat=4BIQI2+4784FM+5ZKA+5YRHE" rel="sponsored nofollow" target="_blank" class="gold-cta-shine" style="display:block;background:linear-gradient(135deg,#1ABC9C,#16A085);color:#fff;text-align:center;padding:16px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:1.05em;margin-top:10px;box-shadow:0 4px 14px rgba(26,188,156,0.42);">▶ WEBで無料の出張査定を申し込む</a>
+<p style="text-align:center;font-size:0.82em;color:#888;margin:8px 0 0 0;">公式サイト：<a href="https://px.a8.net/svt/ejp?a8mat=4BIQI2+4784FM+5ZKA+5YRHE" rel="sponsored nofollow" target="_blank" style="color:#1565C0;text-decoration:underline;">ハッピープライス</a></p>
+<img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BIQI2+4784FM+5ZKA+5YRHE" alt="">
+</div>
+</div>
 
 <h3>義母を傷つけない「NG/OKワード」比較表</h3>
 
